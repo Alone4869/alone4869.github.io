@@ -1,0 +1,1319 @@
+<!doctype html>
+<html
+  lang="zh-CN" 
+  data-theme-mode="auto"
+  >
+  <head><meta charset="utf-8" />
+<meta
+  name="viewport"
+  content="width=device-width, initial-scale=1, shrink-to-fit=no"
+/><title>
+  上位机面试八股文 | Alone4869
+</title>
+<meta name="description" content="无量天尊"/><script>
+  (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "true");
+</script><script>
+  window.siteConfig = JSON.parse("{\"anchor_icon\":null,\"base\":\"https://alone4869.github.io/\",\"clipboard\":{\"copyright\":{\"count\":50,\"enable\":false,\"license_type\":\"by-nc-sa\"},\"fail\":{\"en\":\"Copy failed (ﾟ⊿ﾟ)ﾂ\",\"ja\":\"コピー失敗 (ﾟ⊿ﾟ)ﾂ\",\"pt-br\":\"Falha ao copiar (ﾟ⊿ﾟ)ﾂ\",\"zh-cn\":\"复制失败 (ﾟ⊿ﾟ)ﾂ\",\"zh-tw\":\"複製失敗 (ﾟ⊿ﾟ)ﾂ\"},\"success\":{\"en\":\"Copy successfully (*^▽^*)\",\"ja\":\"コピー成功 (*^▽^*)\",\"pt-br\":\"Copiado com sucesso (*^▽^*)\",\"zh-cn\":\"复制成功 (*^▽^*)\",\"zh-tw\":\"複製成功 (*^▽^*)\"}},\"code_block\":{\"expand\":true},\"i18n_languages\":[{\"Lang\":\"en\",\"Title\":\"\",\"Weight\":1,\"Disabled\":false,\"Direction\":\"\",\"Label\":\"English\",\"Locale\":\"\"},{\"Lang\":\"ja\",\"Title\":\"\",\"Weight\":1,\"Disabled\":false,\"Direction\":\"\",\"Label\":\"日本語\",\"Locale\":\"\"},{\"Lang\":\"zh-cn\",\"Title\":\"\",\"Weight\":1,\"Disabled\":false,\"Direction\":\"\",\"Label\":\"简体中文\",\"Locale\":\"zh-CN\"},{\"Lang\":\"zh-tw\",\"Title\":\"\",\"Weight\":1,\"Disabled\":false,\"Direction\":\"\",\"Label\":\"繁體中文\",\"Locale\":\"\"}],\"icon_font\":\"4552607_4k4bc36ef96\",\"outdate\":{\"daysago\":180,\"enable\":false,\"message\":{\"en\":\"This article was last updated on {time}. Please note that the content may no longer be applicable.\",\"ja\":\"この記事は最終更新日：{time}。記載内容が現在有効でない可能性がありますのでご注意ください。\",\"pt-br\":\"Este artigo foi atualizado pela última vez em {time}. Observe que o conteúdo pode não ser mais aplicável.\",\"zh-cn\":\"本文最后更新于 {time}，请注意文中内容可能已不适用。\",\"zh-tw\":\"本文最後更新於 {time}，請注意文中內容可能已不適用。\"}}}");
+  
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="preload"
+  as="style"
+  href="https://fonts.googleapis.com/css?family=Mulish:400,400italic,700,700italic%7cNoto%20Serif%20SC:400,400italic,700,700italic%7c&amp;display=swap"
+/>
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css?family=Mulish:400,400italic,700,700italic%7cNoto%20Serif%20SC:400,400italic,700,700italic%7c&amp;display=swap"
+  media="print"
+  onload="this.media='all'"
+/>
+<link
+    rel="preload"
+    href="//at.alicdn.com/t/c/font_4552607_4k4bc36ef96.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin="anonymous"
+  /><link rel="stylesheet" href="/css/loader.min.ac746e154f756f8220326eeb52a719f142ab038be5a8ddf30ea5ef15ef2356ea.css" /><meta property="og:type" content="website" />
+  <meta property="og:title" content="上位机面试八股文 | Alone4869" />
+  <meta
+    property="og:description"
+    content="无量天尊"
+  />
+  <meta property="og:url" content="https://alone4869.github.io/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E9%9D%A2%E8%AF%95%E5%85%AB%E8%82%A1%E6%96%87/" />
+  <meta
+    property="og:site_name"
+    content="知否"
+  />
+  <meta property="og:image" content="https://alone4869.github.io/images/banner.webp" />
+  <meta property="article:author" content="Alone4869" />
+  <meta property="article:published_time" content="2026-10-27T21:56:39&#43;08:00" />
+  <meta property="article:modified_time" content="2026-10-27T21:56:39&#43;08:00" /><meta property="article:tag" content="C#, 上位机" /><meta name="twitter:card" content="summary" /><meta name="twitter:image" content="https://alone4869.github.io/images/banner.webp" />
+<link rel="shortcut icon" href="/favicon.ico"><link rel="stylesheet" href="/css/main.min.18b6dbee5e1b382f80c8c0cdf5f79d28d7139a30edcf474f45fab80da506432e.css" /><link
+    rel="preload"
+    as="style"
+    href="https://npm.webcache.cn/photoswipe@5.4.4/dist/photoswipe.css"
+    integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei&#43;Zx/1oA/0l8ysE" crossorigin="anonymous"
+    onload="this.onload=null;this.rel='stylesheet'"
+  /><link
+    rel="preload"
+    as="style"
+    href="https://npm.webcache.cn/katex@0.16.24/dist/katex.min.css"
+    integrity="sha384-tTgKLjMYmJr94v8qu2PE5MUGSMbyN2xiH266JUB3gpm8vnnJywd1dWSOEfrFz&#43;YI" crossorigin="anonymous"
+    onload="this.onload=null;this.rel='stylesheet'"
+  /><script
+    src="https://npm.webcache.cn/pace-js@1.2.4/pace.min.js"
+    
+    
+    
+    
+    integrity="sha384-k6YtvFUEIuEFBdrLKJ3YAUbBki333tj1CSUisai5Cswsg9wcLNaPzsTHDswp4Az8" crossorigin="anonymous"></script><link
+    rel="stylesheet"
+    href="https://npm.webcache.cn/@reimujs/aos@0.1.2/dist/aos.css"
+    integrity="sha384-GMRP93c6Hkz9JVKGAuRR3nTS7M07RwPgTFenXiosjq2VbVgvdDNcz1g6Mkj8AONa" crossorigin="anonymous"/></head>
+  <body><div id='loader'>
+    <div class="loading-left-bg loading-bg"></div>
+    <div class="loading-right-bg loading-bg"></div>
+    <div class="spinner-box">
+      <div class="loading-taichi rotate"><svg width="150" height="150" viewBox="0 0 1024 1024" class="icon" version="1.1" xmlns="https://www.w3.org/2000/svg" shape-rendering="geometricPrecision">
+            <path d="M303.5 432A80 80 0 0 1 291.5 592A80 80 0 0 1 303.5 432z" fill="var(--red-1, #ff5252)" />
+            <path d="M512 65A447 447 0 0 1 512 959L512 929A417 417 0 0 0 512 95A417 417 0 0 0 512 929L512 959A447 447 0 0 1 512 65z 
+          M512 95A417 417 0 0 1 929 512A208.5 208.5 0 0 1 720.5 720.5L720.5 592A80 80 0 0 0 720.5 432A80 80 0 0 0 720.5 592L720.5 720.5A208.5 208.5 0 0 1 512 512A208.5 208.5 0 0 0 303.5 303.5A208.5 208.5 0 0 0 95 512A417 417 0 0 1 512 95z" fill="var(--red-1, #ff5252)" />
+          </svg></div><div class="loading-word">少女祈祷中...</div>
+    </div>
+  </div>
+  </div>
+  <script>
+    var time = null;
+    var loaderEl = document.getElementById('loader');
+    var startLoading = () => {
+      time = Date.now();
+      loaderEl.classList.remove("loading");
+    }
+    var hideLoader = () => {
+      document.body.style.overflow = 'auto';
+      loader.classList.add('loading');
+    };
+
+    var endLoading = () => {
+      if (!time) {
+        hideLoader();
+      } else {
+        if (Date.now() - time > 500) {
+          time = null;
+          hideLoader();
+        } else {
+          setTimeout(endLoading, 500 - (Date.now() - time));
+          time = null;
+        }
+      }
+    }
+    window.addEventListener('DOMContentLoaded', endLoading);
+    loaderEl.addEventListener('click', endLoading);
+  </script><div id="copy-tooltip"></div>
+<div id="lang-tooltip">
+本文章没有找到对应的语言版本
+</div>
+<div id="heatmap-tooltip"></div><div id="container">
+      <div id="wrap"><div id="header-nav">
+  <nav id="main-nav" aria-label="Primary navigation"><a class="main-nav-link-wrap" href="/"><div class='main-nav-icon icon rotate'>&#xe62b;</div><span class="main-nav-link">首页</span>
+      </a><a class="main-nav-link-wrap" href="/archives"><div class='main-nav-icon icon rotate'>&#xe62b;</div><span class="main-nav-link">归档</span>
+      </a><a class="main-nav-link-wrap" href="/about"><div class='main-nav-icon icon rotate'>&#xe62b;</div><span class="main-nav-link">关于</span>
+      </a><a id="main-nav-toggle" class="nav-icon" aria-label="Toggle navigation" role="button"></a>
+  </nav>
+  <nav id="sub-nav" aria-label="Secondary navigation"></nav><nav id="i18n-nav" aria-label="Language selection">
+      <div class="custom-dropdown">
+        <div class="select-selected" id="select-selected" role="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language menu">
+          <span id="nav-language-btn" class="nav-icon" style="padding: 0 20px 0 0"></span>
+          <span id="selected-lang">简体中文</span>
+        </div>
+        <ul class="select-items" id="select-items" role="listbox" aria-label="Languages"><li data-value="en" role="option" aria-selected="false" >English</li><li data-value="ja" role="option" aria-selected="false" >日本語</li><li data-value="zh-cn" role="option" class="selected" aria-selected="true" >简体中文</li><li data-value="zh-tw" role="option" aria-selected="false" >繁體中文</li></ul>
+      </div>
+      <script>
+        var selectSelected = document.getElementById("select-selected");
+        var selectedLang = document.getElementById("selected-lang");
+        var selectItems = document.getElementById("select-items");
+        var selectOptions = selectItems.querySelectorAll("li");
+
+        selectSelected.addEventListener("click", () => {
+          selectItems.classList.toggle("show");
+          var expanded = selectSelected.getAttribute("aria-expanded") === "true";
+          selectSelected.setAttribute("aria-expanded", (!expanded).toString());
+        });
+
+        selectOptions.forEach((item) => {
+          item.addEventListener("click", () => {
+            const langMap = {};selectedLang.textContent = item.textContent;
+            selectItems.classList.remove("show");
+            selectOptions.forEach((option) => {
+              option.classList.remove("selected");
+            });
+            item.classList.add("selected");
+            if (item.dataset.value === 'zh-cn') {
+              return;
+            }
+            if (!langMap[item.dataset.value]) {
+              _$("#lang-tooltip").style.opacity = "1";
+              setTimeout(() => {
+                _$("#lang-tooltip").style.opacity = "0";
+              }, 1000);
+              return;
+            }
+            window.location = langMap[item.dataset.value];
+          });
+        });
+
+        document.addEventListener("click", (event) => {
+          if (!event.target.closest(".custom-dropdown")) {
+            selectItems.classList.remove("show");
+            selectSelected.setAttribute("aria-expanded", "false");
+          }
+        });
+      </script>
+    </nav><a href="https://github.com/alone4869/alone4869.github.io" class="triangle-badge" title="github" target="_blank" rel="noopener nofollow noreferrer">
+      <div class="icon icon-github triangle-badge-icon"></div>
+    </a></div>
+<header id="header" aria-label="Site header"><picture></picture><img  fetchpriority="high" src="/images/banner.webp" alt="上位机面试八股文"><div id="header-outer">
+    <div id="header-title"><span id="logo">
+            <h1 data-aos="slide-up">上位机面试八股文</h1>
+          </span><h2 id="subtitle-wrap" data-aos="slide-down"></h2></div>
+  </div>
+</header><div id="content"
+          aria-label="Page content"
+          
+          class="sidebar-right"  ><aside id="sidebar" aria-label="Sidebar"><div class="sidebar-wrapper-container sticky"><div class="sidebar-wrapper">
+    <div
+      class="sidebar-wrap"
+      data-aos="fade-up"
+    ><div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
+<div class="sidebar-toc-wrapper toc-div-class">
+  <nav id="TableOfContents">
+  <ul>
+    <li><a href="#一基础题35-题">一、基础题（35 题）</a>
+      <ul>
+        <li><a href="#b1-什么是上位机上位机和下位机是什么关系">B1. 什么是上位机？上位机和下位机是什么关系？</a></li>
+        <li><a href="#b2-上位机开发为什么常用-c">B2. 上位机开发为什么常用 C#？</a></li>
+        <li><a href="#b3-串口通信需要配置哪些参数波特率是什么">B3. 串口通信需要配置哪些参数？波特率是什么？</a></li>
+        <li><a href="#b4-rs-232-和-rs-485-有什么区别">B4. RS-232 和 RS-485 有什么区别？</a></li>
+        <li><a href="#b5-用-serialport-接收数据有哪几种方式datareceived-事件有什么注意点">B5. 用 SerialPort 接收数据有哪几种方式？DataReceived 事件有什么注意点？</a></li>
+        <li><a href="#b6-如何在子线程中更新-ui为什么不能直接改控件">B6. 如何在子线程中更新 UI？为什么不能直接改控件？</a></li>
+        <li><a href="#b7-tcp-和-udp-有什么区别上位机场景怎么选">B7. TCP 和 UDP 有什么区别？上位机场景怎么选？</a></li>
+        <li><a href="#b8-什么是粘包拆包怎么解决">B8. 什么是粘包、拆包？怎么解决？</a></li>
+        <li><a href="#b9-如何实现-tcp-断线重连和心跳机制">B9. 如何实现 TCP 断线重连和心跳机制？</a></li>
+        <li><a href="#b10-modbus-rtu-一帧报文由哪些部分组成">B10. Modbus RTU 一帧报文由哪些部分组成？</a></li>
+        <li><a href="#b11-modbus-常用功能码有哪些03-和-04-的区别">B11. Modbus 常用功能码有哪些？03 和 04 的区别？</a></li>
+        <li><a href="#b12-modbus-的四种数据对象是什么地址怎么编号">B12. Modbus 的四种数据对象是什么？地址怎么编号？</a></li>
+        <li><a href="#b13-modbus-rtu-的-crc16-是怎么算的手写">B13. Modbus RTU 的 CRC16 是怎么算的？（手写）</a></li>
+        <li><a href="#b14-什么是大小端c-中如何处理字节序">B14. 什么是大小端？C# 中如何处理字节序？</a></li>
+        <li><a href="#b15-进程和线程的区别">B15. 进程和线程的区别？</a></li>
+        <li><a href="#b16-什么是线程安全lock-的原理">B16. 什么是线程安全？lock 的原理？</a></li>
+        <li><a href="#b17-什么是死锁如何避免">B17. 什么是死锁？如何避免？</a></li>
+        <li><a href="#b18-值类型和引用类型的区别什么是装箱拆箱">B18. 值类型和引用类型的区别？什么是装箱拆箱？</a></li>
+        <li><a href="#b19-什么是委托什么是事件二者的区别">B19. 什么是委托？什么是事件？二者的区别？</a></li>
+        <li><a href="#b20-asyncawait-的原理">B20. async/await 的原理？</a></li>
+        <li><a href="#b21-task-和-thread-有什么区别什么是线程池">B21. Task 和 Thread 有什么区别？什么是线程池？</a></li>
+        <li><a href="#b22-gc-的原理上位机程序如何减少-gc-压力">B22. GC 的原理？上位机程序如何减少 GC 压力？</a></li>
+        <li><a href="#b23-什么是生产者-消费者模式怎么实现">B23. 什么是生产者-消费者模式？怎么实现？</a></li>
+        <li><a href="#b24-你用过哪些设计模式单例要注意什么">B24. 你用过哪些设计模式？单例要注意什么？</a></li>
+        <li><a href="#b25-wpf-中什么是依赖属性为什么要用">B25. WPF 中什么是依赖属性？为什么要用？</a></li>
+        <li><a href="#b26-数据绑定和-inotifypropertychanged-的关系">B26. 数据绑定和 INotifyPropertyChanged 的关系？</a></li>
+        <li><a href="#b27-icommand-是什么mvvm-的好处">B27. ICommand 是什么？MVVM 的好处？</a></li>
+        <li><a href="#b28-net-的定时器有哪几种分别运行在哪个线程">B28. .NET 的定时器有哪几种？分别运行在哪个线程？</a></li>
+        <li><a href="#b29-你怎么做日志工控上位机日志要记录哪些内容">B29. 你怎么做日志？工控上位机日志要记录哪些内容？</a></li>
+        <li><a href="#b30-数据库操作要注意什么什么是连接池">B30. 数据库操作要注意什么？什么是连接池？</a></li>
+        <li><a href="#b31-设备返回的数据含中文界面乱码怎么办">B31. 设备返回的数据含中文，界面乱码怎么办？</a></li>
+        <li><a href="#b32-设备的状态寄存器怎么按位解析出各个状态">B32. 设备的状态寄存器怎么按位解析出各个状态？</a></li>
+        <li><a href="#b33-modbus-返回异常响应怎么办异常码有哪些">B33. Modbus 返回异常响应怎么办？异常码有哪些？</a></li>
+        <li><a href="#b34-winforms-的-datagridview-加载几万行数据卡顿怎么优化">B34. WinForms 的 DataGridView 加载几万行数据卡顿，怎么优化？</a></li>
+        <li><a href="#b35-winforms-的线程模型消息循环是什么为什么后台线程不能直接操作控件">B35. WinForms 的线程模型/消息循环是什么？为什么后台线程不能直接操作控件？</a></li>
+      </ul>
+    </li>
+    <li><a href="#二进阶题20-题">二、进阶题（20 题）</a>
+      <ul>
+        <li><a href="#a1-让你设计一个支持多设备多协议的数据采集系统怎么架构">A1. 让你设计一个支持多设备、多协议的数据采集系统，怎么架构？</a></li>
+        <li><a href="#a2-如何保证数据采集的实时性">A2. 如何保证数据采集的实时性？</a></li>
+        <li><a href="#a3-高频数据如每秒上千点如何存储和展示">A3. 高频数据（如每秒上千点）如何存储和展示？</a></li>
+        <li><a href="#a4-通信层如何设计得可扩展从串口切网口换协议都不改上层">A4. 通信层如何设计得可扩展（从串口切网口、换协议都不改上层）？</a></li>
+        <li><a href="#a5-如果设备报文不完整或粘包你的帧解析器怎么设计状态机解析">A5. 如果设备报文不完整或粘包，你的帧解析器怎么设计？（状态机解析）</a></li>
+        <li><a href="#a6-心跳超时重连机制具体怎么设计超时如何不阻塞主流程">A6. 心跳、超时、重连机制具体怎么设计？超时如何不阻塞主流程？</a></li>
+        <li><a href="#a7-几万个点位实时刷新-ui-会卡怎么优化">A7. 几万个点位实时刷新 UI 会卡，怎么优化？</a></li>
+        <li><a href="#a8-上位机突然断电崩溃数据怎么保证不丢">A8. 上位机突然断电/崩溃，数据怎么保证不丢？</a></li>
+        <li><a href="#a9-全局异常捕获怎么做线上出问题怎么排查">A9. 全局异常捕获怎么做？线上出问题怎么排查？</a></li>
+        <li><a href="#a10-没有真实设备你怎么测试通信程序">A10. 没有真实设备，你怎么测试通信程序？</a></li>
+        <li><a href="#a11-wpf-界面卡顿的排查思路">A11. WPF 界面卡顿的排查思路？</a></li>
+        <li><a href="#a12-上位机程序内存泄漏的常见原因怎么排查">A12. 上位机程序内存泄漏的常见原因？怎么排查？</a></li>
+        <li><a href="#a13-用-c-写一个-tcp-服务端支持几百上千个客户端连接怎么设计">A13. 用 C# 写一个 TCP 服务端，支持几百上千个客户端连接，怎么设计？</a></li>
+        <li><a href="#a14-设备采集速度超过处理速度怎么办背压限流">A14. 设备采集速度超过处理速度怎么办（背压/限流）？</a></li>
+        <li><a href="#a15-了解-spanarraypool-吗通信解析里怎么用">A15. 了解 Span、ArrayPool 吗？通信解析里怎么用？</a></li>
+        <li><a href="#a16-客户要求对接一台私有协议的新设备你的开发流程">A16. 客户要求对接一台私有协议的新设备，你的开发流程？</a></li>
+        <li><a href="#a17-opc-ua-是什么什么时候用">A17. OPC UA 是什么？什么时候用？</a></li>
+        <li><a href="#a18-net-framework-和-net-corenet-8-怎么选老项目怎么办">A18. .NET Framework 和 .NET Core/.NET 8 怎么选？老项目怎么办？</a></li>
+        <li><a href="#a19-volatileinterlockedlock-的区别">A19. volatile、Interlocked、lock 的区别？</a></li>
+        <li><a href="#a20-如果让你设计一个通用数据帧格式怎么设计">A20. 如果让你设计一个通用数据帧格式，怎么设计？</a></li>
+      </ul>
+    </li>
+    <li><a href="#三手写代码题7-题">三、手写代码题（7 题）</a>
+      <ul>
+        <li><a href="#c1-手写-crc16modbus">C1. 手写 CRC16（Modbus）</a></li>
+        <li><a href="#c2-大小端转换两字节---int16-大端">C2. 大小端转换（两字节 -&gt; Int16 大端）</a></li>
+        <li><a href="#c3-生产者-消费者blockingcollection">C3. 生产者-消费者（BlockingCollection）</a></li>
+        <li><a href="#c4-长度前缀拆包解析">C4. 长度前缀拆包解析</a></li>
+        <li><a href="#c5-线程安全单例">C5. 线程安全单例</a></li>
+        <li><a href="#c6-组一帧-modbus-rtu-读保持寄存器命令">C6. 组一帧 Modbus RTU 读保持寄存器命令</a></li>
+        <li><a href="#c7-组一帧写多个保持寄存器0x10命令">C7. 组一帧&quot;写多个保持寄存器&quot;（0x10）命令</a></li>
+      </ul>
+    </li>
+    <li><a href="#四项目复盘与经验题">四、项目复盘与经验题</a>
+      <ul>
+        <li><a href="#p1-讲一个你做过的最复杂的界面性能优化案例">P1. 讲一个你做过的最复杂的界面/性能优化案例</a></li>
+        <li><a href="#p2-你没做过上位机凭什么能胜任">P2. 你没做过上位机，凭什么能胜任？</a></li>
+        <li><a href="#p3-如果给你一台-plc-和一周时间你怎么做第一个-demo">P3. 如果给你一台 PLC 和一周时间，你怎么做第一个 demo？</a></li>
+        <li><a href="#p4-你-5-年-wpfwinforms-经验里哪些能力能直接迁移到上位机">P4. 你 5 年 WPF/WinForms 经验里哪些能力能直接迁移到上位机？</a></li>
+      </ul>
+    </li>
+    <li><a href="#五转行者备考策略">五、转行者备考策略</a>
+      <ul>
+        <li><a href="#51-知识优先级按面试出现频率">5.1 知识优先级（按面试出现频率）</a></li>
+        <li><a href="#52-一周冲刺计划给你这种基础">5.2 一周冲刺计划（给你这种基础）</a></li>
+        <li><a href="#53-面试加分项差异化">5.3 面试加分项（差异化）</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+</div></div>
+          <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
+  <img
+    data-src="/avatar/avatar2.webp"
+    data-sizes="auto"
+    alt="Alone4869"
+    class="lazyload"
+  />
+  <div class="sidebar-author-name">Alone4869</div>
+  <div class="sidebar-description">无量天尊</div>
+</div>
+<div class="sidebar-state">
+  <div class="sidebar-state-article">
+    <div>文章</div><div class="sidebar-state-number">33</div>
+  </div>
+  <a class="sidebar-state-category" href="/categories/" aria-label="sidebar-state-category-link">
+    <div>分类</div>
+    <div class="sidebar-state-number">
+      12
+    </div>
+  </a>
+  <a class="sidebar-state-tag" href="/tags/" aria-label="sidebar-state-tag-link">
+    <div>标签</div>
+    <div class="sidebar-state-number">19</div>
+  </a>
+</div>
+<div class="sidebar-social" ></div><div class="sidebar-menu"><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/"
+        aria-label="首页"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">首页</div>
+    </div><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/archives"
+        aria-label="归档"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">归档</div>
+    </div><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/about"
+        aria-label="关于"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">关于</div>
+    </div></div></div><div class="sidebar-btn-wrapper" style="position:static">
+            <div class="sidebar-toc-btn current"></div>
+            <div class="sidebar-common-btn"></div>
+          </div></div>
+  </div><div class="sidebar-widget"></div></div></aside>
+<section id="main" aria-label="Main content"><article
+  class="h-entry article"
+  itemscope
+  itemtype="https://schema.org/BlogPosting"
+>
+  <div
+    class="article-inner"
+    data-aos="fade-up"
+  >
+    <div class="article-meta"><div class="article-date">
+  <span
+    class="article-date-link icon-calendar"
+    data-aos="zoom-in"
+  >
+    <time datetime="2026-10-27 21:56:39 &#43;0800 &#43;0800" itemprop="datePublished"
+      >2026-10-27</time
+    >
+    <time style="display: none;" id="post-update-time"
+      >2026-10-27</time
+    >
+  </span></div>
+</div><div class="hr-line"></div><div class="e-content article-entry" itemprop="articleBody"><h1 id="c-上位机面试八股文题参考答案">
+<a class="header-anchor" href="#c-%e4%b8%8a%e4%bd%8d%e6%9c%ba%e9%9d%a2%e8%af%95%e5%85%ab%e8%82%a1%e6%96%87%e9%a2%98%e5%8f%82%e8%80%83%e7%ad%94%e6%a1%88"></a>
+C# 上位机面试八股文（题+参考答案）
+</h1><blockquote>
+<p>面向对象：有 WinForms/WPF 开发经验、准备转行/应聘 <strong>工控上位机开发工程师</strong> 的求职者
+题型分布：<strong>基础题（35 题）→ 进阶题（20 题）→ 手写代码题（7 题）→ 项目复盘与经验题</strong>
+【追问】为面试官可能的深挖点，背完题目后建议自己顺着追问再答一遍</p>
+</blockquote>
+<hr>
+<h2 id="一基础题35-题">
+<a class="header-anchor" href="#%e4%b8%80%e5%9f%ba%e7%a1%80%e9%a2%9835-%e9%a2%98"></a>
+一、基础题（35 题）
+</h2><h3 id="b1-什么是上位机上位机和下位机是什么关系">
+<a class="header-anchor" href="#b1-%e4%bb%80%e4%b9%88%e6%98%af%e4%b8%8a%e4%bd%8d%e6%9c%ba%e4%b8%8a%e4%bd%8d%e6%9c%ba%e5%92%8c%e4%b8%8b%e4%bd%8d%e6%9c%ba%e6%98%af%e4%bb%80%e4%b9%88%e5%85%b3%e7%b3%bb"></a>
+B1. 什么是上位机？上位机和下位机是什么关系？
+</h3><p><strong>参考答案</strong>：上位机是工控系统中负责<strong>监控、数据采集、管理和指令下发</strong>的上层计算机（通常是 PC 上的软件）；下位机是直接控制现场设备的控制器，如 PLC、单片机、运动控制卡、智能仪表。二者通过串口、以太网、现场总线等通信。上位机只发指令和收数据，不直接驱动设备；下位机执行控制并反馈状态。用通信角色类比：上位机是主站/发起方（Client），下位机是从站/响应方（Server，例如 TCP 的监听方）；上位机发起读写请求，下位机响应并执行。</p>
+<p>【追问】你们公司的上位机一般部署在哪？和组态软件什么关系？
+【加分】答出&quot;上位机是软件 + PC，下位机是硬件控制器；上位机崩溃不影响下位机继续运行&quot;。</p>
+<hr>
+<h3 id="b2-上位机开发为什么常用-c">
+<a class="header-anchor" href="#b2-%e4%b8%8a%e4%bd%8d%e6%9c%ba%e5%bc%80%e5%8f%91%e4%b8%ba%e4%bb%80%e4%b9%88%e5%b8%b8%e7%94%a8-c"></a>
+B2. 上位机开发为什么常用 C#？
+</h3><p><strong>参考答案</strong>：① 开发效率高，WinForms/WPF 做组态界面快；② SerialPort、Socket、异步编程模型成熟，适合通信密集型应用；③ .NET 生态库丰富（Modbus 库、日志、图表、数据库 ORM）；④ 与 Windows 深度集成，工控现场 Windows 部署普遍；⑤ 与企业 MES/数据库对接方便。</p>
+<hr>
+<h3 id="b3-串口通信需要配置哪些参数波特率是什么">
+<a class="header-anchor" href="#b3-%e4%b8%b2%e5%8f%a3%e9%80%9a%e4%bf%a1%e9%9c%80%e8%a6%81%e9%85%8d%e7%bd%ae%e5%93%aa%e4%ba%9b%e5%8f%82%e6%95%b0%e6%b3%a2%e7%89%b9%e7%8e%87%e6%98%af%e4%bb%80%e4%b9%88"></a>
+B3. 串口通信需要配置哪些参数？波特率是什么？
+</h3><p><strong>参考答案</strong>：波特率（如 9600/115200）、数据位（默认 8）、停止位（默认 1）、校验位（None/Even/Odd）、流控。<strong>波特率是每秒传输的符号数（bits/s）</strong>，不是字节数，比如 9600bps 传输一个 10 位（8 数据位+起始+停止）的字节约需 1ms。两侧必须配置一致才能通信。</p>
+<p>【追问】9600bps 下传 1 字节要多久？—— 约 1.04ms（10/9600）。
+【加分】能算出一帧 Modbus RTU 报文在 9600bps 下的耗时：帧长×10/9600 秒。</p>
+<hr>
+<h3 id="b4-rs-232-和-rs-485-有什么区别">
+<a class="header-anchor" href="#b4-rs-232-%e5%92%8c-rs-485-%e6%9c%89%e4%bb%80%e4%b9%88%e5%8c%ba%e5%88%ab"></a>
+B4. RS-232 和 RS-485 有什么区别？
+</h3><p><strong>参考答案</strong>：RS-232 单端信号，点对点，距离约 15m；RS-485 差分信号，半双工总线，距离可达 1200m，可挂 32~128 个节点。工控多设备场景用 485（一条总线挂多台设备，主从轮询）；232 适合近距离单设备调试。</p>
+<p>【加分】补充 RS-422 是 4 线差分全双工；485 接线 A/B 不能接反；终端电阻 120Ω 防反射。</p>
+<hr>
+<h3 id="b5-用-serialport-接收数据有哪几种方式datareceived-事件有什么注意点">
+<a class="header-anchor" href="#b5-%e7%94%a8-serialport-%e6%8e%a5%e6%94%b6%e6%95%b0%e6%8d%ae%e6%9c%89%e5%93%aa%e5%87%a0%e7%a7%8d%e6%96%b9%e5%bc%8fdatareceived-%e4%ba%8b%e4%bb%b6%e6%9c%89%e4%bb%80%e4%b9%88%e6%b3%a8%e6%84%8f%e7%82%b9"></a>
+B5. 用 SerialPort 接收数据有哪几种方式？DataReceived 事件有什么注意点？
+</h3><p><strong>参考答案</strong>：① 事件方式：<code>DataReceived</code>（在<strong>后台线程</strong>触发）；② 轮询方式：独立线程循环检查 <code>BytesToRead</code> 并读取。注意点：a) 事件回调不在 UI 线程，不能直接操作控件；b) 回调里不要做耗时解析（会阻塞后续接收）；c) 一次事件不一定收全一帧，需要用缓冲拼接；d) 关闭串口前先注销事件。</p>
+<p>【加分】给出线程安全方案：DataReceived 只把字节塞进 <code>ConcurrentQueue</code>/<code>BlockingCollection</code>，由独立处理线程解析。</p>
+<hr>
+<h3 id="b6-如何在子线程中更新-ui为什么不能直接改控件">
+<a class="header-anchor" href="#b6-%e5%a6%82%e4%bd%95%e5%9c%a8%e5%ad%90%e7%ba%bf%e7%a8%8b%e4%b8%ad%e6%9b%b4%e6%96%b0-ui%e4%b8%ba%e4%bb%80%e4%b9%88%e4%b8%8d%e8%83%bd%e7%9b%b4%e6%8e%a5%e6%94%b9%e6%8e%a7%e4%bb%b6"></a>
+B6. 如何在子线程中更新 UI？为什么不能直接改控件？
+</h3><p><strong>参考答案</strong>：控件有线程亲和性，由创建它的 UI 线程管理。跨线程直接操作会抛 <code>InvalidOperationException</code> 或行为异常。WinForms 用 <code>Invoke/BeginInvoke</code>（先判 <code>InvokeRequired</code>）；WPF 用 <code>Dispatcher.Invoke/BeginInvoke</code>；MVVM 下改绑定属性即可（绑定引擎自动回 UI 线程）。<code>BeginInvoke</code> 异步不阻塞调用线程。</p>
+<p>【追问】Invoke 和 BeginInvoke 区别？—— Invoke 同步等待执行完，BeginInvoke 异步立即返回。
+【加分】能提 SynchronizationContext、await 自动回 UI 线程。</p>
+<hr>
+<h3 id="b7-tcp-和-udp-有什么区别上位机场景怎么选">
+<a class="header-anchor" href="#b7-tcp-%e5%92%8c-udp-%e6%9c%89%e4%bb%80%e4%b9%88%e5%8c%ba%e5%88%ab%e4%b8%8a%e4%bd%8d%e6%9c%ba%e5%9c%ba%e6%99%af%e6%80%8e%e4%b9%88%e9%80%89"></a>
+B7. TCP 和 UDP 有什么区别？上位机场景怎么选？
+</h3><p><strong>参考答案</strong>：TCP 面向连接（三次握手）、可靠有序、有重传；UDP 无连接、不可靠、可能丢包乱序、开销小。上位机：数据量大且要可靠（PLC 通信、文件传输）用 TCP；广播/组播、实时性优先且可容忍丢包（如音视频、状态广播）用 UDP。</p>
+<p>【追问】TCP 可靠是不是一定不丢？—— 可靠保证的是&quot;传输层尽力交付&quot;，应用层处理不及时仍会缓冲丢弃，且网络中断时连接可能失效。</p>
+<hr>
+<h3 id="b8-什么是粘包拆包怎么解决">
+<a class="header-anchor" href="#b8-%e4%bb%80%e4%b9%88%e6%98%af%e7%b2%98%e5%8c%85%e6%8b%86%e5%8c%85%e6%80%8e%e4%b9%88%e8%a7%a3%e5%86%b3"></a>
+B8. 什么是粘包、拆包？怎么解决？
+</h3><p><strong>参考答案</strong>：TCP 是字节流无消息边界，接收方一次 Read 可能收到多帧（粘包）或半帧（拆包）。解决：① 定长帧；② 帧尾分隔符（如 <code>\r\n</code>）；③ <strong>包头+长度字段+数据</strong>（最通用）；④ 解析时用累积缓冲区，凑够完整帧再处理，处理完移除。</p>
+<p>【加分】口述长度前缀解析循环：<code>while(buffer.Length&gt;=4){ len=读取长度; if(不足) break; 取帧; 移除; }</code>，并强调&quot;数据不足就等下一次接收&quot;。</p>
+<hr>
+<h3 id="b9-如何实现-tcp-断线重连和心跳机制">
+<a class="header-anchor" href="#b9-%e5%a6%82%e4%bd%95%e5%ae%9e%e7%8e%b0-tcp-%e6%96%ad%e7%ba%bf%e9%87%8d%e8%bf%9e%e5%92%8c%e5%bf%83%e8%b7%b3%e6%9c%ba%e5%88%b6"></a>
+B9. 如何实现 TCP 断线重连和心跳机制？
+</h3><p><strong>参考答案</strong>：<strong>心跳</strong>：定时发送心跳帧（如每 2s），连续 N 次无响应判定掉线；<strong>检测</strong>：读操作返回 0、抛 <code>SocketException</code>/<code>IOException</code> 说明连接已断；<strong>重连</strong>：捕获异常后指数退避（1s→2s→4s→上限 30s），直到重连成功；<strong>超时</strong>：读写设置超时，防止无限阻塞。重连期间业务层等待恢复，恢复后自动续传/重读数据。</p>
+<p>【加分】重连失败要持续尝试但别高频轰炸服务器；客户端重连后要重新登录/订阅点位。</p>
+<hr>
+<h3 id="b10-modbus-rtu-一帧报文由哪些部分组成">
+<a class="header-anchor" href="#b10-modbus-rtu-%e4%b8%80%e5%b8%a7%e6%8a%a5%e6%96%87%e7%94%b1%e5%93%aa%e4%ba%9b%e9%83%a8%e5%88%86%e7%bb%84%e6%88%90"></a>
+B10. Modbus RTU 一帧报文由哪些部分组成？
+</h3><p><strong>参考答案</strong>：<code>从站地址(1B) + 功能码(1B) + 数据区(nB) + CRC16(2B)</code>。CRC 覆盖&quot;地址+功能码+数据&quot;，发送时低字节在前。例：读站 1 保持寄存器 10 个：<code>01 03 00 00 00 0A C5 CD</code>。</p>
+<p>【追问】从站地址范围？—— 1~247，0 为广播（从站不回复）。
+【追问】RTU 帧间间隔要求？—— 帧间空闲 ≥3.5 个字符时间，用于识别帧边界。</p>
+<hr>
+<h3 id="b11-modbus-常用功能码有哪些03-和-04-的区别">
+<a class="header-anchor" href="#b11-modbus-%e5%b8%b8%e7%94%a8%e5%8a%9f%e8%83%bd%e7%a0%81%e6%9c%89%e5%93%aa%e4%ba%9b03-%e5%92%8c-04-%e7%9a%84%e5%8c%ba%e5%88%ab"></a>
+B11. Modbus 常用功能码有哪些？03 和 04 的区别？
+</h3><p><strong>参考答案</strong>：01 读线圈、02 读离散输入、03 读保持寄存器、04 读输入寄存器、05 写单个线圈、06 写单个寄存器、0F 写多线圈、10 写多寄存器。<strong>03 读保持寄存器（可读写区，4x），04 读输入寄存器（只读区，3x）</strong>。现场仪表参数（可配置）一般用 03，测量值（只读）一般用 04。</p>
+<hr>
+<h3 id="b12-modbus-的四种数据对象是什么地址怎么编号">
+<a class="header-anchor" href="#b12-modbus-%e7%9a%84%e5%9b%9b%e7%a7%8d%e6%95%b0%e6%8d%ae%e5%af%b9%e8%b1%a1%e6%98%af%e4%bb%80%e4%b9%88%e5%9c%b0%e5%9d%80%e6%80%8e%e4%b9%88%e7%bc%96%e5%8f%b7"></a>
+B12. Modbus 的四种数据对象是什么？地址怎么编号？
+</h3><p><strong>参考答案</strong>：线圈 Coil（0x，位，可读写）、离散输入（1x，位，只读）、输入寄存器（3x，字，只读）、保持寄存器（4x，字，可读写）。PLC 习惯用 PLC 地址（如 40001 表示保持寄存器第 1 个），Modbus 报文里地址从 0 开始，注意<strong>PLC 地址 = 协议地址 + 1</strong> 的换算。</p>
+<hr>
+<h3 id="b13-modbus-rtu-的-crc16-是怎么算的手写">
+<a class="header-anchor" href="#b13-modbus-rtu-%e7%9a%84-crc16-%e6%98%af%e6%80%8e%e4%b9%88%e7%ae%97%e7%9a%84%e6%89%8b%e5%86%99"></a>
+B13. Modbus RTU 的 CRC16 是怎么算的？（手写）
+</h3><p><strong>参考答案</strong>：多项式 0xA001，初始值 0xFFFF；每个字节先异或进 CRC，再逐位右移 8 次，每次判断最低位是否为 1，是则与 0xA001 异或。代码：</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kd">public</span> <span class="kd">static</span> <span class="kt">ushort</span> <span class="n">Crc16</span><span class="p">(</span><span class="kt">byte</span><span class="p">[]</span> <span class="n">data</span><span class="p">,</span> <span class="kt">int</span> <span class="n">offset</span><span class="p">,</span> <span class="kt">int</span> <span class="n">len</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">ushort</span> <span class="n">crc</span> <span class="p">=</span> <span class="m">0xFFFF</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">i</span> <span class="p">=</span> <span class="n">offset</span><span class="p">;</span> <span class="n">i</span> <span class="p">&lt;</span> <span class="n">offset</span> <span class="p">+</span> <span class="n">len</span><span class="p">;</span> <span class="n">i</span><span class="p">++)</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">crc</span> <span class="p">^=</span> <span class="n">data</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">j</span> <span class="p">=</span> <span class="m">0</span><span class="p">;</span> <span class="n">j</span> <span class="p">&lt;</span> <span class="m">8</span><span class="p">;</span> <span class="n">j</span><span class="p">++)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">crc</span> <span class="p">=</span> <span class="p">(</span><span class="n">crc</span> <span class="p">&amp;</span> <span class="m">1</span><span class="p">)</span> <span class="p">!=</span> <span class="m">0</span> <span class="p">?</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)((</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">1</span><span class="p">)</span> <span class="p">^</span> <span class="m">0xA001</span><span class="p">)</span> <span class="p">:</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)(</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">1</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">crc</span><span class="p">;</span> <span class="c1">// 低字节在前发送</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><hr>
+<h3 id="b14-什么是大小端c-中如何处理字节序">
+<a class="header-anchor" href="#b14-%e4%bb%80%e4%b9%88%e6%98%af%e5%a4%a7%e5%b0%8f%e7%ab%afc-%e4%b8%ad%e5%a6%82%e4%bd%95%e5%a4%84%e7%90%86%e5%ad%97%e8%8a%82%e5%ba%8f"></a>
+B14. 什么是大小端？C# 中如何处理字节序？
+</h3><p><strong>参考答案</strong>：大端 = 高字节在前（内存低地址），小端 = 低字节在前。x86 是小端机，而 Modbus 协议是大端。处理：<code>BitConverter</code>（注意 <code>IsLittleEndian</code>）、手动移位拼接，或按设备手册统一封装转换方法。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kt">short</span> <span class="n">v</span> <span class="p">=</span> <span class="p">(</span><span class="kt">short</span><span class="p">)((</span><span class="n">bHi</span> <span class="p">&lt;&lt;</span> <span class="m">8</span><span class="p">)</span> <span class="p">|</span> <span class="n">bLo</span><span class="p">);</span> <span class="c1">// 大端两字节 -&gt; Int16</span>
+</span></span></code></pre></div><p>【追问】为什么同一组字节用不同字节序解析结果会错？—— 数值高低位颠倒，如 0x1234 解析成 0x3412。</p>
+<hr>
+<h3 id="b15-进程和线程的区别">
+<a class="header-anchor" href="#b15-%e8%bf%9b%e7%a8%8b%e5%92%8c%e7%ba%bf%e7%a8%8b%e7%9a%84%e5%8c%ba%e5%88%ab"></a>
+B15. 进程和线程的区别？
+</h3><p><strong>参考答案</strong>：进程是资源分配的最小单位，有独立地址空间；线程是 CPU 调度的最小单位，共享进程内内存。进程间通信需要 IPC（管道、共享内存、Socket 等），线程间直接共享数据但有线程安全问题。上位机中：通信、解析、落库等用多线程；独立子系统可拆多进程（如服务 + 界面进程）。</p>
+<hr>
+<h3 id="b16-什么是线程安全lock-的原理">
+<a class="header-anchor" href="#b16-%e4%bb%80%e4%b9%88%e6%98%af%e7%ba%bf%e7%a8%8b%e5%ae%89%e5%85%a8lock-%e7%9a%84%e5%8e%9f%e7%90%86"></a>
+B16. 什么是线程安全？lock 的原理？
+</h3><p><strong>参考答案</strong>：多个线程并发访问共享数据时不产生脏读、错写、崩溃，即为线程安全。<code>lock(obj)</code> 基于 <code>Monitor.Enter/Exit</code>，保证同一时刻只有一个线程进入临界区。注意：<strong>锁的对象要稳定且对所有线程可见</strong>（常锁私有 readonly 对象），不要锁字符串、不要锁值类型。</p>
+<p>【加分】区分 <code>lock</code> 与 <code>Interlocked</code>、<code>volatile</code>：锁是互斥，Interlocked 是原子操作，volatile 只保证可见性。</p>
+<hr>
+<h3 id="b17-什么是死锁如何避免">
+<a class="header-anchor" href="#b17-%e4%bb%80%e4%b9%88%e6%98%af%e6%ad%bb%e9%94%81%e5%a6%82%e4%bd%95%e9%81%bf%e5%85%8d"></a>
+B17. 什么是死锁？如何避免？
+</h3><p><strong>参考答案</strong>：多个线程互相持有对方需要的锁并等待，形成循环等待，程序永久卡死。避免：① 按固定顺序加锁（排序锁）；② 锁粒度尽量小、持锁时间短；③ 用 <code>Monitor.TryEnter</code> 超时；④ 减少嵌套锁；⑤ 锁内不调用外部可能阻塞/加锁的方法。</p>
+<p>【加分】上位机实战例子：UI 线程等后台线程 + 后台线程等 UI 线程（互等）→ 用 <code>BeginInvoke</code>/<code>ConfigureAwait(false)</code> 避免。</p>
+<hr>
+<h3 id="b18-值类型和引用类型的区别什么是装箱拆箱">
+<a class="header-anchor" href="#b18-%e5%80%bc%e7%b1%bb%e5%9e%8b%e5%92%8c%e5%bc%95%e7%94%a8%e7%b1%bb%e5%9e%8b%e7%9a%84%e5%8c%ba%e5%88%ab%e4%bb%80%e4%b9%88%e6%98%af%e8%a3%85%e7%ae%b1%e6%8b%86%e7%ae%b1"></a>
+B18. 值类型和引用类型的区别？什么是装箱拆箱？
+</h3><p><strong>参考答案</strong>：值类型（int、double、struct）存栈上/内联，赋值拷贝值；引用类型（class、string、数组）存堆上，变量存引用。<strong>装箱</strong>：值类型 → object（堆上分配包装对象）；<strong>拆箱</strong>：object → 值类型。高频装箱会有 GC 压力。用泛型 <code>List&lt;T&gt;</code>、<code>ConcurrentQueue&lt;T&gt;</code> 避免装箱。</p>
+<p>【追问】string 是值类型吗？—— 引用类型，但具有值语义（不可变、== 比较内容）。</p>
+<hr>
+<h3 id="b19-什么是委托什么是事件二者的区别">
+<a class="header-anchor" href="#b19-%e4%bb%80%e4%b9%88%e6%98%af%e5%a7%94%e6%89%98%e4%bb%80%e4%b9%88%e6%98%af%e4%ba%8b%e4%bb%b6%e4%ba%8c%e8%80%85%e7%9a%84%e5%8c%ba%e5%88%ab"></a>
+B19. 什么是委托？什么是事件？二者的区别？
+</h3><p><strong>参考答案</strong>：委托是&quot;方法的类型&quot;，封装方法引用，可多播（<code>+=</code>）；事件是<strong>基于委托的发布-订阅机制</strong>，只有声明它的类才能触发（<code>Invoke</code>），外部只能 <code>+=</code>/<code>-=</code>。区别：事件的封装性更强，防止外部随意调用。上位机中常用事件把&quot;数据到达&quot;&ldquo;掉线&quot;通知给界面层，实现解耦。</p>
+<p>【加分】能提 <code>EventHandler&lt;T&gt;</code>、事件引发要判空、异常会中断后续订阅者（try-catch 或逐个调用）。</p>
+<hr>
+<h3 id="b20-asyncawait-的原理">
+<a class="header-anchor" href="#b20-asyncawait-%e7%9a%84%e5%8e%9f%e7%90%86"></a>
+B20. async/await 的原理？
+</h3><p><strong>参考答案</strong>：编译器将 async 方法编译为<strong>状态机</strong>。执行到 await 时，若任务未完成则挂起方法、立即返回；任务完成回调继续执行后续代码。后续代码运行的线程由 <code>SynchronizationContext</code> 决定：UI 上下文下会回到 UI 线程（所以 await 后可直接操作控件）；类库中用 <code>ConfigureAwait(false)</code> 避免回 UI 线程和潜在死锁。</p>
+<p>【加分】答出&quot;async 不改变方法同步部分的线程，只是不阻塞调用线程；async void 只用于事件处理器，异常难捕获&rdquo;。</p>
+<hr>
+<h3 id="b21-task-和-thread-有什么区别什么是线程池">
+<a class="header-anchor" href="#b21-task-%e5%92%8c-thread-%e6%9c%89%e4%bb%80%e4%b9%88%e5%8c%ba%e5%88%ab%e4%bb%80%e4%b9%88%e6%98%af%e7%ba%bf%e7%a8%8b%e6%b1%a0"></a>
+B21. Task 和 Thread 有什么区别？什么是线程池？
+</h3><p><strong>参考答案</strong>：Thread 是直接操作系统线程，创建/销毁开销大；Task 是异步工作单元，由<strong>线程池</strong>调度执行，轻量、可组合（ContinueWith、await）。线程池预先创建并复用线程，避免频繁创建销毁。IO 密集（Socket、串口读写）用异步 IO + Task；计算密集任务量不大时也适合线程池。</p>
+<p>【追问】线程池线程数有上限吗？—— 有默认上限（逻辑核数的倍数），任务排队；大量阻塞会让池膨胀，所以避免在线程池线程里同步等待（如 <code>Task.Wait()</code> 阻塞线程池线程是坑）。</p>
+<hr>
+<h3 id="b22-gc-的原理上位机程序如何减少-gc-压力">
+<a class="header-anchor" href="#b22-gc-%e7%9a%84%e5%8e%9f%e7%90%86%e4%b8%8a%e4%bd%8d%e6%9c%ba%e7%a8%8b%e5%ba%8f%e5%a6%82%e4%bd%95%e5%87%8f%e5%b0%91-gc-%e5%8e%8b%e5%8a%9b"></a>
+B22. GC 的原理？上位机程序如何减少 GC 压力？
+</h3><p><strong>参考答案</strong>：GC 分代回收（0/1/2 代），跟踪堆上对象引用，回收不可达对象并压缩堆。减少压力：① 少装箱（泛型）；② 大对象（&gt;85,000 字节，约 83KB）进 LOH，尽量避免频繁创建；③ 用 <code>ArrayPool&lt;byte&gt;</code> 复用通信缓冲区；④ 高频循环避免闭包和 lambda 分配；⑤ 及时释放非托管资源（IDisposable）；⑥ 通信解析用 <code>Span&lt;byte&gt;</code> 避免复制。</p>
+<p>【加分】能说明 SerialPort/Socket 接收缓冲区用池化，是上位机高频通信场景的关键优化。</p>
+<hr>
+<h3 id="b23-什么是生产者-消费者模式怎么实现">
+<a class="header-anchor" href="#b23-%e4%bb%80%e4%b9%88%e6%98%af%e7%94%9f%e4%ba%a7%e8%80%85-%e6%b6%88%e8%b4%b9%e8%80%85%e6%a8%a1%e5%bc%8f%e6%80%8e%e4%b9%88%e5%ae%9e%e7%8e%b0"></a>
+B23. 什么是生产者-消费者模式？怎么实现？
+</h3><p><strong>参考答案</strong>：生产者线程只负责产生数据（如接收字节），消费者线程负责处理（解析、落库、更新 UI），中间用<strong>线程安全队列</strong>解耦，速率不匹配时队列缓冲。C# 实现：<code>BlockingCollection&lt;T&gt;</code>（内部是 ConcurrentQueue，支持阻塞 Take 和有界容量）。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="n">BlockingCollection</span><span class="p">&lt;</span><span class="kt">byte</span><span class="p">[]&gt;</span> <span class="n">queue</span> <span class="p">=</span> <span class="k">new</span><span class="p">(</span><span class="m">1000</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="n">Task</span><span class="p">.</span><span class="n">Run</span><span class="p">(()</span> <span class="p">=&gt;</span> <span class="p">{</span> <span class="k">foreach</span> <span class="p">(</span><span class="kt">var</span> <span class="n">f</span> <span class="k">in</span> <span class="n">queue</span><span class="p">.</span><span class="n">GetConsumingEnumerable</span><span class="p">())</span> <span class="n">Process</span><span class="p">(</span><span class="n">f</span><span class="p">);</span> <span class="p">});</span>
+</span></span><span class="line"><span class="cl"><span class="n">queue</span><span class="p">.</span><span class="n">Add</span><span class="p">(</span><span class="n">frame</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="n">queue</span><span class="p">.</span><span class="n">CompleteAdding</span><span class="p">();</span> <span class="c1">// 结束</span>
+</span></span></code></pre></div><p>【加分】答出有界队列防内存暴涨；退出流程：CompleteAdding → 消费完剩余 → 等待任务结束。</p>
+<hr>
+<h3 id="b24-你用过哪些设计模式单例要注意什么">
+<a class="header-anchor" href="#b24-%e4%bd%a0%e7%94%a8%e8%bf%87%e5%93%aa%e4%ba%9b%e8%ae%be%e8%ae%a1%e6%a8%a1%e5%bc%8f%e5%8d%95%e4%be%8b%e8%a6%81%e6%b3%a8%e6%84%8f%e4%bb%80%e4%b9%88"></a>
+B24. 你用过哪些设计模式？单例要注意什么？
+</h3><p><strong>参考答案</strong>：工控上位机常用：<strong>单例</strong>（通信管理器、配置中心，全局唯一）、<strong>观察者/事件</strong>（数据变化通知 UI）、<strong>策略</strong>（不同协议可替换）、<strong>工厂</strong>（按设备类型创建驱动）、<strong>状态机</strong>（设备运行/报警状态）、<strong>模板方法</strong>（统一采集流程）。单例注意：线程安全（<code>Lazy&lt;T&gt;</code> 或静态初始化）、避免持有 UI 引用导致泄漏。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kd">public</span> <span class="kd">sealed</span> <span class="k">class</span> <span class="nc">CommManager</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">private</span> <span class="kd">static</span> <span class="k">readonly</span> <span class="n">Lazy</span><span class="p">&lt;</span><span class="n">CommManager</span><span class="p">&gt;</span> <span class="n">_inst</span> <span class="p">=</span> <span class="k">new</span><span class="p">(()</span> <span class="p">=&gt;</span> <span class="k">new</span> <span class="n">CommManager</span><span class="p">());</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">public</span> <span class="kd">static</span> <span class="n">CommManager</span> <span class="n">Instance</span> <span class="p">=&gt;</span> <span class="n">_inst</span><span class="p">.</span><span class="n">Value</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">private</span> <span class="n">CommManager</span><span class="p">()</span> <span class="p">{</span> <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><hr>
+<h3 id="b25-wpf-中什么是依赖属性为什么要用">
+<a class="header-anchor" href="#b25-wpf-%e4%b8%ad%e4%bb%80%e4%b9%88%e6%98%af%e4%be%9d%e8%b5%96%e5%b1%9e%e6%80%a7%e4%b8%ba%e4%bb%80%e4%b9%88%e8%a6%81%e7%94%a8"></a>
+B25. WPF 中什么是依赖属性？为什么要用？
+</h3><p><strong>参考答案</strong>：依赖属性（DependencyProperty）是 WPF 属性系统的核心：值存储于属性系统（依赖属性表）而非字段，支持<strong>数据绑定、样式、模板、动画、默认值/继承</strong>。普通 CLR 属性不支持绑定和继承。界面场景（控件宽度、数据项）都用依赖属性。</p>
+<p>【追问】依赖属性和普通属性性能？—— 依赖属性按需存储（未设置的值不占内存），大量元素场景内存更优。</p>
+<hr>
+<h3 id="b26-数据绑定和-inotifypropertychanged-的关系">
+<a class="header-anchor" href="#b26-%e6%95%b0%e6%8d%ae%e7%bb%91%e5%ae%9a%e5%92%8c-inotifypropertychanged-%e7%9a%84%e5%85%b3%e7%b3%bb"></a>
+B26. 数据绑定和 INotifyPropertyChanged 的关系？
+</h3><p><strong>参考答案</strong>：绑定建立&quot;目标（控件属性）← 源（业务对象属性）&ldquo;的连接。默认绑定源必须实现 <code>INotifyPropertyChanged</code>，属性 setter 中触发 <code>PropertyChanged</code>，绑定引擎收到通知后刷新控件。不实现的话，源变化 UI 不会自动更新。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kd">public</span> <span class="k">class</span> <span class="nc">DeviceViewModel</span> <span class="p">:</span> <span class="n">INotifyPropertyChanged</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">private</span> <span class="kt">double</span> <span class="n">_temp</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">public</span> <span class="kt">double</span> <span class="n">Temp</span> <span class="p">{</span> <span class="k">get</span> <span class="p">=&gt;</span> <span class="n">_temp</span><span class="p">;</span> <span class="k">set</span> <span class="p">{</span> <span class="n">_temp</span> <span class="p">=</span> <span class="k">value</span><span class="p">;</span> <span class="n">OnPropertyChanged</span><span class="p">(</span><span class="n">nameof</span><span class="p">(</span><span class="n">Temp</span><span class="p">));</span> <span class="p">}</span> <span class="p">}</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">public</span> <span class="k">event</span> <span class="n">PropertyChangedEventHandler</span> <span class="n">PropertyChanged</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>【追问】WPF 默认绑定方向和更新时机？—— 默认取决于目标依赖属性的默认模式，多数是 OneWay，TextBox.Text 等为 TwoWay；更新时机 <code>UpdateSourceTrigger.PropertyChanged/Default</code>。
+【加分】能说 WinForms 对应的是 BindingSource + INotifyPropertyChanged，原理类似。</p>
+<hr>
+<h3 id="b27-icommand-是什么mvvm-的好处">
+<a class="header-anchor" href="#b27-icommand-%e6%98%af%e4%bb%80%e4%b9%88mvvm-%e7%9a%84%e5%a5%bd%e5%a4%84"></a>
+B27. ICommand 是什么？MVVM 的好处？
+</h3><p><strong>参考答案</strong>：ICommand 把&quot;动作&quot;封装成可绑定的命令对象（Execute/CanExecute），供 Button 等控件绑定，替代事件处理器。MVVM 把界面（View）、数据状态（ViewModel）、逻辑/模型（Model）分离：可测试、可复用、界面与逻辑解耦。上位机中 MVVM 适合复杂组态界面；简单工具型界面用 WinForms 事件驱动也完全够。</p>
+<p>【加分】能提 <code>RelayCommand</code>（ICommand 的通用实现）用 Action/Action<!-- raw HTML omitted --> 封装。</p>
+<hr>
+<h3 id="b28-net-的定时器有哪几种分别运行在哪个线程">
+<a class="header-anchor" href="#b28-net-%e7%9a%84%e5%ae%9a%e6%97%b6%e5%99%a8%e6%9c%89%e5%93%aa%e5%87%a0%e7%a7%8d%e5%88%86%e5%88%ab%e8%bf%90%e8%a1%8c%e5%9c%a8%e5%93%aa%e4%b8%aa%e7%ba%bf%e7%a8%8b"></a>
+B28. .NET 的定时器有哪几种？分别运行在哪个线程？
+</h3><p><strong>参考答案</strong>：<code>System.Windows.Forms.Timer</code>（UI 线程，WinForms）、<code>System.Threading.Timer</code>（线程池回调）、<code>DispatcherTimer</code>（WPF UI 线程）、<code>System.Timers.Timer</code>（线程池，可配 SynchronizingObject）。UI Timer 的 Tick 里做耗时操作会卡界面；后台轮询用 Threading.Timer。</p>
+<p>【加分】上位机轮询设备推荐：独立后台线程 + 循环/等待（如 <code>await Task.Delay</code> + CancellationToken），可控性最好。</p>
+<hr>
+<h3 id="b29-你怎么做日志工控上位机日志要记录哪些内容">
+<a class="header-anchor" href="#b29-%e4%bd%a0%e6%80%8e%e4%b9%88%e5%81%9a%e6%97%a5%e5%bf%97%e5%b7%a5%e6%8e%a7%e4%b8%8a%e4%bd%8d%e6%9c%ba%e6%97%a5%e5%bf%97%e8%a6%81%e8%ae%b0%e5%bd%95%e5%93%aa%e4%ba%9b%e5%86%85%e5%ae%b9"></a>
+B29. 你怎么做日志？工控上位机日志要记录哪些内容？
+</h3><p><strong>参考答案</strong>：用 NLog/Serilog，配置文件滚动归档（按天/大小、保留 N 份）。除了常规 Info/Error，上位机要记：<strong>收发报文 HEX</strong>（排查协议问题第一手段）、设备上下线/重连事件、点位异常、操作日志（谁改了参数）。全局异常钩子（ThreadException / UnhandledException / DispatcherUnhandledException）统一兜底。</p>
+<hr>
+<h3 id="b30-数据库操作要注意什么什么是连接池">
+<a class="header-anchor" href="#b30-%e6%95%b0%e6%8d%ae%e5%ba%93%e6%93%8d%e4%bd%9c%e8%a6%81%e6%b3%a8%e6%84%8f%e4%bb%80%e4%b9%88%e4%bb%80%e4%b9%88%e6%98%af%e8%bf%9e%e6%8e%a5%e6%b1%a0"></a>
+B30. 数据库操作要注意什么？什么是连接池？
+</h3><p><strong>参考答案</strong>：① 参数化查询防注入；② 批量写入（攒批）避免逐条事务；③ 连接用完即还（using），让<strong>连接池</strong>复用连接，避免频繁建连的开销（TCP 握手 + 认证）；④ 大数据量查询用分页；⑤ 采集数据可缓存到内存定时落库。SQL Server/SQLite/MySQL 默认有连接池，控制连接字符串相同才复用。</p>
+<hr>
+<h3 id="b31-设备返回的数据含中文界面乱码怎么办">
+<a class="header-anchor" href="#b31-%e8%ae%be%e5%a4%87%e8%bf%94%e5%9b%9e%e7%9a%84%e6%95%b0%e6%8d%ae%e5%90%ab%e4%b8%ad%e6%96%87%e7%95%8c%e9%9d%a2%e4%b9%b1%e7%a0%81%e6%80%8e%e4%b9%88%e5%8a%9e"></a>
+B31. 设备返回的数据含中文，界面乱码怎么办？
+</h3><p><strong>参考答案</strong>：先确认设备编码（工控设备多为 GB2312/GBK，也有 UTF-8），再按编码解码，并保证收发两端统一：</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// .NET Core/.NET 5+ 使用 GB2312 前必须先注册代码页提供程序</span>
+</span></span><span class="line"><span class="cl"><span class="n">Encoding</span><span class="p">.</span><span class="n">RegisterProvider</span><span class="p">(</span><span class="n">CodePagesEncodingProvider</span><span class="p">.</span><span class="n">Instance</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">text</span> <span class="p">=</span> <span class="n">Encoding</span><span class="p">.</span><span class="n">GetEncoding</span><span class="p">(</span><span class="s">&#34;GB2312&#34;</span><span class="p">).</span><span class="n">GetString</span><span class="p">(</span><span class="n">bytes</span><span class="p">);</span>
+</span></span></code></pre></div><p>排查思路：先把原始字节打 HEX 日志——GB2312 中文是 2 字节且高位 ≥ 0x80，看字节规律就能判断是不是编码问题、是哪种编码。</p>
+<p>【加分】能说出&quot;先抓 HEX 判断编码，再定解码方式&rdquo;，比直接猜编码专业得多。</p>
+<hr>
+<h3 id="b32-设备的状态寄存器怎么按位解析出各个状态">
+<a class="header-anchor" href="#b32-%e8%ae%be%e5%a4%87%e7%9a%84%e7%8a%b6%e6%80%81%e5%af%84%e5%ad%98%e5%99%a8%e6%80%8e%e4%b9%88%e6%8c%89%e4%bd%8d%e8%a7%a3%e6%9e%90%e5%87%ba%e5%90%84%e4%b8%aa%e7%8a%b6%e6%80%81"></a>
+B32. 设备的状态寄存器怎么按位解析出各个状态？
+</h3><p><strong>参考答案</strong>：状态字 16 位，每一位代表一个状态（如位 0=运行、位 1=报警、位 2=手/自动），用位运算解析：</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kt">ushort</span> <span class="n">status</span> <span class="p">=</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)((</span><span class="n">bHi</span> <span class="p">&lt;&lt;</span> <span class="m">8</span><span class="p">)</span> <span class="p">|</span> <span class="n">bLo</span><span class="p">);</span>   <span class="c1">// 大端组字</span>
+</span></span><span class="line"><span class="cl"><span class="kt">bool</span> <span class="n">isRunning</span> <span class="p">=</span> <span class="p">(</span><span class="n">status</span> <span class="p">&amp;</span> <span class="m">0x0001</span><span class="p">)</span> <span class="p">!=</span> <span class="m">0</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kt">bool</span> <span class="n">isAlarm</span>   <span class="p">=</span> <span class="p">(</span><span class="n">status</span> <span class="p">&amp;</span> <span class="m">0x0002</span><span class="p">)</span> <span class="p">!=</span> <span class="m">0</span><span class="p">;</span>
+</span></span></code></pre></div><p>工程上把&quot;位号 + 含义&quot;做成点位配置（BitIndex、Description），不要写死魔法数字。</p>
+<p>【加分】能提&quot;同时支持按位取反、多位组合判断（如 0x000C 表示模式）&quot;。</p>
+<hr>
+<h3 id="b33-modbus-返回异常响应怎么办异常码有哪些">
+<a class="header-anchor" href="#b33-modbus-%e8%bf%94%e5%9b%9e%e5%bc%82%e5%b8%b8%e5%93%8d%e5%ba%94%e6%80%8e%e4%b9%88%e5%8a%9e%e5%bc%82%e5%b8%b8%e7%a0%81%e6%9c%89%e5%93%aa%e4%ba%9b"></a>
+B33. Modbus 返回异常响应怎么办？异常码有哪些？
+</h3><p><strong>参考答案</strong>：从站返回的响应功能码 = 请求功能码 | 0x80，后面跟 1 字节异常码：</p>
+<table>
+	<thead>
+			<tr>
+					<th>异常码</th>
+					<th>含义</th>
+					<th>常见原因</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>0x01</td>
+					<td>非法功能</td>
+					<td>从站不支持该功能码</td>
+			</tr>
+			<tr>
+					<td>0x02</td>
+					<td>非法数据地址</td>
+					<td>起始地址+数量超范围</td>
+			</tr>
+			<tr>
+					<td>0x03</td>
+					<td>非法数据值</td>
+					<td>写入值/数量不合法</td>
+			</tr>
+			<tr>
+					<td>0x04</td>
+					<td>从站设备故障</td>
+					<td>设备内部错误</td>
+			</tr>
+			<tr>
+					<td>0x05</td>
+					<td>确认</td>
+					<td>长任务处理中</td>
+			</tr>
+			<tr>
+					<td>0x06</td>
+					<td>从站忙</td>
+					<td>稍后重试</td>
+			</tr>
+	</tbody>
+</table>
+<p>处理：解析异常码记日志、按码定位问题（改地址范围/数量/功能码），不要盲目死循环重试。</p>
+<hr>
+<h3 id="b34-winforms-的-datagridview-加载几万行数据卡顿怎么优化">
+<a class="header-anchor" href="#b34-winforms-%e7%9a%84-datagridview-%e5%8a%a0%e8%bd%bd%e5%87%a0%e4%b8%87%e8%a1%8c%e6%95%b0%e6%8d%ae%e5%8d%a1%e9%a1%bf%e6%80%8e%e4%b9%88%e4%bc%98%e5%8c%96"></a>
+B34. WinForms 的 DataGridView 加载几万行数据卡顿，怎么优化？
+</h3><p><strong>参考答案</strong>：① 用<strong>虚拟模式</strong>（<code>VirtualMode = true</code> + <code>CellValueNeeded</code> 按需取数），不一次性建行；② 避免逐行 Add，先填 DataTable/List 再整体绑定，或用 <code>SuspendLayout/ResumeLayout</code> 包住批量添加；③ 关闭不必要的自动列宽（<code>AutoSizeColumnsMode = None</code>）；④ 分页或按需加载；⑤ 高频刷新时只更新变化的单元格，不整表刷新。</p>
+<p>【加分】对比 WPF DataGrid 的虚拟化（<code>VirtualizingStackPanel</code> + ObservableCollection），原理一样：<strong>只渲染/创建可见部分</strong>。</p>
+<hr>
+<h3 id="b35-winforms-的线程模型消息循环是什么为什么后台线程不能直接操作控件">
+<a class="header-anchor" href="#b35-winforms-%e7%9a%84%e7%ba%bf%e7%a8%8b%e6%a8%a1%e5%9e%8b%e6%b6%88%e6%81%af%e5%be%aa%e7%8e%af%e6%98%af%e4%bb%80%e4%b9%88%e4%b8%ba%e4%bb%80%e4%b9%88%e5%90%8e%e5%8f%b0%e7%ba%bf%e7%a8%8b%e4%b8%8d%e8%83%bd%e7%9b%b4%e6%8e%a5%e6%93%8d%e4%bd%9c%e6%8e%a7%e4%bb%b6"></a>
+B35. WinForms 的线程模型/消息循环是什么？为什么后台线程不能直接操作控件？
+</h3><p><strong>参考答案</strong>：WinForms 基于 Windows 消息循环：<code>Application.Run</code> 启动消息泵，UI 线程从消息队列取消息（绘制、鼠标、定时器）分发给对应控件。后台线程要操作控件，必须 <code>Invoke/BeginInvoke</code> 把调用封送到 UI 线程（内部通过 PostMessage 投递到消息队列），所以不会并发访问控件。理解了这点，就明白&quot;后台线程直接改控件会抛异常/行为异常&quot;的根因。</p>
+<p>【加分】提 <code>Control.CheckForIllegalCrossThreadCalls</code>（调试期可开，生产环境不要依赖它兜底）；WPF 的 Dispatcher 与 WinForms 消息循环是同一套思想的不同实现。</p>
+<hr>
+<h2 id="二进阶题20-题">
+<a class="header-anchor" href="#%e4%ba%8c%e8%bf%9b%e9%98%b6%e9%a2%9820-%e9%a2%98"></a>
+二、进阶题（20 题）
+</h2><h3 id="a1-让你设计一个支持多设备多协议的数据采集系统怎么架构">
+<a class="header-anchor" href="#a1-%e8%ae%a9%e4%bd%a0%e8%ae%be%e8%ae%a1%e4%b8%80%e4%b8%aa%e6%94%af%e6%8c%81%e5%a4%9a%e8%ae%be%e5%a4%87%e5%a4%9a%e5%8d%8f%e8%ae%ae%e7%9a%84%e6%95%b0%e6%8d%ae%e9%87%87%e9%9b%86%e7%b3%bb%e7%bb%9f%e6%80%8e%e4%b9%88%e6%9e%b6%e6%9e%84"></a>
+A1. 让你设计一个支持多设备、多协议的数据采集系统，怎么架构？
+</h3><p><strong>参考答案</strong>：分层 + 驱动化：</p>
+<ul>
+<li><strong>驱动层</strong>：每种设备/协议一个&quot;驱动类&quot;，实现统一接口 <code>IDeviceDriver</code>（连接/断开/读点位/写点位），内部封装串口/Socket/Modbus/私有协议；</li>
+<li><strong>采集调度层</strong>：按点位配置生成轮询任务，线程池/定时器调度，串口半双工总线串行轮询，网络设备可并行；</li>
+<li><strong>协议/点位层</strong>：点位配置（XML/JSON/DB）→ 点位对象，统一 Tag 模型；</li>
+<li><strong>数据层</strong>：实时值内存字典（线程安全）、历史批量落库；</li>
+<li><strong>业务/展示层</strong>：事件通知 UI 刷新、报警判断。</li>
+<li><strong>扩展性</strong>：新增设备 = 新增一个驱动类 + 点位配置，不改核心代码（策略/工厂 + 依赖注入）。</li>
+</ul>
+<p>【加分】能画出分层图并讲清楚&quot;设备无关的 Tag 抽象&quot;是架构核心。</p>
+<hr>
+<h3 id="a2-如何保证数据采集的实时性">
+<a class="header-anchor" href="#a2-%e5%a6%82%e4%bd%95%e4%bf%9d%e8%af%81%e6%95%b0%e6%8d%ae%e9%87%87%e9%9b%86%e7%9a%84%e5%ae%9e%e6%97%b6%e6%80%a7"></a>
+A2. 如何保证数据采集的实时性？
+</h3><p><strong>参考答案</strong>：① 采集线程独立，不被 UI 阻塞（数据到达即进队列）；② 解析/落库异步化，接收线程只做最轻的事；③ 串口轮询周期按总线速率合理设计（算好一帧耗时，留余量）；④ 关键设备可优先轮询或中断触发式上报；⑤ 避免 lock 长时间持锁阻塞采集；⑥ UI 展示采样降频（如 10Hz 刷新），不与采集同频，防止互相拖累。</p>
+<p>【加分】答&quot;实时性是相对的，轮询周期+处理耗时 &lt; 采样要求周期才算达标&quot;，能举例计算。</p>
+<hr>
+<h3 id="a3-高频数据如每秒上千点如何存储和展示">
+<a class="header-anchor" href="#a3-%e9%ab%98%e9%a2%91%e6%95%b0%e6%8d%ae%e5%a6%82%e6%af%8f%e7%a7%92%e4%b8%8a%e5%8d%83%e7%82%b9%e5%a6%82%e4%bd%95%e5%ad%98%e5%82%a8%e5%92%8c%e5%b1%95%e7%a4%ba"></a>
+A3. 高频数据（如每秒上千点）如何存储和展示？
+</h3><p><strong>参考答案</strong>：<strong>存储</strong>：内存环形缓冲/批量队列 → 定时批量写库（每秒/每 5 秒一次）；大量时序数据用时序库（InfluxDB/TDengine）或分表。<strong>展示</strong>：图表<strong>降采样</strong>（抽点/最大值最小值抽帧/LTTB），只画屏幕分辨率需要的点数；列表用虚拟化；不要每个点触发一次 UI 更新，用批量通知/定时快照刷新。</p>
+<p>【加分】能说出&quot;一条曲线 10 万点画不出来，屏幕只有 1920 像素，所以按像素降采样再画&quot;的直觉。</p>
+<hr>
+<h3 id="a4-通信层如何设计得可扩展从串口切网口换协议都不改上层">
+<a class="header-anchor" href="#a4-%e9%80%9a%e4%bf%a1%e5%b1%82%e5%a6%82%e4%bd%95%e8%ae%be%e8%ae%a1%e5%be%97%e5%8f%af%e6%89%a9%e5%b1%95%e4%bb%8e%e4%b8%b2%e5%8f%a3%e5%88%87%e7%bd%91%e5%8f%a3%e6%8d%a2%e5%8d%8f%e8%ae%ae%e9%83%bd%e4%b8%8d%e6%94%b9%e4%b8%8a%e5%b1%82"></a>
+A4. 通信层如何设计得可扩展（从串口切网口、换协议都不改上层）？
+</h3><p><strong>参考答案</strong>：抽象出<strong>传输层接口</strong>和<strong>协议层接口</strong>：</p>
+<ul>
+<li><code>ITransport</code>（Open/Close/Send/Receive，实现 SerialPortTransport、TcpTransport）；</li>
+<li><code>IProtocol</code>（BuildFrame/ParseFrame，实现 ModbusRtuProtocol、ModbusTcpProtocol、VendorProtocol）；</li>
+<li>组合成 <code>IDeviceDriver</code>，上层只面对统一的&quot;读点位/写点位&quot;API。</li>
+<li>选型通过工厂 + 配置驱动。这样换通信介质/换协议只动配置和驱动，业务层零改动。</li>
+</ul>
+<p>【加分】用装饰器给传输加日志/重试/统计，体现设计能力。</p>
+<hr>
+<h3 id="a5-如果设备报文不完整或粘包你的帧解析器怎么设计状态机解析">
+<a class="header-anchor" href="#a5-%e5%a6%82%e6%9e%9c%e8%ae%be%e5%a4%87%e6%8a%a5%e6%96%87%e4%b8%8d%e5%ae%8c%e6%95%b4%e6%88%96%e7%b2%98%e5%8c%85%e4%bd%a0%e7%9a%84%e5%b8%a7%e8%a7%a3%e6%9e%90%e5%99%a8%e6%80%8e%e4%b9%88%e8%ae%be%e8%ae%a1%e7%8a%b6%e6%80%81%e6%9c%ba%e8%a7%a3%e6%9e%90"></a>
+A5. 如果设备报文不完整或粘包，你的帧解析器怎么设计？（状态机解析）
+</h3><p><strong>参考答案</strong>：用<strong>累积缓冲 + 状态机</strong>：① 查找帧头 → ② 读长度字段 → ③ 等够&quot;帧头+长度&quot;字节数 → ④ 校验（CRC/校验和）→ ⑤ 通过则出帧，失败则滑动 1 字节重新找帧头。状态：WaitHead → WaitLen → WaitData → Verify。配合超时：半帧停留超过帧间隔（如 3.5 字符时间）清空缓冲。</p>
+<p>【加分】说出&quot;校验失败不要直接丢弃整包，向后滑动一位重新同步&quot;的经验，抗干扰强。</p>
+<hr>
+<h3 id="a6-心跳超时重连机制具体怎么设计超时如何不阻塞主流程">
+<a class="header-anchor" href="#a6-%e5%bf%83%e8%b7%b3%e8%b6%85%e6%97%b6%e9%87%8d%e8%bf%9e%e6%9c%ba%e5%88%b6%e5%85%b7%e4%bd%93%e6%80%8e%e4%b9%88%e8%ae%be%e8%ae%a1%e8%b6%85%e6%97%b6%e5%a6%82%e4%bd%95%e4%b8%8d%e9%98%bb%e5%a1%9e%e4%b8%bb%e6%b5%81%e7%a8%8b"></a>
+A6. 心跳、超时、重连机制具体怎么设计？超时如何不阻塞主流程？
+</h3><p><strong>参考答案</strong>：发送用<strong>异步</strong>（await 或回调），不阻塞；响应用 <code>TaskCompletionSource</code> + 定时器（或 CancellationToken + 超时）实现&quot;发请求→等响应→超时抛错&quot;；心跳独立定时器线程；连续 N 次超时判定掉线 → 进入重连循环（指数退避）。所有等待都基于 CancellationToken，程序退出时统一取消。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// 示意：请求响应 + 超时</span>
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">tcs</span> <span class="p">=</span> <span class="k">new</span> <span class="n">TaskCompletionSource</span><span class="p">&lt;</span><span class="kt">byte</span><span class="p">[]&gt;();</span>
+</span></span><span class="line"><span class="cl"><span class="n">_send</span><span class="p">(</span><span class="n">device</span><span class="p">,</span> <span class="n">frame</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">var</span> <span class="n">cts</span> <span class="p">=</span> <span class="k">new</span> <span class="n">CancellationTokenSource</span><span class="p">(</span><span class="m">500</span><span class="p">);</span> <span class="c1">// 500ms 超时</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">var</span> <span class="n">reg</span> <span class="p">=</span> <span class="n">cts</span><span class="p">.</span><span class="n">Token</span><span class="p">.</span><span class="n">Register</span><span class="p">(()</span> <span class="p">=&gt;</span> <span class="n">tcs</span><span class="p">.</span><span class="n">TrySetException</span><span class="p">(</span><span class="k">new</span> <span class="n">TimeoutException</span><span class="p">(</span><span class="s">&#34;响应超时&#34;</span><span class="p">)));</span>
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">resp</span> <span class="p">=</span> <span class="k">await</span> <span class="n">tcs</span><span class="p">.</span><span class="n">Task</span><span class="p">;</span> <span class="c1">// 无论正常/超时返回，using 都会释放注册，防止回调累积</span>
+</span></span></code></pre></div><p>【加分】强调&quot;超时必须可取消、可测试，不能用 Thread.Sleep 硬等&quot;。</p>
+<hr>
+<h3 id="a7-几万个点位实时刷新-ui-会卡怎么优化">
+<a class="header-anchor" href="#a7-%e5%87%a0%e4%b8%87%e4%b8%aa%e7%82%b9%e4%bd%8d%e5%ae%9e%e6%97%b6%e5%88%b7%e6%96%b0-ui-%e4%bc%9a%e5%8d%a1%e6%80%8e%e4%b9%88%e4%bc%98%e5%8c%96"></a>
+A7. 几万个点位实时刷新 UI 会卡，怎么优化？
+</h3><p><strong>参考答案</strong>：① <strong>批量通知</strong>：点位变化先入列表，UI 定时器（如 100ms）统一刷新一次，避免每个点位触发重绘；② <strong>绑定/集合优化</strong>：WPF 用虚拟化（VirtualizingStackPanel）、只更新变化的属性；③ <strong>分层刷新</strong>：关键点位高频刷新、普通点位低频；④ <strong>图表降采样</strong>；⑤ 用 <code>INotifyPropertyChanged</code> 但一次变更批量触发（或用 <code>PropertyChanged</code> 聚合）；⑥ 避免在绑定 setter 里做重活。</p>
+<p>【加分】能说&quot;UI 刷新频率匹配人眼（10~20Hz 足够），采集再快也按需展示&quot;。</p>
+<hr>
+<h3 id="a8-上位机突然断电崩溃数据怎么保证不丢">
+<a class="header-anchor" href="#a8-%e4%b8%8a%e4%bd%8d%e6%9c%ba%e7%aa%81%e7%84%b6%e6%96%ad%e7%94%b5%e5%b4%a9%e6%ba%83%e6%95%b0%e6%8d%ae%e6%80%8e%e4%b9%88%e4%bf%9d%e8%af%81%e4%b8%8d%e4%b8%a2"></a>
+A8. 上位机突然断电/崩溃，数据怎么保证不丢？
+</h3><p><strong>参考答案</strong>：分层保障：① 采集数据先写<strong>内存缓冲 + 周期性落盘</strong>（如 WAL 日志文件追加写），崩溃后启动时回放；② 关键报警/事件实时写 SQLite（本地库事务小、单条快）；③ 批量入库时控制批次大小，避免最后一秒数据全丢；④ 数据库用事务，日志先行（重做日志）；⑤ 服务进程崩溃由守护进程/看门狗拉起。目标：<strong>最多丢&quot;最后一批在途数据&quot;，且可检测缺口</strong>。</p>
+<p>【加分】能提&quot;设备侧也有缓存/掉电保持，上位机尽量做成可补传/可对账&quot;。</p>
+<hr>
+<h3 id="a9-全局异常捕获怎么做线上出问题怎么排查">
+<a class="header-anchor" href="#a9-%e5%85%a8%e5%b1%80%e5%bc%82%e5%b8%b8%e6%8d%95%e8%8e%b7%e6%80%8e%e4%b9%88%e5%81%9a%e7%ba%bf%e4%b8%8a%e5%87%ba%e9%97%ae%e9%a2%98%e6%80%8e%e4%b9%88%e6%8e%92%e6%9f%a5"></a>
+A9. 全局异常捕获怎么做？线上出问题怎么排查？
+</h3><p><strong>参考答案</strong>：挂全局钩子（B29 所列），记录<strong>异常堆栈 + 上下文（设备、点位、报文）</strong>。排查流程：① 看日志错误级别和堆栈；② 看收发报文定位协议问题；③ 查数据库写入是否中断；④ 用调试器/Dump 分析（内存泄漏、死锁）；⑤ 加埋点复现。核心是<strong>日志信息要全</strong>：时间、线程、设备、操作、原始数据。</p>
+<hr>
+<h3 id="a10-没有真实设备你怎么测试通信程序">
+<a class="header-anchor" href="#a10-%e6%b2%a1%e6%9c%89%e7%9c%9f%e5%ae%9e%e8%ae%be%e5%a4%87%e4%bd%a0%e6%80%8e%e4%b9%88%e6%b5%8b%e8%af%95%e9%80%9a%e4%bf%a1%e7%a8%8b%e5%ba%8f"></a>
+A10. 没有真实设备，你怎么测试通信程序？
+</h3><p><strong>参考答案</strong>：① 软件模拟：Modbus Slave（模拟从站）/ Modbus Poll（模拟主站）、串口调试助手；② 虚拟串口：VSPD/com0com 成对虚拟串口，把上位机串口接回环测试；③ 网络调试助手（NetAssist）模拟 TCP 服务端/客户端；④ Wireshark 抓包验证报文；⑤ 单元测试：协议组帧/解析函数纯逻辑测试；⑥ 自写模拟器：按手册实现一帧帧回复，测试异常帧/粘包/校验错误。</p>
+<p>【加分】能说出&quot;用回环+模拟器覆盖正常、超时、CRC 错误、粘包四种场景&quot;的测试清单。</p>
+<hr>
+<h3 id="a11-wpf-界面卡顿的排查思路">
+<a class="header-anchor" href="#a11-wpf-%e7%95%8c%e9%9d%a2%e5%8d%a1%e9%a1%bf%e7%9a%84%e6%8e%92%e6%9f%a5%e6%80%9d%e8%b7%af"></a>
+A11. WPF 界面卡顿的排查思路？
+</h3><p><strong>参考答案</strong>：① 先确认是<strong>UI 线程忙</strong>还是<strong>渲染慢</strong>：UI 忙用 Visual Studio 诊断/<code>Dispatcher</code> 探查，渲染慢看 GPU/效果；② 常见原因：绑定频繁刷新、集合无虚拟化、布局抖动、图片解码、特效滥用；③ 用 Performance Profiler、WPF Trace 或 ETW 分析；④ 对症：降刷新频率、批量更新、虚拟化、降采样、简化模板。</p>
+<p>【加分】上位机特有场景：把&quot;采集高频刷新绑定&quot;改成&quot;定时快照刷新&quot;后卡顿消失，是经典案例。</p>
+<hr>
+<h3 id="a12-上位机程序内存泄漏的常见原因怎么排查">
+<a class="header-anchor" href="#a12-%e4%b8%8a%e4%bd%8d%e6%9c%ba%e7%a8%8b%e5%ba%8f%e5%86%85%e5%ad%98%e6%b3%84%e6%bc%8f%e7%9a%84%e5%b8%b8%e8%a7%81%e5%8e%9f%e5%9b%a0%e6%80%8e%e4%b9%88%e6%8e%92%e6%9f%a5"></a>
+A12. 上位机程序内存泄漏的常见原因？怎么排查？
+</h3><p><strong>参考答案</strong>：① 事件未注销（订阅了 <code>DataReceived</code>/静态事件但对象还活着，被引用链挂住）；② 静态集合/静态引用持有对象；③ WPF 绑定泄漏（未实现 INotifyPropertyChanged 的绑定）、<code>Unloaded</code> 未释放；④ 非托管资源未释放（句柄、Stream）；⑤ 定时器/线程未停止。排查：内存快照对比（VS 诊断工具 / dotMemory / windbg），看对象增长和引用根；重点盯通信类、窗体类的实例数。</p>
+<p>【加分】&ldquo;对象被事件订阅者引用而无法回收&quot;是上位机最常踩的坑，能主动举例很加分。</p>
+<hr>
+<h3 id="a13-用-c-写一个-tcp-服务端支持几百上千个客户端连接怎么设计">
+<a class="header-anchor" href="#a13-%e7%94%a8-c-%e5%86%99%e4%b8%80%e4%b8%aa-tcp-%e6%9c%8d%e5%8a%a1%e7%ab%af%e6%94%af%e6%8c%81%e5%87%a0%e7%99%be%e4%b8%8a%e5%8d%83%e4%b8%aa%e5%ae%a2%e6%88%b7%e7%ab%af%e8%bf%9e%e6%8e%a5%e6%80%8e%e4%b9%88%e8%ae%be%e8%ae%a1"></a>
+A13. 用 C# 写一个 TCP 服务端，支持几百上千个客户端连接，怎么设计？
+</h3><p><strong>参考答案</strong>：<strong>异步 IO + 每连接一个 Task 循环</strong>（async/await，不要每连接一个线程）：<code>AcceptTcpClientAsync</code> 循环 accept，每个连接 <code>HandleClientAsync</code> 里异步读写；限制并发（SemaphoreSlim/限流），连接集合用 <code>ConcurrentDictionary</code>；处理慢客户端（读不完、写阻塞）要超时断开，防拖垮整体；大流量用 <code>SocketAsyncEventArgs</code> 或直接依赖 Kestrel/SuperSocket 框架。注意：单线程逐个 <code>Thread</code> 处理几千连接会耗尽资源，异步才是答案。</p>
+<p>【加分】能提背压：接收队列有界，满了断开或丢弃并记录，防止内存暴涨。</p>
+<hr>
+<h3 id="a14-设备采集速度超过处理速度怎么办背压限流">
+<a class="header-anchor" href="#a14-%e8%ae%be%e5%a4%87%e9%87%87%e9%9b%86%e9%80%9f%e5%ba%a6%e8%b6%85%e8%bf%87%e5%a4%84%e7%90%86%e9%80%9f%e5%ba%a6%e6%80%8e%e4%b9%88%e5%8a%9e%e8%83%8c%e5%8e%8b%e9%99%90%e6%b5%81"></a>
+A14. 设备采集速度超过处理速度怎么办（背压/限流）？
+</h3><p><strong>参考答案</strong>：① <strong>有界队列</strong>：<code>BlockingCollection(容量)</code>，满了生产者阻塞（天然背压）或丢弃最旧并计数；② <strong>降频</strong>：动态降低轮询周期；③ <strong>丢弃策略</strong>：实时数据可丢旧值（最新值优先），历史数据必须全存（落盘队列）；④ 监控队列长度，超过阈值报警。原则：<strong>实时值只关心最新，历史值一条不能少</strong>，两者策略不同。</p>
+<hr>
+<h3 id="a15-了解-spanarraypool-吗通信解析里怎么用">
+<a class="header-anchor" href="#a15-%e4%ba%86%e8%a7%a3-spanarraypool-%e5%90%97%e9%80%9a%e4%bf%a1%e8%a7%a3%e6%9e%90%e9%87%8c%e6%80%8e%e4%b9%88%e7%94%a8"></a>
+A15. 了解 Span、ArrayPool 吗？通信解析里怎么用？
+</h3><p><strong>参考答案</strong>：<code>Span&lt;T&gt;</code> 是栈上的内存视图，切片不产生复制，性能好；<code>ArrayPool&lt;byte&gt;.Shared.Rent(len)</code> 从池中取字节数组，用完 <code>Return</code> 归还，避免高频分配大数组（GC 压力）。上位机收发缓冲、协议解析频繁分配 byte[]，池化 + Span 切片能显著降 GC。</p>
+<p>【加分】提&quot;粘包累积缓冲用 List 会频繁复制，用池化缓冲 + 偏移量更优&rdquo;。</p>
+<hr>
+<h3 id="a16-客户要求对接一台私有协议的新设备你的开发流程">
+<a class="header-anchor" href="#a16-%e5%ae%a2%e6%88%b7%e8%a6%81%e6%b1%82%e5%af%b9%e6%8e%a5%e4%b8%80%e5%8f%b0%e7%a7%81%e6%9c%89%e5%8d%8f%e8%ae%ae%e7%9a%84%e6%96%b0%e8%ae%be%e5%a4%87%e4%bd%a0%e7%9a%84%e5%bc%80%e5%8f%91%e6%b5%81%e7%a8%8b"></a>
+A16. 客户要求对接一台私有协议的新设备，你的开发流程？
+</h3><p><strong>参考答案</strong>：① 拿到<strong>通信协议手册</strong>（帧格式、地址、CRC、采样频率、异常返回）；② 用模拟器/设备验证收发；③ 抽象出点位表，按手册实现组帧/解析；④ 写驱动类接入现有架构（统一接口），配置化注册点位；⑤ 联调：抓包比对报文、校验、边界条件（粘包、超时、错误码）；⑥ 输出对接记录和测试清单。全程保持&quot;设备无关抽象&quot;，后续换设备不伤核心。</p>
+<p>【加分】强调&quot;先看懂手册再写代码、用抓包验证而不是想当然&quot;。</p>
+<hr>
+<h3 id="a17-opc-ua-是什么什么时候用">
+<a class="header-anchor" href="#a17-opc-ua-%e6%98%af%e4%bb%80%e4%b9%88%e4%bb%80%e4%b9%88%e6%97%b6%e5%80%99%e7%94%a8"></a>
+A17. OPC UA 是什么？什么时候用？
+</h3><p><strong>参考答案</strong>：OPC UA 是工业通信标准（信息建模 + 传输），跨厂商、跨平台、带安全认证，解决&quot;各家协议不统一&quot;问题，PLC/传感器/上位机/MES 之间互操作。何时用：多品牌设备异构、需要安全加密、需要与 MES/云平台集成时；单设备私有协议用 Modbus 即可，成本低。上位机一般用 OPC UA 客户端库（如 OPCFoundation 的 UA-.NETStandard）连接 OPC 服务器。</p>
+<p>【加分】能对比&quot;OPC DA（老，COM/DCOM）vs OPC UA（新，TCP/HTTPS + 安全）&quot;。</p>
+<hr>
+<h3 id="a18-net-framework-和-net-corenet-8-怎么选老项目怎么办">
+<a class="header-anchor" href="#a18-net-framework-%e5%92%8c-net-corenet-8-%e6%80%8e%e4%b9%88%e9%80%89%e8%80%81%e9%a1%b9%e7%9b%ae%e6%80%8e%e4%b9%88%e5%8a%9e"></a>
+A18. .NET Framework 和 .NET Core/.NET 8 怎么选？老项目怎么办？
+</h3><p><strong>参考答案</strong>：新项目优先 .NET 6+（性能、跨平台、长期支持、现代化库）；老项目在 Framework 上稳定运行不强行迁移，迁移收益 &lt; 风险时保持；但<strong>新功能/新库</strong>需要 .NET Core 时才迁移。注意：SerialPort、Socket 两类库两个平台都有；<code>Encoding.GetEncoding(&quot;GB2312&quot;)</code> 在 .NET Core 需要注册 CodePagesEncodingProvider。</p>
+<p>【加分】体现&quot;稳定性优先于技术时髦&quot;的工程观，工控现场尤其重要。</p>
+<hr>
+<h3 id="a19-volatileinterlockedlock-的区别">
+<a class="header-anchor" href="#a19-volatileinterlockedlock-%e7%9a%84%e5%8c%ba%e5%88%ab"></a>
+A19. volatile、Interlocked、lock 的区别？
+</h3><p><strong>参考答案</strong>：<code>volatile</code> 保证<strong>可见性</strong>（每次读最新值），不保证原子性，适合标志位（如停止开关）；<code>Interlocked</code> 提供<strong>原子</strong>的增减/交换（无锁高性能，如计数器）；<code>lock</code> 是<strong>互斥</strong>临界区，适合复合操作。上位机：停止标志用 volatile/CancellationToken，采集计数用 Interlocked，多线程改共享状态用 lock。</p>
+<hr>
+<h3 id="a20-如果让你设计一个通用数据帧格式怎么设计">
+<a class="header-anchor" href="#a20-%e5%a6%82%e6%9e%9c%e8%ae%a9%e4%bd%a0%e8%ae%be%e8%ae%a1%e4%b8%80%e4%b8%aa%e9%80%9a%e7%94%a8%e6%95%b0%e6%8d%ae%e5%b8%a7%e6%a0%bc%e5%bc%8f%e6%80%8e%e4%b9%88%e8%ae%be%e8%ae%a1"></a>
+A20. 如果让你设计一个通用数据帧格式，怎么设计？
+</h3><p><strong>参考答案</strong>：<code>帧头(2B, 如 0xAA55) + 命令(1B) + 长度(2B, 数据区长度) + 数据区(nB) + CRC16(2B)</code>。要点：① 帧头唯一且不会与数据冲突（必要时转义）；② 长度字段是防粘包的关键；③ CRC 覆盖数据区（或全帧），低字节在前；④ 版本字段便于协议演进；⑤ 应答帧带事务号便于匹配请求。解析器按状态机 + 超时处理。</p>
+<hr>
+<h2 id="三手写代码题7-题">
+<a class="header-anchor" href="#%e4%b8%89%e6%89%8b%e5%86%99%e4%bb%a3%e7%a0%81%e9%a2%987-%e9%a2%98"></a>
+三、手写代码题（7 题）
+</h2><h3 id="c1-手写-crc16modbus">
+<a class="header-anchor" href="#c1-%e6%89%8b%e5%86%99-crc16modbus"></a>
+C1. 手写 CRC16（Modbus）
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kd">public</span> <span class="kd">static</span> <span class="kt">ushort</span> <span class="n">Crc16</span><span class="p">(</span><span class="kt">byte</span><span class="p">[]</span> <span class="n">data</span><span class="p">,</span> <span class="kt">int</span> <span class="n">offset</span><span class="p">,</span> <span class="kt">int</span> <span class="n">len</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">ushort</span> <span class="n">crc</span> <span class="p">=</span> <span class="m">0xFFFF</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">i</span> <span class="p">=</span> <span class="n">offset</span><span class="p">;</span> <span class="n">i</span> <span class="p">&lt;</span> <span class="n">offset</span> <span class="p">+</span> <span class="n">len</span><span class="p">;</span> <span class="n">i</span><span class="p">++)</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">crc</span> <span class="p">^=</span> <span class="n">data</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">j</span> <span class="p">=</span> <span class="m">0</span><span class="p">;</span> <span class="n">j</span> <span class="p">&lt;</span> <span class="m">8</span><span class="p">;</span> <span class="n">j</span><span class="p">++)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">crc</span> <span class="p">=</span> <span class="p">(</span><span class="n">crc</span> <span class="p">&amp;</span> <span class="m">1</span><span class="p">)</span> <span class="p">!=</span> <span class="m">0</span> <span class="p">?</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)((</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">1</span><span class="p">)</span> <span class="p">^</span> <span class="m">0xA001</span><span class="p">)</span> <span class="p">:</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)(</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">1</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">crc</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h3 id="c2-大小端转换两字节---int16-大端">
+<a class="header-anchor" href="#c2-%e5%a4%a7%e5%b0%8f%e7%ab%af%e8%bd%ac%e6%8d%a2%e4%b8%a4%e5%ad%97%e8%8a%82---int16-%e5%a4%a7%e7%ab%af"></a>
+C2. 大小端转换（两字节 -&gt; Int16 大端）
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kd">public</span> <span class="kd">static</span> <span class="kt">short</span> <span class="n">BigEndianToInt16</span><span class="p">(</span><span class="kt">byte</span> <span class="n">hi</span><span class="p">,</span> <span class="kt">byte</span> <span class="n">lo</span><span class="p">)</span> <span class="p">=&gt;</span> <span class="p">(</span><span class="kt">short</span><span class="p">)((</span><span class="n">hi</span> <span class="p">&lt;&lt;</span> <span class="m">8</span><span class="p">)</span> <span class="p">|</span> <span class="n">lo</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="kd">public</span> <span class="kd">static</span> <span class="kt">int</span> <span class="n">BigEndianToInt32</span><span class="p">(</span><span class="kt">byte</span> <span class="n">b0</span><span class="p">,</span> <span class="kt">byte</span> <span class="n">b1</span><span class="p">,</span> <span class="kt">byte</span> <span class="n">b2</span><span class="p">,</span> <span class="kt">byte</span> <span class="n">b3</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="p">=&gt;</span> <span class="p">(</span><span class="n">b0</span> <span class="p">&lt;&lt;</span> <span class="m">24</span><span class="p">)</span> <span class="p">|</span> <span class="p">(</span><span class="n">b1</span> <span class="p">&lt;&lt;</span> <span class="m">16</span><span class="p">)</span> <span class="p">|</span> <span class="p">(</span><span class="n">b2</span> <span class="p">&lt;&lt;</span> <span class="m">8</span><span class="p">)</span> <span class="p">|</span> <span class="n">b3</span><span class="p">;</span>
+</span></span></code></pre></div><h3 id="c3-生产者-消费者blockingcollection">
+<a class="header-anchor" href="#c3-%e7%94%9f%e4%ba%a7%e8%80%85-%e6%b6%88%e8%b4%b9%e8%80%85blockingcollection"></a>
+C3. 生产者-消费者（BlockingCollection）
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">queue</span> <span class="p">=</span> <span class="k">new</span> <span class="n">BlockingCollection</span><span class="p">&lt;</span><span class="kt">byte</span><span class="p">[]&gt;(</span><span class="m">1000</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">worker</span> <span class="p">=</span> <span class="n">Task</span><span class="p">.</span><span class="n">Run</span><span class="p">(()</span> <span class="p">=&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="k">foreach</span> <span class="p">(</span><span class="kt">var</span> <span class="n">f</span> <span class="k">in</span> <span class="n">queue</span><span class="p">.</span><span class="n">GetConsumingEnumerable</span><span class="p">())</span> <span class="n">Process</span><span class="p">(</span><span class="n">f</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="p">});</span>
+</span></span><span class="line"><span class="cl"><span class="c1">// 生产</span>
+</span></span><span class="line"><span class="cl"><span class="n">queue</span><span class="p">.</span><span class="n">Add</span><span class="p">(</span><span class="n">frame</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="c1">// 退出</span>
+</span></span><span class="line"><span class="cl"><span class="n">queue</span><span class="p">.</span><span class="n">CompleteAdding</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl"><span class="k">await</span> <span class="n">worker</span><span class="p">;</span>
+</span></span></code></pre></div><h3 id="c4-长度前缀拆包解析">
+<a class="header-anchor" href="#c4-%e9%95%bf%e5%ba%a6%e5%89%8d%e7%bc%80%e6%8b%86%e5%8c%85%e8%a7%a3%e6%9e%90"></a>
+C4. 长度前缀拆包解析
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="n">List</span><span class="p">&lt;</span><span class="kt">byte</span><span class="p">&gt;</span> <span class="n">buffer</span> <span class="p">=</span> <span class="k">new</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl"><span class="k">void</span> <span class="n">OnReceive</span><span class="p">(</span><span class="kt">byte</span><span class="p">[]</span> <span class="n">data</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="n">buffer</span><span class="p">.</span><span class="n">AddRange</span><span class="p">(</span><span class="n">data</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="k">while</span> <span class="p">(</span><span class="n">buffer</span><span class="p">.</span><span class="n">Count</span> <span class="p">&gt;=</span> <span class="m">4</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="kt">int</span> <span class="n">len</span> <span class="p">=</span> <span class="p">(</span><span class="n">buffer</span><span class="p">[</span><span class="m">2</span><span class="p">]</span> <span class="p">&lt;&lt;</span> <span class="m">8</span><span class="p">)</span> <span class="p">|</span> <span class="n">buffer</span><span class="p">[</span><span class="m">3</span><span class="p">];</span>   <span class="c1">// 长度字段（大端）</span>
+</span></span><span class="line"><span class="cl">        <span class="k">if</span> <span class="p">(</span><span class="n">buffer</span><span class="p">.</span><span class="n">Count</span> <span class="p">&lt;</span> <span class="m">4</span> <span class="p">+</span> <span class="n">len</span><span class="p">)</span> <span class="k">break</span><span class="p">;</span>         <span class="c1">// 等下一段</span>
+</span></span><span class="line"><span class="cl">        <span class="kt">var</span> <span class="n">frame</span> <span class="p">=</span> <span class="n">buffer</span><span class="p">.</span><span class="n">GetRange</span><span class="p">(</span><span class="m">4</span><span class="p">,</span> <span class="n">len</span><span class="p">).</span><span class="n">ToArray</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">        <span class="n">buffer</span><span class="p">.</span><span class="n">RemoveRange</span><span class="p">(</span><span class="m">0</span><span class="p">,</span> <span class="m">4</span> <span class="p">+</span> <span class="n">len</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">        <span class="n">ProcessFrame</span><span class="p">(</span><span class="n">frame</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h3 id="c5-线程安全单例">
+<a class="header-anchor" href="#c5-%e7%ba%bf%e7%a8%8b%e5%ae%89%e5%85%a8%e5%8d%95%e4%be%8b"></a>
+C5. 线程安全单例
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kd">public</span> <span class="kd">sealed</span> <span class="k">class</span> <span class="nc">Singleton</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">private</span> <span class="kd">static</span> <span class="k">readonly</span> <span class="n">Lazy</span><span class="p">&lt;</span><span class="n">Singleton</span><span class="p">&gt;</span> <span class="n">_instance</span> <span class="p">=</span> <span class="k">new</span><span class="p">(()</span> <span class="p">=&gt;</span> <span class="k">new</span> <span class="n">Singleton</span><span class="p">());</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">public</span> <span class="kd">static</span> <span class="n">Singleton</span> <span class="n">Instance</span> <span class="p">=&gt;</span> <span class="n">_instance</span><span class="p">.</span><span class="n">Value</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">private</span> <span class="n">Singleton</span><span class="p">()</span> <span class="p">{</span> <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h3 id="c6-组一帧-modbus-rtu-读保持寄存器命令">
+<a class="header-anchor" href="#c6-%e7%bb%84%e4%b8%80%e5%b8%a7-modbus-rtu-%e8%af%bb%e4%bf%9d%e6%8c%81%e5%af%84%e5%ad%98%e5%99%a8%e5%91%bd%e4%bb%a4"></a>
+C6. 组一帧 Modbus RTU 读保持寄存器命令
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kd">public</span> <span class="kd">static</span> <span class="kt">byte</span><span class="p">[]</span> <span class="n">BuildReadHoldingRegisters</span><span class="p">(</span><span class="kt">byte</span> <span class="n">slave</span><span class="p">,</span> <span class="kt">ushort</span> <span class="n">startAddr</span><span class="p">,</span> <span class="kt">ushort</span> <span class="n">count</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">var</span> <span class="n">frame</span> <span class="p">=</span> <span class="k">new</span> <span class="n">List</span><span class="p">&lt;</span><span class="kt">byte</span><span class="p">&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">slave</span><span class="p">,</span> <span class="m">0x03</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="p">(</span><span class="kt">byte</span><span class="p">)(</span><span class="n">startAddr</span> <span class="p">&gt;&gt;</span> <span class="m">8</span><span class="p">),</span> <span class="p">(</span><span class="kt">byte</span><span class="p">)</span><span class="n">startAddr</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="p">(</span><span class="kt">byte</span><span class="p">)(</span><span class="n">count</span> <span class="p">&gt;&gt;</span> <span class="m">8</span><span class="p">),</span> <span class="p">(</span><span class="kt">byte</span><span class="p">)</span><span class="n">count</span>
+</span></span><span class="line"><span class="cl">    <span class="p">};</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">ushort</span> <span class="n">crc</span> <span class="p">=</span> <span class="n">Crc16</span><span class="p">(</span><span class="n">frame</span><span class="p">.</span><span class="n">ToArray</span><span class="p">(),</span> <span class="m">0</span><span class="p">,</span> <span class="n">frame</span><span class="p">.</span><span class="n">Count</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="n">frame</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)</span><span class="n">crc</span><span class="p">);</span> <span class="n">frame</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)(</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">8</span><span class="p">));</span> <span class="c1">// 低字节在前</span>
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">frame</span><span class="p">.</span><span class="n">ToArray</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h3 id="c7-组一帧写多个保持寄存器0x10命令">
+<a class="header-anchor" href="#c7-%e7%bb%84%e4%b8%80%e5%b8%a7%e5%86%99%e5%a4%9a%e4%b8%aa%e4%bf%9d%e6%8c%81%e5%af%84%e5%ad%98%e5%99%a80x10%e5%91%bd%e4%bb%a4"></a>
+C7. 组一帧&quot;写多个保持寄存器&quot;（0x10）命令
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kd">public</span> <span class="kd">static</span> <span class="kt">byte</span><span class="p">[]</span> <span class="n">BuildWriteMultipleRegisters</span><span class="p">(</span><span class="kt">byte</span> <span class="n">slave</span><span class="p">,</span> <span class="kt">ushort</span> <span class="n">startAddr</span><span class="p">,</span> <span class="kt">ushort</span><span class="p">[]</span> <span class="n">values</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">var</span> <span class="n">frame</span> <span class="p">=</span> <span class="k">new</span> <span class="n">List</span><span class="p">&lt;</span><span class="kt">byte</span><span class="p">&gt;</span> <span class="p">{</span> <span class="n">slave</span><span class="p">,</span> <span class="m">0x10</span><span class="p">,</span> <span class="p">(</span><span class="kt">byte</span><span class="p">)(</span><span class="n">startAddr</span> <span class="p">&gt;&gt;</span> <span class="m">8</span><span class="p">),</span> <span class="p">(</span><span class="kt">byte</span><span class="p">)</span><span class="n">startAddr</span> <span class="p">};</span>
+</span></span><span class="line"><span class="cl">    <span class="n">frame</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)(</span><span class="n">values</span><span class="p">.</span><span class="n">Length</span> <span class="p">&gt;&gt;</span> <span class="m">8</span><span class="p">));</span> <span class="n">frame</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)</span><span class="n">values</span><span class="p">.</span><span class="n">Length</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="n">frame</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)(</span><span class="n">values</span><span class="p">.</span><span class="n">Length</span> <span class="p">*</span> <span class="m">2</span><span class="p">));</span>               <span class="c1">// 数据字节数 = 寄存器数 × 2</span>
+</span></span><span class="line"><span class="cl">    <span class="k">foreach</span> <span class="p">(</span><span class="kt">var</span> <span class="n">v</span> <span class="k">in</span> <span class="n">values</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">frame</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)(</span><span class="n">v</span> <span class="p">&gt;&gt;</span> <span class="m">8</span><span class="p">));</span> <span class="n">frame</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)</span><span class="n">v</span><span class="p">);</span>  <span class="c1">// 每个寄存器大端</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">ushort</span> <span class="n">crc</span> <span class="p">=</span> <span class="n">Crc16</span><span class="p">(</span><span class="n">frame</span><span class="p">.</span><span class="n">ToArray</span><span class="p">(),</span> <span class="m">0</span><span class="p">,</span> <span class="n">frame</span><span class="p">.</span><span class="n">Count</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="n">frame</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)</span><span class="n">crc</span><span class="p">);</span> <span class="n">frame</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)(</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">8</span><span class="p">));</span>
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">frame</span><span class="p">.</span><span class="n">ToArray</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="c1">// 响应回显：地址 + 0x10 + 起始地址 + 数量 + CRC</span>
+</span></span></code></pre></div><hr>
+<h2 id="四项目复盘与经验题">
+<a class="header-anchor" href="#%e5%9b%9b%e9%a1%b9%e7%9b%ae%e5%a4%8d%e7%9b%98%e4%b8%8e%e7%bb%8f%e9%aa%8c%e9%a2%98"></a>
+四、项目复盘与经验题
+</h2><h3 id="p1-讲一个你做过的最复杂的界面性能优化案例">
+<a class="header-anchor" href="#p1-%e8%ae%b2%e4%b8%80%e4%b8%aa%e4%bd%a0%e5%81%9a%e8%bf%87%e7%9a%84%e6%9c%80%e5%a4%8d%e6%9d%82%e7%9a%84%e7%95%8c%e9%9d%a2%e6%80%a7%e8%83%bd%e4%bc%98%e5%8c%96%e6%a1%88%e4%be%8b"></a>
+P1. 讲一个你做过的最复杂的界面/性能优化案例
+</h3><p><strong>答题套路</strong>（STAR）：背景（实时曲线/大列表卡顿）→ 任务（保证 10Hz 刷新不卡）→ 行动（降采样、批量刷新、虚拟化、异步解析）→ 结果（量化：卡顿率从 X 降到 Y，CPU/内存变化）。<strong>重点展示工程思维和量化能力</strong>，这是转行者最能出彩的部分。</p>
+<h3 id="p2-你没做过上位机凭什么能胜任">
+<a class="header-anchor" href="#p2-%e4%bd%a0%e6%b2%a1%e5%81%9a%e8%bf%87%e4%b8%8a%e4%bd%8d%e6%9c%ba%e5%87%ad%e4%bb%80%e4%b9%88%e8%83%bd%e8%83%9c%e4%bb%bb"></a>
+P2. 你没做过上位机，凭什么能胜任？
+</h3><p><strong>答题框架</strong>：① 5 年 WinForms/WPF = 界面层经验完整迁移（数据绑定、多线程、性能优化正是上位机界面难点）；② 上位机 = 界面 + 通信 + 线程 + 存储，通信和协议可快速补齐（已系统学习 Modbus/串口/TCP + 自建 demo）；③ 有成熟工程习惯：日志、异常兜底、代码规范、文档。<strong>把&quot;没做过&quot;翻译成&quot;缺的只是通信协议这一块，已在主动补齐，其余全是强项&quot;</strong>。</p>
+<h3 id="p3-如果给你一台-plc-和一周时间你怎么做第一个-demo">
+<a class="header-anchor" href="#p3-%e5%a6%82%e6%9e%9c%e7%bb%99%e4%bd%a0%e4%b8%80%e5%8f%b0-plc-%e5%92%8c%e4%b8%80%e5%91%a8%e6%97%b6%e9%97%b4%e4%bd%a0%e6%80%8e%e4%b9%88%e5%81%9a%e7%ac%ac%e4%b8%80%e4%b8%aa-demo"></a>
+P3. 如果给你一台 PLC 和一周时间，你怎么做第一个 demo？
+</h3><p><strong>参考答案</strong>：第一天查手册确认通信方式（串口/网口、协议版本、寄存器表）；第二天搭通信：连上设备，轮询读寄存器；第三天做点位映射和解析（验证 CRC、字节序）；第四天做实时显示（数值 + 曲线）；第五天加日志、断线重连、参数下发；第六天优化（批量刷新、降采样）和异常测试；第七天整理文档和演示脚本。体现<strong>按手册干活 + 自测驱动 + 工程化收尾</strong>的完整闭环。</p>
+<h3 id="p4-你-5-年-wpfwinforms-经验里哪些能力能直接迁移到上位机">
+<a class="header-anchor" href="#p4-%e4%bd%a0-5-%e5%b9%b4-wpfwinforms-%e7%bb%8f%e9%aa%8c%e9%87%8c%e5%93%aa%e4%ba%9b%e8%83%bd%e5%8a%9b%e8%83%bd%e7%9b%b4%e6%8e%a5%e8%bf%81%e7%a7%bb%e5%88%b0%e4%b8%8a%e4%bd%8d%e6%9c%ba"></a>
+P4. 你 5 年 WPF/WinForms 经验里哪些能力能直接迁移到上位机？
+</h3><p><strong>参考答案</strong>：① 多线程与 UI 线程安全（Invoke/Dispatcher/async）——上位机界面开发核心；② 数据绑定/MVVM——设备数据到界面的桥；③ 大数据量界面优化（虚拟化、降采样）——实时监控必须；④ 事件/委托解耦架构——通信层与界面解耦；⑤ 调试与性能分析；⑥ 代码规范与工程化。这些正是&quot;界面类上位机岗位&quot;的日常核心。</p>
+<hr>
+<h2 id="五转行者备考策略">
+<a class="header-anchor" href="#%e4%ba%94%e8%bd%ac%e8%a1%8c%e8%80%85%e5%a4%87%e8%80%83%e7%ad%96%e7%95%a5"></a>
+五、转行者备考策略
+</h2><h3 id="51-知识优先级按面试出现频率">
+<a class="header-anchor" href="#51-%e7%9f%a5%e8%af%86%e4%bc%98%e5%85%88%e7%ba%a7%e6%8c%89%e9%9d%a2%e8%af%95%e5%87%ba%e7%8e%b0%e9%a2%91%e7%8e%87"></a>
+5.1 知识优先级（按面试出现频率）
+</h3><table>
+	<thead>
+			<tr>
+					<th>优先级</th>
+					<th>主题</th>
+					<th>说明</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>★★★</td>
+					<td>Modbus（RTU/TCP、帧结构、功能码、CRC）</td>
+					<td>必考，背熟能手写</td>
+			</tr>
+			<tr>
+					<td>★★★</td>
+					<td>串口（参数、SerialPort、RS232/485）</td>
+					<td>必考</td>
+			</tr>
+			<tr>
+					<td>★★★</td>
+					<td>多线程/异步（线程安全、生产者消费者、UI 更新）</td>
+					<td>你已有优势，答出深度</td>
+			</tr>
+			<tr>
+					<td>★★★</td>
+					<td>TCP（粘包拆包、心跳重连、Socket）</td>
+					<td>必考</td>
+			</tr>
+			<tr>
+					<td>★★☆</td>
+					<td>WPF 绑定/MVVM/依赖属性</td>
+					<td>你的主场，展示深度</td>
+			</tr>
+			<tr>
+					<td>★★☆</td>
+					<td>数据存储（批量写入、时序）</td>
+					<td>常问</td>
+			</tr>
+			<tr>
+					<td>★★☆</td>
+					<td>日志与全局异常</td>
+					<td>常问</td>
+			</tr>
+			<tr>
+					<td>★☆☆</td>
+					<td>OPC UA、组态软件原理</td>
+					<td>加分项</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="52-一周冲刺计划给你这种基础">
+<a class="header-anchor" href="#52-%e4%b8%80%e5%91%a8%e5%86%b2%e5%88%ba%e8%ae%a1%e5%88%92%e7%bb%99%e4%bd%a0%e8%bf%99%e7%a7%8d%e5%9f%ba%e7%a1%80"></a>
+5.2 一周冲刺计划（给你这种基础）
+</h3><ul>
+<li>Day1：背 B1-B16（上位机概念、串口、Modbus、TCP）+ 手写 CRC16/C6；</li>
+<li>Day2：背 B17-B35（多线程、异步、UI、WPF、数据库、日志、编码、位解析、WinForms）；</li>
+<li>Day3：背 A1-A10（架构、实时性、解析、重连、测试）；</li>
+<li>Day4：背 A11-A20（性能、泄漏、服务端、背压、选型）；</li>
+<li>Day5：手写 C1-C7，练&quot;三分钟讲清我的采集架构&quot;；</li>
+<li>Day6：整理 2 个 STAR 项目案例（界面优化 + 线程/稳定性）；</li>
+<li>Day7：模拟面试，把自己讲的录音回听，查漏补缺。</li>
+</ul>
+<h3 id="53-面试加分项差异化">
+<a class="header-anchor" href="#53-%e9%9d%a2%e8%af%95%e5%8a%a0%e5%88%86%e9%a1%b9%e5%b7%ae%e5%bc%82%e5%8c%96"></a>
+5.3 面试加分项（差异化）
+</h3><ul>
+<li>主动展示<strong>自建 demo</strong>（GitHub/代码截图）：模拟设备 + 采集 + 曲线 + SQLite；</li>
+<li>会提 <strong>抓包验证</strong>（Wireshark/串口助手）——体现严谨；</li>
+<li>会算 <strong>帧耗时/轮询周期</strong>——体现对现场工程的理解；</li>
+<li>会聊 <strong>掉线恢复、数据补录、现场稳定性</strong>——这些是上位机真正的难点；</li>
+<li>面试结尾反问：&ldquo;贵司设备协议以 Modbus 为主还是有私有协议？&quot;——显得懂行。</li>
+</ul>
+<hr>
+</div>
+    <footer class="article-footer"><ul class="article-category-list"><li class="article-tag-list-item" data-aos="zoom-in">
+    <a
+      class="article-category-link"
+      href="/categories/%e4%b8%8a%e4%bd%8d%e6%9c%ba"
+      data-aos="zoom-in"
+      >上位机</a
+    >
+    </li></ul>
+<ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item" data-aos="zoom-in">
+      <a
+        class="article-tag-list-link"
+        href="/tags/c"
+        rel="tag"
+        >C#</a
+      >
+    </li><li class="article-tag-list-item" data-aos="zoom-in">
+      <a
+        class="article-tag-list-link"
+        href="/tags/%e4%b8%8a%e4%bd%8d%e6%9c%ba"
+        rel="tag"
+        >上位机</a
+      >
+    </li></ul>
+</footer>
+  </div><nav
+    id="article-nav"
+    aria-label="Article navigation"
+    data-aos="fade-up"
+  ><div class="article-nav-link-wrap left"><img
+              data-src="/images/cover4.webp"
+              data-sizes="auto"
+              alt="上位机基础"
+              class="lazyload"
+            /><a
+          href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/"
+          aria-label="前一篇:上位机基础"
+          title="前一篇:上位机基础"
+        ></a>
+        <div class="article-nav-caption">前一篇</div>
+        <h3 class="article-nav-title">上位机基础</h3>
+      </div></nav></article></section>
+        </div><footer id="footer" aria-label="Site footer">
+  <div style="width: 100%; overflow: hidden">
+    <div class="footer-line"></div>
+  </div>
+  <div id="footer-info"><div>
+      <span class="icon-copyright"></span>2020-2026<span class="footer-info-sep rotate"></span>Alone4869
+    </div><div>
+        基于&nbsp;<a
+          href="https://gohugo.io/"
+          target="_blank"
+          rel="noopener nofollow noreferrer"
+          >Hugo</a
+        >&nbsp;Theme.<a
+          href="https://github.com/D-Sketon/hugo-theme-reimu"
+          target="_blank"
+          rel="noopener nofollow noreferrer"
+          >Reimu</a
+        >
+      </div><div>
+        <span class="icon-brush"
+          >&nbsp;213.2k</span
+        >
+        &nbsp;|&nbsp;
+        <span class="icon-coffee">&nbsp;07:22</span>
+      </div><div>
+        <span class="icon-eye"></span>
+        <span id="busuanzi_container_site_pv"
+          >总访问量&nbsp;<span
+            id="busuanzi_value_site_pv"
+          ></span
+        ></span>
+        &nbsp;|&nbsp;
+        <span class="icon-user"></span>
+        <span id="busuanzi_container_site_uv"
+          >总访客量&nbsp;<span
+            id="busuanzi_value_site_uv"
+          ></span
+        ></span>
+      </div></div>
+</footer>
+<div class="sidebar-top">
+            <div class="sidebar-top-taichi rotate"></div>
+            <div class="arrow-up"></div>
+          </div><div id="mask" class="hide"></div>
+      </div><nav id="mobile-nav" aria-label="Mobile navigation">
+  <div class="sidebar-wrap"><div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
+<div class="sidebar-toc-wrapper toc-div-class">
+  <nav id="TableOfContents">
+  <ul>
+    <li><a href="#一基础题35-题">一、基础题（35 题）</a>
+      <ul>
+        <li><a href="#b1-什么是上位机上位机和下位机是什么关系">B1. 什么是上位机？上位机和下位机是什么关系？</a></li>
+        <li><a href="#b2-上位机开发为什么常用-c">B2. 上位机开发为什么常用 C#？</a></li>
+        <li><a href="#b3-串口通信需要配置哪些参数波特率是什么">B3. 串口通信需要配置哪些参数？波特率是什么？</a></li>
+        <li><a href="#b4-rs-232-和-rs-485-有什么区别">B4. RS-232 和 RS-485 有什么区别？</a></li>
+        <li><a href="#b5-用-serialport-接收数据有哪几种方式datareceived-事件有什么注意点">B5. 用 SerialPort 接收数据有哪几种方式？DataReceived 事件有什么注意点？</a></li>
+        <li><a href="#b6-如何在子线程中更新-ui为什么不能直接改控件">B6. 如何在子线程中更新 UI？为什么不能直接改控件？</a></li>
+        <li><a href="#b7-tcp-和-udp-有什么区别上位机场景怎么选">B7. TCP 和 UDP 有什么区别？上位机场景怎么选？</a></li>
+        <li><a href="#b8-什么是粘包拆包怎么解决">B8. 什么是粘包、拆包？怎么解决？</a></li>
+        <li><a href="#b9-如何实现-tcp-断线重连和心跳机制">B9. 如何实现 TCP 断线重连和心跳机制？</a></li>
+        <li><a href="#b10-modbus-rtu-一帧报文由哪些部分组成">B10. Modbus RTU 一帧报文由哪些部分组成？</a></li>
+        <li><a href="#b11-modbus-常用功能码有哪些03-和-04-的区别">B11. Modbus 常用功能码有哪些？03 和 04 的区别？</a></li>
+        <li><a href="#b12-modbus-的四种数据对象是什么地址怎么编号">B12. Modbus 的四种数据对象是什么？地址怎么编号？</a></li>
+        <li><a href="#b13-modbus-rtu-的-crc16-是怎么算的手写">B13. Modbus RTU 的 CRC16 是怎么算的？（手写）</a></li>
+        <li><a href="#b14-什么是大小端c-中如何处理字节序">B14. 什么是大小端？C# 中如何处理字节序？</a></li>
+        <li><a href="#b15-进程和线程的区别">B15. 进程和线程的区别？</a></li>
+        <li><a href="#b16-什么是线程安全lock-的原理">B16. 什么是线程安全？lock 的原理？</a></li>
+        <li><a href="#b17-什么是死锁如何避免">B17. 什么是死锁？如何避免？</a></li>
+        <li><a href="#b18-值类型和引用类型的区别什么是装箱拆箱">B18. 值类型和引用类型的区别？什么是装箱拆箱？</a></li>
+        <li><a href="#b19-什么是委托什么是事件二者的区别">B19. 什么是委托？什么是事件？二者的区别？</a></li>
+        <li><a href="#b20-asyncawait-的原理">B20. async/await 的原理？</a></li>
+        <li><a href="#b21-task-和-thread-有什么区别什么是线程池">B21. Task 和 Thread 有什么区别？什么是线程池？</a></li>
+        <li><a href="#b22-gc-的原理上位机程序如何减少-gc-压力">B22. GC 的原理？上位机程序如何减少 GC 压力？</a></li>
+        <li><a href="#b23-什么是生产者-消费者模式怎么实现">B23. 什么是生产者-消费者模式？怎么实现？</a></li>
+        <li><a href="#b24-你用过哪些设计模式单例要注意什么">B24. 你用过哪些设计模式？单例要注意什么？</a></li>
+        <li><a href="#b25-wpf-中什么是依赖属性为什么要用">B25. WPF 中什么是依赖属性？为什么要用？</a></li>
+        <li><a href="#b26-数据绑定和-inotifypropertychanged-的关系">B26. 数据绑定和 INotifyPropertyChanged 的关系？</a></li>
+        <li><a href="#b27-icommand-是什么mvvm-的好处">B27. ICommand 是什么？MVVM 的好处？</a></li>
+        <li><a href="#b28-net-的定时器有哪几种分别运行在哪个线程">B28. .NET 的定时器有哪几种？分别运行在哪个线程？</a></li>
+        <li><a href="#b29-你怎么做日志工控上位机日志要记录哪些内容">B29. 你怎么做日志？工控上位机日志要记录哪些内容？</a></li>
+        <li><a href="#b30-数据库操作要注意什么什么是连接池">B30. 数据库操作要注意什么？什么是连接池？</a></li>
+        <li><a href="#b31-设备返回的数据含中文界面乱码怎么办">B31. 设备返回的数据含中文，界面乱码怎么办？</a></li>
+        <li><a href="#b32-设备的状态寄存器怎么按位解析出各个状态">B32. 设备的状态寄存器怎么按位解析出各个状态？</a></li>
+        <li><a href="#b33-modbus-返回异常响应怎么办异常码有哪些">B33. Modbus 返回异常响应怎么办？异常码有哪些？</a></li>
+        <li><a href="#b34-winforms-的-datagridview-加载几万行数据卡顿怎么优化">B34. WinForms 的 DataGridView 加载几万行数据卡顿，怎么优化？</a></li>
+        <li><a href="#b35-winforms-的线程模型消息循环是什么为什么后台线程不能直接操作控件">B35. WinForms 的线程模型/消息循环是什么？为什么后台线程不能直接操作控件？</a></li>
+      </ul>
+    </li>
+    <li><a href="#二进阶题20-题">二、进阶题（20 题）</a>
+      <ul>
+        <li><a href="#a1-让你设计一个支持多设备多协议的数据采集系统怎么架构">A1. 让你设计一个支持多设备、多协议的数据采集系统，怎么架构？</a></li>
+        <li><a href="#a2-如何保证数据采集的实时性">A2. 如何保证数据采集的实时性？</a></li>
+        <li><a href="#a3-高频数据如每秒上千点如何存储和展示">A3. 高频数据（如每秒上千点）如何存储和展示？</a></li>
+        <li><a href="#a4-通信层如何设计得可扩展从串口切网口换协议都不改上层">A4. 通信层如何设计得可扩展（从串口切网口、换协议都不改上层）？</a></li>
+        <li><a href="#a5-如果设备报文不完整或粘包你的帧解析器怎么设计状态机解析">A5. 如果设备报文不完整或粘包，你的帧解析器怎么设计？（状态机解析）</a></li>
+        <li><a href="#a6-心跳超时重连机制具体怎么设计超时如何不阻塞主流程">A6. 心跳、超时、重连机制具体怎么设计？超时如何不阻塞主流程？</a></li>
+        <li><a href="#a7-几万个点位实时刷新-ui-会卡怎么优化">A7. 几万个点位实时刷新 UI 会卡，怎么优化？</a></li>
+        <li><a href="#a8-上位机突然断电崩溃数据怎么保证不丢">A8. 上位机突然断电/崩溃，数据怎么保证不丢？</a></li>
+        <li><a href="#a9-全局异常捕获怎么做线上出问题怎么排查">A9. 全局异常捕获怎么做？线上出问题怎么排查？</a></li>
+        <li><a href="#a10-没有真实设备你怎么测试通信程序">A10. 没有真实设备，你怎么测试通信程序？</a></li>
+        <li><a href="#a11-wpf-界面卡顿的排查思路">A11. WPF 界面卡顿的排查思路？</a></li>
+        <li><a href="#a12-上位机程序内存泄漏的常见原因怎么排查">A12. 上位机程序内存泄漏的常见原因？怎么排查？</a></li>
+        <li><a href="#a13-用-c-写一个-tcp-服务端支持几百上千个客户端连接怎么设计">A13. 用 C# 写一个 TCP 服务端，支持几百上千个客户端连接，怎么设计？</a></li>
+        <li><a href="#a14-设备采集速度超过处理速度怎么办背压限流">A14. 设备采集速度超过处理速度怎么办（背压/限流）？</a></li>
+        <li><a href="#a15-了解-spanarraypool-吗通信解析里怎么用">A15. 了解 Span、ArrayPool 吗？通信解析里怎么用？</a></li>
+        <li><a href="#a16-客户要求对接一台私有协议的新设备你的开发流程">A16. 客户要求对接一台私有协议的新设备，你的开发流程？</a></li>
+        <li><a href="#a17-opc-ua-是什么什么时候用">A17. OPC UA 是什么？什么时候用？</a></li>
+        <li><a href="#a18-net-framework-和-net-corenet-8-怎么选老项目怎么办">A18. .NET Framework 和 .NET Core/.NET 8 怎么选？老项目怎么办？</a></li>
+        <li><a href="#a19-volatileinterlockedlock-的区别">A19. volatile、Interlocked、lock 的区别？</a></li>
+        <li><a href="#a20-如果让你设计一个通用数据帧格式怎么设计">A20. 如果让你设计一个通用数据帧格式，怎么设计？</a></li>
+      </ul>
+    </li>
+    <li><a href="#三手写代码题7-题">三、手写代码题（7 题）</a>
+      <ul>
+        <li><a href="#c1-手写-crc16modbus">C1. 手写 CRC16（Modbus）</a></li>
+        <li><a href="#c2-大小端转换两字节---int16-大端">C2. 大小端转换（两字节 -&gt; Int16 大端）</a></li>
+        <li><a href="#c3-生产者-消费者blockingcollection">C3. 生产者-消费者（BlockingCollection）</a></li>
+        <li><a href="#c4-长度前缀拆包解析">C4. 长度前缀拆包解析</a></li>
+        <li><a href="#c5-线程安全单例">C5. 线程安全单例</a></li>
+        <li><a href="#c6-组一帧-modbus-rtu-读保持寄存器命令">C6. 组一帧 Modbus RTU 读保持寄存器命令</a></li>
+        <li><a href="#c7-组一帧写多个保持寄存器0x10命令">C7. 组一帧&quot;写多个保持寄存器&quot;（0x10）命令</a></li>
+      </ul>
+    </li>
+    <li><a href="#四项目复盘与经验题">四、项目复盘与经验题</a>
+      <ul>
+        <li><a href="#p1-讲一个你做过的最复杂的界面性能优化案例">P1. 讲一个你做过的最复杂的界面/性能优化案例</a></li>
+        <li><a href="#p2-你没做过上位机凭什么能胜任">P2. 你没做过上位机，凭什么能胜任？</a></li>
+        <li><a href="#p3-如果给你一台-plc-和一周时间你怎么做第一个-demo">P3. 如果给你一台 PLC 和一周时间，你怎么做第一个 demo？</a></li>
+        <li><a href="#p4-你-5-年-wpfwinforms-经验里哪些能力能直接迁移到上位机">P4. 你 5 年 WPF/WinForms 经验里哪些能力能直接迁移到上位机？</a></li>
+      </ul>
+    </li>
+    <li><a href="#五转行者备考策略">五、转行者备考策略</a>
+      <ul>
+        <li><a href="#51-知识优先级按面试出现频率">5.1 知识优先级（按面试出现频率）</a></li>
+        <li><a href="#52-一周冲刺计划给你这种基础">5.2 一周冲刺计划（给你这种基础）</a></li>
+        <li><a href="#53-面试加分项差异化">5.3 面试加分项（差异化）</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+</div></div>
+        <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
+  <img
+    data-src="/avatar/avatar2.webp"
+    data-sizes="auto"
+    alt="Alone4869"
+    class="lazyload"
+  />
+  <div class="sidebar-author-name">Alone4869</div>
+  <div class="sidebar-description">无量天尊</div>
+</div>
+<div class="sidebar-state">
+  <div class="sidebar-state-article">
+    <div>文章</div><div class="sidebar-state-number">33</div>
+  </div>
+  <a class="sidebar-state-category" href="/categories/" aria-label="sidebar-state-category-link">
+    <div>分类</div>
+    <div class="sidebar-state-number">
+      12
+    </div>
+  </a>
+  <a class="sidebar-state-tag" href="/tags/" aria-label="sidebar-state-tag-link">
+    <div>标签</div>
+    <div class="sidebar-state-number">19</div>
+  </a>
+</div>
+<div class="sidebar-social" ></div><div class="sidebar-menu"><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/"
+        aria-label="首页"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">首页</div>
+    </div><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/archives"
+        aria-label="归档"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">归档</div>
+    </div><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/about"
+        aria-label="关于"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">关于</div>
+    </div></div></div></div><div class="sidebar-btn-wrapper">
+        <div class="sidebar-toc-btn current"></div>
+        <div class="sidebar-common-btn"></div>
+      </div></nav>
+</div><script
+    src="https://npm.webcache.cn/lazysizes@5.3.2/lazysizes.min.js"
+    
+    
+    
+    
+    integrity="sha384-3gT/vsepWkfz/ff7PpWNUeMzeWoH3cDhm/A8jM7ouoAK0/fP/9bcHHR5kHq2nf&#43;e" crossorigin="anonymous"></script><script
+    src="https://npm.webcache.cn/clipboard@2.0.11/dist/clipboard.min.js"
+    
+    
+    
+    
+    integrity="sha384-J08i8An/QeARD9ExYpvphB8BsyOj3Gh2TSh1aLINKO3L0cMSH2dN3E22zFoXEi0Q" crossorigin="anonymous"></script><script src="/js/main.js" integrity="" crossorigin="anonymous"  ></script><script src="/js/aos.js" integrity="" crossorigin="anonymous"  ></script><script>
+    var aosInit = () => {
+      AOS.init({
+        duration: 1000,
+        easing: "ease",
+        once: true,
+        offset: 50,
+      });
+    };
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", aosInit);
+    } else {
+      aosInit();
+    }
+  </script><script src="/js/pjax_main.js" integrity="" crossorigin="anonymous" data-pjax ></script><script>
+  var setupFirework = () => {
+    if (! false  || !window.matchMedia('(max-width: 768px)').matches) {
+      if (window.firework) {
+        const options = JSON.parse("{\"excludeelements\":[\"a\",\"button\"],\"particles\":[{\"colors\":[\"var(--red-1)\",\"var(--red-2)\",\"var(--red-3)\",\"var(--red-4)\"],\"duration\":[1200,1800],\"easing\":\"easeOutExpo\",\"move\":[\"emit\"],\"number\":20,\"shape\":\"circle\",\"shapeOptions\":{\"alpha\":[0.3,0.5],\"radius\":[16,32]}},{\"colors\":[\"var(--red-0)\"],\"duration\":[1200,1800],\"easing\":\"easeOutExpo\",\"move\":[\"diffuse\"],\"number\":1,\"shape\":\"circle\",\"shapeOptions\":{\"alpha\":[0.2,0.5],\"lineWidth\":6,\"radius\":20}}]}");
+        options.excludeElements = options.excludeelements;
+        delete options.excludeelements;
+        window.firework(options);
+      }
+    }
+  }
+</script><script
+    src="https://npm.webcache.cn/mouse-firework@0.2.0/dist/index.umd.js"
+    defer
+    
+    
+    onload="setupFirework()"
+    integrity="sha384-qi9WggRt19tv8Vc7pCHW3ulMNLwrn515zaLEWZjl1px07vz8&#43;pUoWX8n1rgq282T" crossorigin="anonymous"></script><script
+    src="https://npm.webcache.cn/live2d-widgets@0.9.0/autoload.js"
+    defer
+    
+    
+    
+    integrity="sha384-poTN7wN/SqNhQqo3jdFeX20ikddWeFGkUkDEzsKjgH/ez8aQLn81oI0Cw6q5xNyB" crossorigin="anonymous"></script>
+
+<div id="lazy-script">
+  <div><script data-pjax>
+        window.REIMU_POST = {
+          author: "Alone4869",
+          title: "上位机面试八股文",
+          url: "https:\/\/alone4869.github.io\/post\/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E9%9D%A2%E8%AF%95%E5%85%AB%E8%82%A1%E6%96%87\/",
+          description: " C# 上位机面试八股文（题\u002b参考答案） 面向对象：有 WinForms\/WPF 开发经验、准备转行\/应聘 工控上位机开发工程师 的求职者 题型分布：基础题（35 题）→ 进阶题（20 题）→ 手写代码题（7 题）→ 项目复盘与经验题 【追问】为面试官可能的深挖点，背完题目后建议自己顺着追问再答一遍\n",
+          cover: "https:\/\/alone4869.github.io\/images\/banner.webp",
+        };
+      </script><script src="/js/insert_highlight.js" integrity="" crossorigin="anonymous" data-pjax ></script><script src="/js/tabs.js" integrity="" crossorigin="anonymous" data-pjax defer></script><script type="module" data-pjax>const PhotoSwipeLightbox = (await safeImport("https:\/\/npm.webcache.cn\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js", "sha384-DiL6M\/gG\u002bwmTxmCRZyD1zee6lIhawn5TGvED0FOh7fXcN9B0aZ9dexSF\/N6lrZi\/")).default;const initPswp = (gallery, children) => {
+          if (_$$(`${gallery} ${children}`).length > 0) {
+            new PhotoSwipeLightbox({
+              gallery,
+              children,pswpModule: () => safeImport("https:\/\/npm.webcache.cn\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js", "sha384-WkkO3GCmgkC3VQWpaV8DqhKJqpzpF9JoByxDmnV8\u002boTJ7m3DfYEWX1fu1scuS4\u002bs")}).init();
+          }
+        }
+        const pswp = () => {
+          initPswp('.article-entry', 'a.article-gallery-item');
+          initPswp('.article-gallery', 'a.article-gallery-item');
+        }
+        pswp()
+      </script></div>
+</div><script
+    src="https://npm.webcache.cn/busuanzi@2.3.0/bsz.pure.mini.js"
+    
+    async
+    
+    
+    integrity="sha384-0M75wtSkhjIInv4coYlaJU83&#43;OypaRCIq2SukQVQX04eGTCBXJDuWAbJet56id&#43;S" crossorigin="anonymous"></script><script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then((registrations) => {
+        for (let registration of registrations) {
+          registration.unregister();
+        }
+      });
+    }
+  </script><script>
+  const reimuCopyright = String.raw`
+   ______     ______     __     __    __     __  __    
+  /\  == \   /\  ___\   /\ \   /\ "-./  \   /\ \/\ \   
+  \ \  __<   \ \  __\   \ \ \  \ \ \-./\ \  \ \ \_\ \  
+   \ \_\ \_\  \ \_____\  \ \_\  \ \_\ \ \_\  \ \_____\ 
+    \/_/ /_/   \/_____/   \/_/   \/_/  \/_/   \/_____/ 
+                                                    
+  `;
+  console.log(String.raw`%c ${reimuCopyright}`, "color: #ff5252;");
+  console.log(
+    "%c Theme.Reimu" + " %c https://github.com/D-Sketon/hugo-theme-reimu ",
+    "color: white; background: #ff5252; padding:5px 0;",
+    "padding:4px;border:1px solid #ff5252;",
+  );
+</script></body>
+</html>

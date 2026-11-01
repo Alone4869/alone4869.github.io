@@ -1,0 +1,1987 @@
+<!doctype html>
+<html
+  lang="zh-CN" 
+  data-theme-mode="auto"
+  >
+  <head><meta charset="utf-8" />
+<meta
+  name="viewport"
+  content="width=device-width, initial-scale=1, shrink-to-fit=no"
+/><title>
+  上位机基础 | Alone4869
+</title>
+<meta name="description" content="无量天尊"/><script>
+  (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "true");
+</script><script>
+  window.siteConfig = JSON.parse("{\"anchor_icon\":null,\"base\":\"https://alone4869.github.io/\",\"clipboard\":{\"copyright\":{\"count\":50,\"enable\":false,\"license_type\":\"by-nc-sa\"},\"fail\":{\"en\":\"Copy failed (ﾟ⊿ﾟ)ﾂ\",\"ja\":\"コピー失敗 (ﾟ⊿ﾟ)ﾂ\",\"pt-br\":\"Falha ao copiar (ﾟ⊿ﾟ)ﾂ\",\"zh-cn\":\"复制失败 (ﾟ⊿ﾟ)ﾂ\",\"zh-tw\":\"複製失敗 (ﾟ⊿ﾟ)ﾂ\"},\"success\":{\"en\":\"Copy successfully (*^▽^*)\",\"ja\":\"コピー成功 (*^▽^*)\",\"pt-br\":\"Copiado com sucesso (*^▽^*)\",\"zh-cn\":\"复制成功 (*^▽^*)\",\"zh-tw\":\"複製成功 (*^▽^*)\"}},\"code_block\":{\"expand\":true},\"i18n_languages\":[{\"Lang\":\"en\",\"Title\":\"\",\"Weight\":1,\"Disabled\":false,\"Direction\":\"\",\"Label\":\"English\",\"Locale\":\"\"},{\"Lang\":\"ja\",\"Title\":\"\",\"Weight\":1,\"Disabled\":false,\"Direction\":\"\",\"Label\":\"日本語\",\"Locale\":\"\"},{\"Lang\":\"zh-cn\",\"Title\":\"\",\"Weight\":1,\"Disabled\":false,\"Direction\":\"\",\"Label\":\"简体中文\",\"Locale\":\"zh-CN\"},{\"Lang\":\"zh-tw\",\"Title\":\"\",\"Weight\":1,\"Disabled\":false,\"Direction\":\"\",\"Label\":\"繁體中文\",\"Locale\":\"\"}],\"icon_font\":\"4552607_4k4bc36ef96\",\"outdate\":{\"daysago\":180,\"enable\":false,\"message\":{\"en\":\"This article was last updated on {time}. Please note that the content may no longer be applicable.\",\"ja\":\"この記事は最終更新日：{time}。記載内容が現在有効でない可能性がありますのでご注意ください。\",\"pt-br\":\"Este artigo foi atualizado pela última vez em {time}. Observe que o conteúdo pode não ser mais aplicável.\",\"zh-cn\":\"本文最后更新于 {time}，请注意文中内容可能已不适用。\",\"zh-tw\":\"本文最後更新於 {time}，請注意文中內容可能已不適用。\"}}}");
+  
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="preload"
+  as="style"
+  href="https://fonts.googleapis.com/css?family=Mulish:400,400italic,700,700italic%7cNoto%20Serif%20SC:400,400italic,700,700italic%7c&amp;display=swap"
+/>
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css?family=Mulish:400,400italic,700,700italic%7cNoto%20Serif%20SC:400,400italic,700,700italic%7c&amp;display=swap"
+  media="print"
+  onload="this.media='all'"
+/>
+<link
+    rel="preload"
+    href="//at.alicdn.com/t/c/font_4552607_4k4bc36ef96.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin="anonymous"
+  /><link rel="stylesheet" href="/css/loader.min.ac746e154f756f8220326eeb52a719f142ab038be5a8ddf30ea5ef15ef2356ea.css" /><meta property="og:type" content="website" />
+  <meta property="og:title" content="上位机基础 | Alone4869" />
+  <meta
+    property="og:description"
+    content="无量天尊"
+  />
+  <meta property="og:url" content="https://alone4869.github.io/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/" />
+  <meta
+    property="og:site_name"
+    content="知否"
+  />
+  <meta property="og:image" content="https://alone4869.github.io/images/banner.webp" />
+  <meta property="article:author" content="Alone4869" />
+  <meta property="article:published_time" content="2026-10-27T21:50:59&#43;08:00" />
+  <meta property="article:modified_time" content="2026-10-27T21:50:59&#43;08:00" /><meta property="article:tag" content="上位机" /><meta name="twitter:card" content="summary" /><meta name="twitter:image" content="https://alone4869.github.io/images/banner.webp" />
+<link rel="shortcut icon" href="/favicon.ico"><link rel="stylesheet" href="/css/main.min.18b6dbee5e1b382f80c8c0cdf5f79d28d7139a30edcf474f45fab80da506432e.css" /><link
+    rel="preload"
+    as="style"
+    href="https://npm.webcache.cn/photoswipe@5.4.4/dist/photoswipe.css"
+    integrity="sha384-IfxC36XL/toUyJ939C73PcgMuRzAZuIzZxE38drsmO5p6jD7ei&#43;Zx/1oA/0l8ysE" crossorigin="anonymous"
+    onload="this.onload=null;this.rel='stylesheet'"
+  /><link
+    rel="preload"
+    as="style"
+    href="https://npm.webcache.cn/katex@0.16.24/dist/katex.min.css"
+    integrity="sha384-tTgKLjMYmJr94v8qu2PE5MUGSMbyN2xiH266JUB3gpm8vnnJywd1dWSOEfrFz&#43;YI" crossorigin="anonymous"
+    onload="this.onload=null;this.rel='stylesheet'"
+  /><script
+    src="https://npm.webcache.cn/pace-js@1.2.4/pace.min.js"
+    
+    
+    
+    
+    integrity="sha384-k6YtvFUEIuEFBdrLKJ3YAUbBki333tj1CSUisai5Cswsg9wcLNaPzsTHDswp4Az8" crossorigin="anonymous"></script><link
+    rel="stylesheet"
+    href="https://npm.webcache.cn/@reimujs/aos@0.1.2/dist/aos.css"
+    integrity="sha384-GMRP93c6Hkz9JVKGAuRR3nTS7M07RwPgTFenXiosjq2VbVgvdDNcz1g6Mkj8AONa" crossorigin="anonymous"/></head>
+  <body><div id='loader'>
+    <div class="loading-left-bg loading-bg"></div>
+    <div class="loading-right-bg loading-bg"></div>
+    <div class="spinner-box">
+      <div class="loading-taichi rotate"><svg width="150" height="150" viewBox="0 0 1024 1024" class="icon" version="1.1" xmlns="https://www.w3.org/2000/svg" shape-rendering="geometricPrecision">
+            <path d="M303.5 432A80 80 0 0 1 291.5 592A80 80 0 0 1 303.5 432z" fill="var(--red-1, #ff5252)" />
+            <path d="M512 65A447 447 0 0 1 512 959L512 929A417 417 0 0 0 512 95A417 417 0 0 0 512 929L512 959A447 447 0 0 1 512 65z 
+          M512 95A417 417 0 0 1 929 512A208.5 208.5 0 0 1 720.5 720.5L720.5 592A80 80 0 0 0 720.5 432A80 80 0 0 0 720.5 592L720.5 720.5A208.5 208.5 0 0 1 512 512A208.5 208.5 0 0 0 303.5 303.5A208.5 208.5 0 0 0 95 512A417 417 0 0 1 512 95z" fill="var(--red-1, #ff5252)" />
+          </svg></div><div class="loading-word">少女祈祷中...</div>
+    </div>
+  </div>
+  </div>
+  <script>
+    var time = null;
+    var loaderEl = document.getElementById('loader');
+    var startLoading = () => {
+      time = Date.now();
+      loaderEl.classList.remove("loading");
+    }
+    var hideLoader = () => {
+      document.body.style.overflow = 'auto';
+      loader.classList.add('loading');
+    };
+
+    var endLoading = () => {
+      if (!time) {
+        hideLoader();
+      } else {
+        if (Date.now() - time > 500) {
+          time = null;
+          hideLoader();
+        } else {
+          setTimeout(endLoading, 500 - (Date.now() - time));
+          time = null;
+        }
+      }
+    }
+    window.addEventListener('DOMContentLoaded', endLoading);
+    loaderEl.addEventListener('click', endLoading);
+  </script><div id="copy-tooltip"></div>
+<div id="lang-tooltip">
+本文章没有找到对应的语言版本
+</div>
+<div id="heatmap-tooltip"></div><div id="container">
+      <div id="wrap"><div id="header-nav">
+  <nav id="main-nav" aria-label="Primary navigation"><a class="main-nav-link-wrap" href="/"><div class='main-nav-icon icon rotate'>&#xe62b;</div><span class="main-nav-link">首页</span>
+      </a><a class="main-nav-link-wrap" href="/archives"><div class='main-nav-icon icon rotate'>&#xe62b;</div><span class="main-nav-link">归档</span>
+      </a><a class="main-nav-link-wrap" href="/about"><div class='main-nav-icon icon rotate'>&#xe62b;</div><span class="main-nav-link">关于</span>
+      </a><a id="main-nav-toggle" class="nav-icon" aria-label="Toggle navigation" role="button"></a>
+  </nav>
+  <nav id="sub-nav" aria-label="Secondary navigation"></nav><nav id="i18n-nav" aria-label="Language selection">
+      <div class="custom-dropdown">
+        <div class="select-selected" id="select-selected" role="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language menu">
+          <span id="nav-language-btn" class="nav-icon" style="padding: 0 20px 0 0"></span>
+          <span id="selected-lang">简体中文</span>
+        </div>
+        <ul class="select-items" id="select-items" role="listbox" aria-label="Languages"><li data-value="en" role="option" aria-selected="false" >English</li><li data-value="ja" role="option" aria-selected="false" >日本語</li><li data-value="zh-cn" role="option" class="selected" aria-selected="true" >简体中文</li><li data-value="zh-tw" role="option" aria-selected="false" >繁體中文</li></ul>
+      </div>
+      <script>
+        var selectSelected = document.getElementById("select-selected");
+        var selectedLang = document.getElementById("selected-lang");
+        var selectItems = document.getElementById("select-items");
+        var selectOptions = selectItems.querySelectorAll("li");
+
+        selectSelected.addEventListener("click", () => {
+          selectItems.classList.toggle("show");
+          var expanded = selectSelected.getAttribute("aria-expanded") === "true";
+          selectSelected.setAttribute("aria-expanded", (!expanded).toString());
+        });
+
+        selectOptions.forEach((item) => {
+          item.addEventListener("click", () => {
+            const langMap = {};selectedLang.textContent = item.textContent;
+            selectItems.classList.remove("show");
+            selectOptions.forEach((option) => {
+              option.classList.remove("selected");
+            });
+            item.classList.add("selected");
+            if (item.dataset.value === 'zh-cn') {
+              return;
+            }
+            if (!langMap[item.dataset.value]) {
+              _$("#lang-tooltip").style.opacity = "1";
+              setTimeout(() => {
+                _$("#lang-tooltip").style.opacity = "0";
+              }, 1000);
+              return;
+            }
+            window.location = langMap[item.dataset.value];
+          });
+        });
+
+        document.addEventListener("click", (event) => {
+          if (!event.target.closest(".custom-dropdown")) {
+            selectItems.classList.remove("show");
+            selectSelected.setAttribute("aria-expanded", "false");
+          }
+        });
+      </script>
+    </nav><a href="https://github.com/alone4869/alone4869.github.io" class="triangle-badge" title="github" target="_blank" rel="noopener nofollow noreferrer">
+      <div class="icon icon-github triangle-badge-icon"></div>
+    </a></div>
+<header id="header" aria-label="Site header"><picture></picture><img  fetchpriority="high" src="/images/banner.webp" alt="上位机基础"><div id="header-outer">
+    <div id="header-title"><span id="logo">
+            <h1 data-aos="slide-up">上位机基础</h1>
+          </span><h2 id="subtitle-wrap" data-aos="slide-down"></h2></div>
+  </div>
+</header><div id="content"
+          aria-label="Page content"
+          
+          class="sidebar-right"  ><aside id="sidebar" aria-label="Sidebar"><div class="sidebar-wrapper-container sticky"><div class="sidebar-wrapper">
+    <div
+      class="sidebar-wrap"
+      data-aos="fade-up"
+    ><div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
+<div class="sidebar-toc-wrapper toc-div-class">
+  <nav id="TableOfContents">
+  <ul>
+    <li><a href="#目录">目录</a></li>
+    <li><a href="#1-什么是上位机">1. 什么是上位机</a>
+      <ul>
+        <li><a href="#11-概念">1.1 概念</a></li>
+        <li><a href="#12-典型系统链路">1.2 典型系统链路</a></li>
+        <li><a href="#13-上位机软件的核心职责">1.3 上位机软件的核心职责</a></li>
+        <li><a href="#14-为什么工控上位机常用-c">1.4 为什么工控上位机常用 C#</a></li>
+      </ul>
+    </li>
+    <li><a href="#2-技术栈与框架选择">2. 技术栈与框架选择</a>
+      <ul>
+        <li><a href="#21-运行平台选择">2.1 运行平台选择</a></li>
+        <li><a href="#22-winforms-vs-wpf">2.2 WinForms vs WPF</a></li>
+        <li><a href="#23-常用类库清单">2.3 常用类库清单</a></li>
+      </ul>
+    </li>
+    <li><a href="#3-串口通信">3. 串口通信</a>
+      <ul>
+        <li><a href="#31-物理层rs-232--rs-422--rs-485">3.1 物理层：RS-232 / RS-422 / RS-485</a></li>
+        <li><a href="#32-串口参数必须与设备一致">3.2 串口参数（必须与设备一致）</a></li>
+        <li><a href="#33-serialport-编程要点">3.3 SerialPort 编程要点</a></li>
+        <li><a href="#34-串口开发注意事项">3.4 串口开发注意事项</a></li>
+      </ul>
+    </li>
+    <li><a href="#4-modbus-协议">4. Modbus 协议</a>
+      <ul>
+        <li><a href="#41-数据模型4-类对象">4.1 数据模型（4 类对象）</a></li>
+        <li><a href="#42-常用功能码">4.2 常用功能码</a></li>
+        <li><a href="#43-rtu-报文帧结构">4.3 RTU 报文帧结构</a></li>
+        <li><a href="#44-crc16modbus实现">4.4 CRC16（Modbus）实现</a></li>
+        <li><a href="#45-主站轮询要点">4.5 主站轮询要点</a></li>
+        <li><a href="#46-modbus-tcp-与-rtu-的区别高频面试题">4.6 Modbus TCP 与 RTU 的区别（高频面试题）</a></li>
+      </ul>
+    </li>
+    <li><a href="#5-tcp--udp-通信">5. TCP / UDP 通信</a>
+      <ul>
+        <li><a href="#51-基础对比">5.1 基础对比</a></li>
+        <li><a href="#52-客户端与服务端最小模型">5.2 客户端与服务端最小模型</a></li>
+        <li><a href="#53-粘包--拆包必考">5.3 粘包 / 拆包（必考）</a></li>
+        <li><a href="#54-心跳与断线重连">5.4 心跳与断线重连</a></li>
+      </ul>
+    </li>
+    <li><a href="#6-多线程与异步">6. 多线程与异步</a>
+      <ul>
+        <li><a href="#61-核心概念">6.1 核心概念</a></li>
+        <li><a href="#62-线程同步手段">6.2 线程同步手段</a></li>
+        <li><a href="#63-生产者-消费者模式工控采集核心">6.3 生产者-消费者模式（工控采集核心）</a></li>
+        <li><a href="#64-子线程更新-ui">6.4 子线程更新 UI</a></li>
+        <li><a href="#65-asyncawait-原理高频追问">6.5 async/await 原理（高频追问）</a></li>
+        <li><a href="#66-timer-三兄弟必考">6.6 Timer 三兄弟（必考）</a></li>
+      </ul>
+    </li>
+    <li><a href="#7-数据采集与解析架构">7. 数据采集与解析架构</a>
+      <ul>
+        <li><a href="#71-推荐分层">7.1 推荐分层</a></li>
+        <li><a href="#72-点位tag--point概念">7.2 点位（Tag / Point）概念</a></li>
+        <li><a href="#73-数据帧解析要点">7.3 数据帧解析要点</a></li>
+        <li><a href="#74-大小端转换示例">7.4 大小端转换示例</a></li>
+      </ul>
+    </li>
+    <li><a href="#8-数据存储">8. 数据存储</a>
+      <ul>
+        <li><a href="#81-存储选型">8.1 存储选型</a></li>
+        <li><a href="#82-高频采集存储建议">8.2 高频采集存储建议</a></li>
+      </ul>
+    </li>
+    <li><a href="#9-日志与异常处理">9. 日志与异常处理</a>
+      <ul>
+        <li><a href="#91-日志框架nlog-示例">9.1 日志框架（NLog 示例）</a></li>
+        <li><a href="#92-全局异常捕获">9.2 全局异常捕获</a></li>
+      </ul>
+    </li>
+    <li><a href="#10-常见坑点清单">10. 常见坑点清单</a></li>
+    <li><a href="#11-转行学习路线">11. 转行学习路线</a></li>
+  </ul>
+</nav>
+</div></div>
+          <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
+  <img
+    data-src="/avatar/avatar2.webp"
+    data-sizes="auto"
+    alt="Alone4869"
+    class="lazyload"
+  />
+  <div class="sidebar-author-name">Alone4869</div>
+  <div class="sidebar-description">无量天尊</div>
+</div>
+<div class="sidebar-state">
+  <div class="sidebar-state-article">
+    <div>文章</div><div class="sidebar-state-number">33</div>
+  </div>
+  <a class="sidebar-state-category" href="/categories/" aria-label="sidebar-state-category-link">
+    <div>分类</div>
+    <div class="sidebar-state-number">
+      12
+    </div>
+  </a>
+  <a class="sidebar-state-tag" href="/tags/" aria-label="sidebar-state-tag-link">
+    <div>标签</div>
+    <div class="sidebar-state-number">19</div>
+  </a>
+</div>
+<div class="sidebar-social" ></div><div class="sidebar-menu"><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/"
+        aria-label="首页"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">首页</div>
+    </div><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/archives"
+        aria-label="归档"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">归档</div>
+    </div><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/about"
+        aria-label="关于"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">关于</div>
+    </div></div></div><div class="sidebar-btn-wrapper" style="position:static">
+            <div class="sidebar-toc-btn current"></div>
+            <div class="sidebar-common-btn"></div>
+          </div></div>
+  </div><div class="sidebar-widget"></div></div></aside>
+<section id="main" aria-label="Main content"><article
+  class="h-entry article"
+  itemscope
+  itemtype="https://schema.org/BlogPosting"
+>
+  <div
+    class="article-inner"
+    data-aos="fade-up"
+  >
+    <div class="article-meta"><div class="article-date">
+  <span
+    class="article-date-link icon-calendar"
+    data-aos="zoom-in"
+  >
+    <time datetime="2026-10-27 21:50:59 &#43;0800 &#43;0800" itemprop="datePublished"
+      >2026-10-27</time
+    >
+    <time style="display: none;" id="post-update-time"
+      >2026-10-27</time
+    >
+  </span></div>
+</div><div class="hr-line"></div><div class="e-content article-entry" itemprop="articleBody"><h1 id="c-上位机开发基础知识">
+<a class="header-anchor" href="#c-%e4%b8%8a%e4%bd%8d%e6%9c%ba%e5%bc%80%e5%8f%91%e5%9f%ba%e7%a1%80%e7%9f%a5%e8%af%86"></a>
+C# 上位机开发基础知识
+</h1><blockquote>
+<p>适用对象：有 5 年左右 WinForms / WPF 经验、想转入工控上位机开发的开发者
+学习主线：<strong>通信 → 多线程 → 协议解析 → 界面展示 → 数据存储 → 工程化</strong>
+建议配合《C# 上位机面试八股文（题+参考答案）》一起学习</p>
+</blockquote>
+<hr>
+<h2 id="目录">
+<a class="header-anchor" href="#%e7%9b%ae%e5%bd%95"></a>
+目录
+</h2><ol>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#1-%e4%bb%80%e4%b9%88%e6%98%af%e4%b8%8a%e4%bd%8d%e6%9c%ba">什么是上位机</a></li>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#2-%e6%8a%80%e6%9c%af%e6%a0%88%e4%b8%8e%e6%a1%86%e6%9e%b6%e9%80%89%e6%8b%a9">技术栈与框架选择</a></li>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#3-%e4%b8%b2%e5%8f%a3%e9%80%9a%e4%bf%a1">串口通信</a></li>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#4-modbus-%e5%8d%8f%e8%ae%ae">Modbus 协议</a></li>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#5-tcp--udp-%e9%80%9a%e4%bf%a1">TCP / UDP 通信</a></li>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#6-%e5%a4%9a%e7%ba%bf%e7%a8%8b%e4%b8%8e%e5%bc%82%e6%ad%a5">多线程与异步</a></li>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#7-%e6%95%b0%e6%8d%ae%e9%87%87%e9%9b%86%e4%b8%8e%e8%a7%a3%e6%9e%90%e6%9e%b6%e6%9e%84">数据采集与解析架构</a></li>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#8-%e6%95%b0%e6%8d%ae%e5%ad%98%e5%82%a8">数据存储</a></li>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#9-%e6%97%a5%e5%bf%97%e4%b8%8e%e5%bc%82%e5%b8%b8%e5%a4%84%e7%90%86">日志与异常处理</a></li>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#10-%e5%b8%b8%e8%a7%81%e5%9d%91%e7%82%b9%e6%b8%85%e5%8d%95">常见坑点清单</a></li>
+<li><a href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/#11-%e8%bd%ac%e8%a1%8c%e5%ad%a6%e4%b9%a0%e8%b7%af%e7%ba%bf">转行学习路线（针对 5 年 WinForms/WPF 经验）</a></li>
+</ol>
+<hr>
+<h2 id="1-什么是上位机">
+<a class="header-anchor" href="#1-%e4%bb%80%e4%b9%88%e6%98%af%e4%b8%8a%e4%bd%8d%e6%9c%ba"></a>
+1. 什么是上位机
+</h2><h3 id="11-概念">
+<a class="header-anchor" href="#11-%e6%a6%82%e5%bf%b5"></a>
+1.1 概念
+</h3><p><strong>上位机（Host Computer / Upper Computer）</strong>：在工业控制系统中，负责<strong>数据采集、监控、管理、指令下发</strong>的上一层计算机系统，一般运行在 PC 上，软件形态通常是 WinForms / WPF / Web 应用。</p>
+<p><strong>下位机（Lower Computer）</strong>：PLC、单片机（MCU）、运动控制卡、嵌入式控制器、智能仪表等<strong>直接控制现场设备</strong>的控制器。</p>
+<h3 id="12-典型系统链路">
+<a class="header-anchor" href="#12-%e5%85%b8%e5%9e%8b%e7%b3%bb%e7%bb%9f%e9%93%be%e8%b7%af"></a>
+1.2 典型系统链路
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">传感器 / 执行器（温度、压力、电机、气缸…）
+</span></span><span class="line"><span class="cl">        ↑↓
+</span></span><span class="line"><span class="cl">下位机（PLC / MCU / 运动控制卡 / 仪表）
+</span></span><span class="line"><span class="cl">        ↑↓  通信链路
+</span></span><span class="line"><span class="cl">     串口(RS232/RS485) | 以太网(TCP/UDP) | 现场总线(Modbus/CAN/Profibus) | OPC
+</span></span><span class="line"><span class="cl">        ↑↓
+</span></span><span class="line"><span class="cl">上位机（PC + C# 软件）
+</span></span><span class="line"><span class="cl">        ↑↓
+</span></span><span class="line"><span class="cl">数据库 / MES / 报表 / 看板 / 云平台
+</span></span></code></pre></div><h3 id="13-上位机软件的核心职责">
+<a class="header-anchor" href="#13-%e4%b8%8a%e4%bd%8d%e6%9c%ba%e8%bd%af%e4%bb%b6%e7%9a%84%e6%a0%b8%e5%bf%83%e8%81%8c%e8%b4%a3"></a>
+1.3 上位机软件的核心职责
+</h3><table>
+	<thead>
+			<tr>
+					<th>职责</th>
+					<th>说明</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>数据采集</td>
+					<td>周期轮询或被动接收下位机数据</td>
+			</tr>
+			<tr>
+					<td>协议解析</td>
+					<td>解析 Modbus、厂商私有协议，还原成业务点位</td>
+			</tr>
+			<tr>
+					<td>实时监控</td>
+					<td>实时值刷新、曲线显示、状态看板</td>
+			</tr>
+			<tr>
+					<td>报警管理</td>
+					<td>超限报警、故障记录、声光提示</td>
+			</tr>
+			<tr>
+					<td>参数下发</td>
+					<td>下发配方、工艺参数、控制指令</td>
+			</tr>
+			<tr>
+					<td>数据存储</td>
+					<td>历史数据落库，供追溯、报表、统计</td>
+			</tr>
+			<tr>
+					<td>人机交互</td>
+					<td>组态画面、操作界面、权限管理</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="14-为什么工控上位机常用-c">
+<a class="header-anchor" href="#14-%e4%b8%ba%e4%bb%80%e4%b9%88%e5%b7%a5%e6%8e%a7%e4%b8%8a%e4%bd%8d%e6%9c%ba%e5%b8%b8%e7%94%a8-c"></a>
+1.4 为什么工控上位机常用 C#
+</h3><ul>
+<li>开发效率高，WinForms/WPF 界面能力强，适合做组态画面；</li>
+<li><code>SerialPort</code>、<code>Socket</code> 开箱即用，异步模型成熟；</li>
+<li>.NET 生态库丰富：HslCommunication、NModbus、NLog、LiveCharts2、SQLite 等；</li>
+<li>与 PLC 厂商（西门子、欧姆龙、三菱、汇川等）的 DLL/协议支持好。</li>
+</ul>
+<hr>
+<h2 id="2-技术栈与框架选择">
+<a class="header-anchor" href="#2-%e6%8a%80%e6%9c%af%e6%a0%88%e4%b8%8e%e6%a1%86%e6%9e%b6%e9%80%89%e6%8b%a9"></a>
+2. 技术栈与框架选择
+</h2><h3 id="21-运行平台选择">
+<a class="header-anchor" href="#21-%e8%bf%90%e8%a1%8c%e5%b9%b3%e5%8f%b0%e9%80%89%e6%8b%a9"></a>
+2.1 运行平台选择
+</h3><table>
+	<thead>
+			<tr>
+					<th>场景</th>
+					<th>推荐</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>存量工控项目（大量在用）</td>
+					<td>.NET Framework 4.x + WinForms</td>
+			</tr>
+			<tr>
+					<td>新项目、性能要求高</td>
+					<td>.NET 6/8 + WPF（.NET Core 3.0+ 已支持 WPF）</td>
+			</tr>
+			<tr>
+					<td>跨平台 / 服务化</td>
+					<td>.NET 8 + 无界面服务 / Web</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p>面试常问：<code>.NET Framework</code> 和 <code>.NET Core</code> 怎么选？
+答：老项目兼容选 Framework；新项目无历史包袱选 .NET 6+（性能更好、可跨平台、长期维护）。</p>
+</blockquote>
+<h3 id="22-winforms-vs-wpf">
+<a class="header-anchor" href="#22-winforms-vs-wpf"></a>
+2.2 WinForms vs WPF
+</h3><table>
+	<thead>
+			<tr>
+					<th>维度</th>
+					<th>WinForms</th>
+					<th>WPF</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>上手难度</td>
+					<td>低，拖控件即可</td>
+					<td>高，XAML + 绑定 + 模板</td>
+			</tr>
+			<tr>
+					<td>UI 更新方式</td>
+					<td>直接改控件属性（需 Invoke）</td>
+					<td>数据绑定 + INotifyPropertyChanged</td>
+			</tr>
+			<tr>
+					<td>架构</td>
+					<td>事件驱动为主</td>
+					<td>MVVM 为主</td>
+			</tr>
+			<tr>
+					<td>渲染</td>
+					<td>GDI+</td>
+					<td>DirectX，支持动画/3D/皮肤</td>
+			</tr>
+			<tr>
+					<td>适用场景</td>
+					<td>工具型、快速交付</td>
+					<td>复杂组态画面、需皮肤美化</td>
+			</tr>
+			<tr>
+					<td>数据展示</td>
+					<td>DataGridView</td>
+					<td>DataGrid + 虚拟化</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="23-常用类库清单">
+<a class="header-anchor" href="#23-%e5%b8%b8%e7%94%a8%e7%b1%bb%e5%ba%93%e6%b8%85%e5%8d%95"></a>
+2.3 常用类库清单
+</h3><table>
+	<thead>
+			<tr>
+					<th>类别</th>
+					<th>常用库</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>串口</td>
+					<td><code>System.IO.Ports.SerialPort</code>（内置）</td>
+			</tr>
+			<tr>
+					<td>通信综合</td>
+					<td>HslCommunication（开源，串口/Modbus/网口/西门子等）、NModbus4</td>
+			</tr>
+			<tr>
+					<td>Socket</td>
+					<td><code>System.Net.Sockets</code>、SuperSocket（服务端框架）</td>
+			</tr>
+			<tr>
+					<td>日志</td>
+					<td>NLog、Serilog、log4net</td>
+			</tr>
+			<tr>
+					<td>图表</td>
+					<td>LiveCharts2、OxyPlot、ScottPlot、DevExpress Chart</td>
+			</tr>
+			<tr>
+					<td>数据库</td>
+					<td>SQLite（本地）、SQL Server、MySQL、InfluxDB/TDengine（时序）</td>
+			</tr>
+			<tr>
+					<td>ORM</td>
+					<td>Dapper、EF Core、SqlSugar</td>
+			</tr>
+			<tr>
+					<td>JSON</td>
+					<td>System.Text.Json、Newtonsoft.Json</td>
+			</tr>
+			<tr>
+					<td>依赖注入</td>
+					<td>Microsoft.Extensions.DependencyInjection</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p>注意：HslCommunication 早期版本为免费开源，新版本有商业授权约束，商用前确认许可。</p>
+</blockquote>
+<hr>
+<h2 id="3-串口通信">
+<a class="header-anchor" href="#3-%e4%b8%b2%e5%8f%a3%e9%80%9a%e4%bf%a1"></a>
+3. 串口通信
+</h2><h3 id="31-物理层rs-232--rs-422--rs-485">
+<a class="header-anchor" href="#31-%e7%89%a9%e7%90%86%e5%b1%82rs-232--rs-422--rs-485"></a>
+3.1 物理层：RS-232 / RS-422 / RS-485
+</h3><table>
+	<thead>
+			<tr>
+					<th>特性</th>
+					<th>RS-232</th>
+					<th>RS-422</th>
+					<th>RS-485</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>信号方式</td>
+					<td>单端</td>
+					<td>差分（4 线）</td>
+					<td>差分（2 线）</td>
+			</tr>
+			<tr>
+					<td>传输距离</td>
+					<td>约 15m</td>
+					<td>约 1200m</td>
+					<td>约 1200m</td>
+			</tr>
+			<tr>
+					<td>工作模式</td>
+					<td>全双工</td>
+					<td>全双工</td>
+					<td>半双工</td>
+			</tr>
+			<tr>
+					<td>节点数</td>
+					<td>点对点</td>
+					<td>1 主多从</td>
+					<td>最多 32~128 个节点（总线）</td>
+			</tr>
+			<tr>
+					<td>工控使用</td>
+					<td>调试、近距离</td>
+					<td>较少</td>
+					<td><strong>最常用</strong>（总线型，多设备挂一条线）</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="32-串口参数必须与设备一致">
+<a class="header-anchor" href="#32-%e4%b8%b2%e5%8f%a3%e5%8f%82%e6%95%b0%e5%bf%85%e9%a1%bb%e4%b8%8e%e8%ae%be%e5%a4%87%e4%b8%80%e8%87%b4"></a>
+3.2 串口参数（必须与设备一致）
+</h3><ul>
+<li><strong>波特率 BaudRate</strong>：每秒传输的符号数，常见 9600 / 19200 / 38400 / 115200；</li>
+<li><strong>数据位 DataBits</strong>：常见 8 位；</li>
+<li><strong>停止位 StopBits</strong>：常见 1 位；</li>
+<li><strong>校验位 Parity</strong>：None（无）/ Even / Odd；Modbus RTU 一般用 None；</li>
+<li><strong>流控 Handshake</strong>：一般不用（None）。</li>
+</ul>
+<h3 id="33-serialport-编程要点">
+<a class="header-anchor" href="#33-serialport-%e7%bc%96%e7%a8%8b%e8%a6%81%e7%82%b9"></a>
+3.3 SerialPort 编程要点
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// 完整示例：枚举端口 → 打开串口 → 事件接收 → 发送一帧 Modbus RTU 命令</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">System.IO.Ports</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kd">public</span> <span class="k">class</span> <span class="nc">SerialPortDemo</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">public</span> <span class="kd">static</span> <span class="k">void</span> <span class="n">Run</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="c1">// 1. 枚举可用串口（现场一般做成下拉框让用户选择）</span>
+</span></span><span class="line"><span class="cl">        <span class="kt">string</span><span class="p">[]</span> <span class="n">ports</span> <span class="p">=</span> <span class="n">SerialPort</span><span class="p">.</span><span class="n">GetPortNames</span><span class="p">();</span>   <span class="c1">// 例：[&#34;COM3&#34;, &#34;COM5&#34;]</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="c1">// 2. 创建并配置串口（参数必须与设备手册一致）</span>
+</span></span><span class="line"><span class="cl">        <span class="k">using</span> <span class="nn">var</span> <span class="n">port</span> <span class="p">=</span> <span class="k">new</span> <span class="n">SerialPort</span><span class="p">(</span><span class="s">&#34;COM3&#34;</span><span class="p">,</span> <span class="m">9600</span><span class="p">,</span> <span class="n">Parity</span><span class="p">.</span><span class="n">None</span><span class="p">,</span> <span class="m">8</span><span class="p">,</span> <span class="n">StopBits</span><span class="p">.</span><span class="n">One</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="n">ReadTimeout</span> <span class="p">=</span> <span class="m">1000</span><span class="p">,</span>     <span class="c1">// 读超时，防止阻塞</span>
+</span></span><span class="line"><span class="cl">            <span class="n">WriteTimeout</span> <span class="p">=</span> <span class="m">1000</span>     <span class="c1">// 写超时</span>
+</span></span><span class="line"><span class="cl">        <span class="p">};</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="c1">// 3. 订阅接收事件（注意：DataReceived 在【后台线程】触发）</span>
+</span></span><span class="line"><span class="cl">        <span class="n">port</span><span class="p">.</span><span class="n">DataReceived</span> <span class="p">+=</span> <span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span> <span class="p">=&gt;</span>
+</span></span><span class="line"><span class="cl">        <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="kt">int</span> <span class="n">n</span> <span class="p">=</span> <span class="n">port</span><span class="p">.</span><span class="n">BytesToRead</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">            <span class="kt">byte</span><span class="p">[]</span> <span class="n">buf</span> <span class="p">=</span> <span class="k">new</span> <span class="kt">byte</span><span class="p">[</span><span class="n">n</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">            <span class="kt">int</span> <span class="n">read</span> <span class="p">=</span> <span class="n">port</span><span class="p">.</span><span class="n">Read</span><span class="p">(</span><span class="n">buf</span><span class="p">,</span> <span class="m">0</span><span class="p">,</span> <span class="n">n</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">            <span class="c1">// 这里不能直接操作 UI，也不能做耗时解析；</span>
+</span></span><span class="line"><span class="cl">            <span class="c1">// 建议把 buf 放入队列，由独立线程解析（见 6.3 生产者-消费者）</span>
+</span></span><span class="line"><span class="cl">        <span class="p">};</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">        <span class="k">try</span>
+</span></span><span class="line"><span class="cl">        <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="n">port</span><span class="p">.</span><span class="n">Open</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">            <span class="c1">// 4. 发送一帧 Modbus RTU 读命令：读从站1保持寄存器（起始0，数量10）</span>
+</span></span><span class="line"><span class="cl">            <span class="c1">//    报文 = 01 03 00 00 00 0A + CRC16(0xCDC5，低字节在前 = C5 CD)</span>
+</span></span><span class="line"><span class="cl">            <span class="kt">byte</span><span class="p">[]</span> <span class="n">frame</span> <span class="p">=</span> <span class="p">{</span> <span class="m">0x01</span><span class="p">,</span> <span class="m">0x03</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x0A</span><span class="p">,</span> <span class="m">0xC5</span><span class="p">,</span> <span class="m">0xCD</span> <span class="p">};</span>
+</span></span><span class="line"><span class="cl">            <span class="n">port</span><span class="p">.</span><span class="n">Write</span><span class="p">(</span><span class="n">frame</span><span class="p">,</span> <span class="m">0</span><span class="p">,</span> <span class="n">frame</span><span class="p">.</span><span class="n">Length</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">        <span class="p">}</span>
+</span></span><span class="line"><span class="cl">        <span class="k">catch</span> <span class="p">(</span><span class="n">IOException</span> <span class="n">ex</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="c1">// 常见原因：端口被其他软件占用 / 设备未连接</span>
+</span></span><span class="line"><span class="cl">            <span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;串口打开失败：{ex.Message}，请检查端口是否被占用&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">        <span class="p">}</span>
+</span></span><span class="line"><span class="cl">        <span class="c1">// using 块结束自动 Close；正式项目建议先注销事件再 Close（见 3.4）</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h3 id="34-串口开发注意事项">
+<a class="header-anchor" href="#34-%e4%b8%b2%e5%8f%a3%e5%bc%80%e5%8f%91%e6%b3%a8%e6%84%8f%e4%ba%8b%e9%a1%b9"></a>
+3.4 串口开发注意事项
+</h3><ol>
+<li><strong>DataReceived 事件在后台线程触发</strong>，更新 UI 必须 Invoke/Dispatcher；</li>
+<li><strong>一帧数据不一定一次读完</strong>：需要用接收缓冲拼接，按帧长/超时判断完整帧；</li>
+<li><strong>串口是独占资源</strong>：被其他软件占用会抛异常，Open 前检查 <code>SerialPort.GetPortNames()</code>；</li>
+<li><strong>Close 的坑</strong>：如果 DataReceived 事件中还在读数据，关闭可能抛异常——先注销事件再 Close；</li>
+<li><strong>调试手段</strong>：虚拟串口软件（com0com / VSPD 创建串口对）+ 串口助手模拟设备。</li>
+</ol>
+<hr>
+<h2 id="4-modbus-协议">
+<a class="header-anchor" href="#4-modbus-%e5%8d%8f%e8%ae%ae"></a>
+4. Modbus 协议
+</h2><p>工控上位机面试的<strong>绝对核心</strong>。主从架构：主站（上位机）轮询从站（设备）。</p>
+<p>三种模式：</p>
+<table>
+	<thead>
+			<tr>
+					<th>模式</th>
+					<th>载体</th>
+					<th>特点</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Modbus RTU</td>
+					<td>串口，二进制</td>
+					<td>效率高，工控最常用</td>
+			</tr>
+			<tr>
+					<td>Modbus ASCII</td>
+					<td>串口，ASCII 字符</td>
+					<td>可读性好，效率低，较少用</td>
+			</tr>
+			<tr>
+					<td>Modbus TCP</td>
+					<td>以太网</td>
+					<td>基于 TCP，有 MBAP 头，无需 CRC</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="41-数据模型4-类对象">
+<a class="header-anchor" href="#41-%e6%95%b0%e6%8d%ae%e6%a8%a1%e5%9e%8b4-%e7%b1%bb%e5%af%b9%e8%b1%a1"></a>
+4.1 数据模型（4 类对象）
+</h3><table>
+	<thead>
+			<tr>
+					<th>对象</th>
+					<th>区域</th>
+					<th>单位</th>
+					<th>读写</th>
+					<th>对应功能码</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>线圈 Coil</td>
+					<td>0x 区</td>
+					<td>位</td>
+					<td>可读可写</td>
+					<td>01 / 05 / 0F</td>
+			</tr>
+			<tr>
+					<td>离散输入 Discrete Input</td>
+					<td>1x 区</td>
+					<td>位</td>
+					<td>只读</td>
+					<td>02</td>
+			</tr>
+			<tr>
+					<td>输入寄存器 Input Register</td>
+					<td>3x 区</td>
+					<td>字（16 位）</td>
+					<td>只读</td>
+					<td>04</td>
+			</tr>
+			<tr>
+					<td>保持寄存器 Holding Register</td>
+					<td>4x 区</td>
+					<td>字（16 位）</td>
+					<td>可读可写</td>
+					<td>03 / 06 / 10</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p>记忆口诀：<strong>1 个寄存器 = 2 字节</strong>；线圈/离散输入是&quot;位&quot;，寄存器是&quot;字&quot;。</p>
+</blockquote>
+<h3 id="42-常用功能码">
+<a class="header-anchor" href="#42-%e5%b8%b8%e7%94%a8%e5%8a%9f%e8%83%bd%e7%a0%81"></a>
+4.2 常用功能码
+</h3><table>
+	<thead>
+			<tr>
+					<th>功能码</th>
+					<th>名称</th>
+					<th>方向</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>0x01</td>
+					<td>读线圈</td>
+					<td>主 → 从</td>
+			</tr>
+			<tr>
+					<td>0x02</td>
+					<td>读离散输入</td>
+					<td>主 → 从</td>
+			</tr>
+			<tr>
+					<td>0x03</td>
+					<td>读保持寄存器</td>
+					<td>主 → 从</td>
+			</tr>
+			<tr>
+					<td>0x04</td>
+					<td>读输入寄存器</td>
+					<td>主 → 从</td>
+			</tr>
+			<tr>
+					<td>0x05</td>
+					<td>写单个线圈</td>
+					<td>主 → 从</td>
+			</tr>
+			<tr>
+					<td>0x06</td>
+					<td>写单个保持寄存器</td>
+					<td>主 → 从</td>
+			</tr>
+			<tr>
+					<td>0x0F</td>
+					<td>写多个线圈</td>
+					<td>主 → 从</td>
+			</tr>
+			<tr>
+					<td>0x10</td>
+					<td>写多个保持寄存器</td>
+					<td>主 → 从</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="43-rtu-报文帧结构">
+<a class="header-anchor" href="#43-rtu-%e6%8a%a5%e6%96%87%e5%b8%a7%e7%bb%93%e6%9e%84"></a>
+4.3 RTU 报文帧结构
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">从站地址(1B) | 功能码(1B) | 数据区(nB) | CRC16 低字节 | CRC16 高字节
+</span></span></code></pre></div><ul>
+<li>从站地址：1~247（0 是广播，从站不响应）；</li>
+<li>CRC16：对&quot;地址 + 功能码 + 数据&quot;计算，多项式 <code>0xA001</code>，初始值 <code>0xFFFF</code>，<strong>低字节在前发送</strong>；</li>
+<li>一帧之间要求空闲间隔 ≥ 3.5 个字符时间（RTU 帧分隔）。</li>
+</ul>
+<p>示例：读从站 1 的保持寄存器，起始地址 0，数量 10：</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">01   03   00 00   00 0A   C5   CD
+</span></span><span class="line"><span class="cl"> │    │     │       │      │    │
+</span></span><span class="line"><span class="cl"> │    │     │       │      └────┴── CRC16（2字节，低字节 C5 在前）
+</span></span><span class="line"><span class="cl"> │    │     │       └───────────── 寄存器数量 = 0x000A = 10（十进制）
+</span></span><span class="line"><span class="cl"> │    │     └───────────────────── 起始地址 = 0x0000 = 0
+</span></span><span class="line"><span class="cl"> │    └─────────────────────────── 功能码 0x03 = 读保持寄存器
+</span></span><span class="line"><span class="cl"> └──────────────────────────────── 从站地址 = 1
+</span></span></code></pre></div><p>逐段对应帧结构：</p>
+<table>
+	<thead>
+			<tr>
+					<th>帧结构字段</th>
+					<th>字节数</th>
+					<th>示例中的值</th>
+					<th>说明</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>从站地址</td>
+					<td>1B</td>
+					<td><code>01</code></td>
+					<td>从站地址 = 1</td>
+			</tr>
+			<tr>
+					<td>功能码</td>
+					<td>1B</td>
+					<td><code>03</code></td>
+					<td>读保持寄存器</td>
+			</tr>
+			<tr>
+					<td>数据区</td>
+					<td>nB = 4B</td>
+					<td><code>00 00 00 0A</code></td>
+					<td>数据区由两部分组成：<strong>起始地址 2 字节</strong>（<code>00 00</code> = 0）+ <strong>寄存器数量 2 字节</strong>（<code>00 0A</code> = 10）</td>
+			</tr>
+			<tr>
+					<td>CRC16</td>
+					<td>2B</td>
+					<td><code>C5 CD</code></td>
+					<td>对前 6 个字节（<code>01 03 00 00 00 0A</code>）算 CRC，结果是 <code>0xCDC5</code>，<strong>低字节在前发送</strong> → 先 <code>C5</code> 再 <code>CD</code></td>
+			</tr>
+	</tbody>
+</table>
+<p>容易混淆的两个点，顺便说透：</p>
+<ol>
+<li>
+<p><strong>&ldquo;数据区&quot;的 n 是 4 而不是 6</strong>——读取命令的数据区不是&quot;地址+数量&quot;6 字节，而是 <strong>4 字节</strong>（地址 2B + 数量 2B），长度字段 <code>00 0A</code> 里的 <code>0A</code> 是十六进制 10（寄存器个数），别当成字节数。整帧 8 字节 = 1 + 1 + 4 + 2。</p>
+</li>
+<li>
+<p><strong>CRC 发送顺序</strong>——计算结果是 <code>0xCDC5</code>（C5 是低字节、CD 是高字节），Modbus RTU 规定<strong>低字节在前</strong>，所以报文里看到的是 <code>C5 CD</code>。如果设备手册给的是 <code>CD C5</code>，那才是高字节在前（个别非标设备），需要留意。</p>
+</li>
+</ol>
+<p>对应到代码里就是组帧逻辑：<code>地址 + 0x03 + (起始地址&gt;&gt;8, 起始地址) + (数量&gt;&gt;8, 数量) + (CRC低字节, CRC高字节)</code>，跟八股文 C6 的手写题完全一致。</p>
+<h3 id="44-crc16modbus实现">
+<a class="header-anchor" href="#44-crc16modbus%e5%ae%9e%e7%8e%b0"></a>
+4.4 CRC16（Modbus）实现
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="kd">public</span> <span class="kd">static</span> <span class="kt">ushort</span> <span class="n">Crc16</span><span class="p">(</span><span class="kt">byte</span><span class="p">[]</span> <span class="n">data</span><span class="p">,</span> <span class="kt">int</span> <span class="n">offset</span><span class="p">,</span> <span class="kt">int</span> <span class="n">len</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">ushort</span> <span class="n">crc</span> <span class="p">=</span> <span class="m">0xFFFF</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">i</span> <span class="p">=</span> <span class="n">offset</span><span class="p">;</span> <span class="n">i</span> <span class="p">&lt;</span> <span class="n">offset</span> <span class="p">+</span> <span class="n">len</span><span class="p">;</span> <span class="n">i</span><span class="p">++)</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">crc</span> <span class="p">^=</span> <span class="n">data</span><span class="p">[</span><span class="n">i</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">j</span> <span class="p">=</span> <span class="m">0</span><span class="p">;</span> <span class="n">j</span> <span class="p">&lt;</span> <span class="m">8</span><span class="p">;</span> <span class="n">j</span><span class="p">++)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">crc</span> <span class="p">=</span> <span class="p">(</span><span class="n">crc</span> <span class="p">&amp;</span> <span class="m">1</span><span class="p">)</span> <span class="p">!=</span> <span class="m">0</span> <span class="p">?</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)((</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">1</span><span class="p">)</span> <span class="p">^</span> <span class="m">0xA001</span><span class="p">)</span> <span class="p">:</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)(</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">1</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">crc</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="c1">// 发送帧末尾：先放 crc 低字节，再放高字节</span>
+</span></span></code></pre></div><h4 id="深入理解crc16-的运算原理与查表法优化">
+<a class="header-anchor" href="#%e6%b7%b1%e5%85%a5%e7%90%86%e8%a7%a3crc16-%e7%9a%84%e8%bf%90%e7%ae%97%e5%8e%9f%e7%90%86%e4%b8%8e%e6%9f%a5%e8%a1%a8%e6%b3%95%e4%bc%98%e5%8c%96"></a>
+深入理解：CRC16 的运算原理与查表法优化
+</h4><p><strong>CRC 是什么</strong>：对数据算一个 2 字节的&quot;指纹&rdquo;，发送方附在帧尾，接收方重算比对，不一致即说明传输被干扰/篡改。</p>
+<p><strong>三个硬参数</strong>（Modbus 规范）：</p>
+<table>
+	<thead>
+			<tr>
+					<th>参数</th>
+					<th>值</th>
+					<th>说明</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>初始值 Init</td>
+					<td><code>0xFFFF</code></td>
+					<td>CRC 寄存器从全 1 开始</td>
+			</tr>
+			<tr>
+					<td>多项式 Poly</td>
+					<td><code>0xA001</code></td>
+					<td>标准多项式 <code>0x8005</code> 的<strong>位反转（反射）形式</strong></td>
+			</tr>
+			<tr>
+					<td>处理方向</td>
+					<td>右移 + 判断最低位（LSB）</td>
+					<td>反射算法，Modbus 规定</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>代码逐行</strong>：</p>
+<ul>
+<li><code>crc ^= data[i]</code>：把当前字节异或进寄存器低 8 位，开始处理该字节；</li>
+<li>内层 8 次循环：一个字节 8 个 bit，每个 bit 做一次移位运算；</li>
+<li><code>crc &amp; 1</code> 判断<strong>最低位</strong>：右移时被&quot;挤出去&quot;的那一位决定是否补偿多项式——为 1 则右移后异或 <code>0xA001</code>，为 0 只右移。这等价于多项式长除法（用 XOR 代替减法）。</li>
+</ul>
+<p><strong>为什么是 0xA001 而不是 0x8005</strong>：CRC 有左移（看最高位 MSB，异或 <code>0x8005</code>）和右移（看最低位 LSB，异或反射多项式）两种流派，Modbus 用 LSB 右移，所以把 <code>0x8005</code> 按位反转得到 <code>0xA001</code>，两种写法计算结果完全相同。</p>
+<p><strong>演算示例</strong>（处理字节 <code>0x03</code>，初始 0xFFFF；中间值已验证，可用代码复算）：</p>
+<table>
+	<thead>
+			<tr>
+					<th>阶段</th>
+					<th>当前 CRC</th>
+					<th>最低位</th>
+					<th>操作</th>
+					<th>新 CRC</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>异或 0x03 后</td>
+					<td>0xFFFF ^ 0x03</td>
+					<td>—</td>
+					<td>字节进入寄存器</td>
+					<td>0xFFFC</td>
+			</tr>
+			<tr>
+					<td>迭代 1</td>
+					<td>0xFFFC</td>
+					<td>0</td>
+					<td>右移</td>
+					<td>0x7FFE</td>
+			</tr>
+			<tr>
+					<td>迭代 2</td>
+					<td>0x7FFE</td>
+					<td>0</td>
+					<td>右移</td>
+					<td>0x3FFF</td>
+			</tr>
+			<tr>
+					<td>迭代 3</td>
+					<td>0x3FFF</td>
+					<td>1</td>
+					<td>右移后异或 0xA001</td>
+					<td>0xBFFE</td>
+			</tr>
+			<tr>
+					<td>迭代 4</td>
+					<td>0xBFFE</td>
+					<td>0</td>
+					<td>右移</td>
+					<td>0x5FFF</td>
+			</tr>
+			<tr>
+					<td>迭代 5</td>
+					<td>0x5FFF</td>
+					<td>1</td>
+					<td>右移后异或 0xA001</td>
+					<td>0x8FFE</td>
+			</tr>
+			<tr>
+					<td>迭代 6</td>
+					<td>0x8FFE</td>
+					<td>0</td>
+					<td>右移</td>
+					<td>0x47FF</td>
+			</tr>
+			<tr>
+					<td>迭代 7</td>
+					<td>0x47FF</td>
+					<td>1</td>
+					<td>右移后异或 0xA001</td>
+					<td>0x83FE</td>
+			</tr>
+			<tr>
+					<td>迭代 8</td>
+					<td>0x83FE</td>
+					<td>0</td>
+					<td>右移</td>
+					<td>0x41FF</td>
+			</tr>
+	</tbody>
+</table>
+<p>整帧 <code>01 03 00 00 00 0A</code> 六个字节全部处理完毕后得到 <code>0xCDC5</code>，低字节在前发送 → 报文末尾 <code>C5 CD</code>。</p>
+<p><strong>查表法优化</strong>：内层 8 次循环的结果只取决于 <code>(crc 低字节 ^ 当前字节)</code> 这 8 位取值（256 种），可预生成表，运行时一次查表替代 8 次移位，速度提升约 8 倍，适合点位多/高频轮询场景：</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// 查表法实现（结果与逐位法完全一致，已验算）</span>
+</span></span><span class="line"><span class="cl"><span class="kd">private</span> <span class="kd">static</span> <span class="k">readonly</span> <span class="kt">ushort</span><span class="p">[]</span> <span class="n">CrcTable</span> <span class="p">=</span> <span class="n">BuildTable</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kd">private</span> <span class="kd">static</span> <span class="kt">ushort</span><span class="p">[]</span> <span class="n">BuildTable</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">var</span> <span class="n">table</span> <span class="p">=</span> <span class="k">new</span> <span class="kt">ushort</span><span class="p">[</span><span class="m">256</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">i</span> <span class="p">=</span> <span class="m">0</span><span class="p">;</span> <span class="n">i</span> <span class="p">&lt;</span> <span class="m">256</span><span class="p">;</span> <span class="n">i</span><span class="p">++)</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="kt">ushort</span> <span class="n">crc</span> <span class="p">=</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)</span><span class="n">i</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">        <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">j</span> <span class="p">=</span> <span class="m">0</span><span class="p">;</span> <span class="n">j</span> <span class="p">&lt;</span> <span class="m">8</span><span class="p">;</span> <span class="n">j</span><span class="p">++)</span>
+</span></span><span class="line"><span class="cl">            <span class="n">crc</span> <span class="p">=</span> <span class="p">(</span><span class="n">crc</span> <span class="p">&amp;</span> <span class="m">1</span><span class="p">)</span> <span class="p">!=</span> <span class="m">0</span> <span class="p">?</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)((</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">1</span><span class="p">)</span> <span class="p">^</span> <span class="m">0xA001</span><span class="p">)</span> <span class="p">:</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)(</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">1</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">        <span class="n">table</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="p">=</span> <span class="n">crc</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">table</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kd">public</span> <span class="kd">static</span> <span class="kt">ushort</span> <span class="n">Crc16Fast</span><span class="p">(</span><span class="kt">byte</span><span class="p">[]</span> <span class="n">data</span><span class="p">,</span> <span class="kt">int</span> <span class="n">offset</span><span class="p">,</span> <span class="kt">int</span> <span class="n">len</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">ushort</span> <span class="n">crc</span> <span class="p">=</span> <span class="m">0xFFFF</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">i</span> <span class="p">=</span> <span class="n">offset</span><span class="p">;</span> <span class="n">i</span> <span class="p">&lt;</span> <span class="n">offset</span> <span class="p">+</span> <span class="n">len</span><span class="p">;</span> <span class="n">i</span><span class="p">++)</span>
+</span></span><span class="line"><span class="cl">        <span class="n">crc</span> <span class="p">=</span> <span class="p">(</span><span class="kt">ushort</span><span class="p">)((</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">8</span><span class="p">)</span> <span class="p">^</span> <span class="n">CrcTable</span><span class="p">[(</span><span class="n">crc</span> <span class="p">^</span> <span class="n">data</span><span class="p">[</span><span class="n">i</span><span class="p">])</span> <span class="p">&amp;</span> <span class="m">0xFF</span><span class="p">]);</span>
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="n">crc</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p><strong>接收端校验技巧</strong>：把收到的**整帧（含 CRC 2 字节）**整体再过一遍算法，结果为 <code>0x0000</code> 即校验通过——比单独拆分比对 CRC 更优雅，也是面试加分写法。</p>
+<p><strong>常见坑</strong>：</p>
+<ol>
+<li>发送顺序必须是<strong>低字节在前</strong>（<code>C5 CD</code>），写反全错；</li>
+<li>初始值必须 <code>0xFFFF</code>，用 0 初始化结果完全不同；</li>
+<li>不要混用左移/右移两种算法（<code>0x8005</code> 与 <code>0xA001</code> 二选一）。</li>
+</ol>
+<p><strong>验证测试</strong>：新建 .NET 6+ 控制台项目，把 4.4 的两个 CRC 方法 + 下面代码贴入即可运行：</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">System.Diagnostics</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">System.Linq</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kd">static</span> <span class="k">void</span> <span class="n">Main</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">byte</span><span class="p">[]</span> <span class="n">frame</span> <span class="p">=</span> <span class="p">{</span> <span class="m">0x01</span><span class="p">,</span> <span class="m">0x03</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x0A</span> <span class="p">};</span> <span class="c1">// 读保持寄存器命令（不含CRC）</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="kt">ushort</span> <span class="n">crc</span>  <span class="p">=</span> <span class="n">Crc16</span><span class="p">(</span><span class="n">frame</span><span class="p">,</span> <span class="m">0</span><span class="p">,</span> <span class="n">frame</span><span class="p">.</span><span class="n">Length</span><span class="p">);</span>            <span class="c1">// 逐位法</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">ushort</span> <span class="n">crcF</span> <span class="p">=</span> <span class="n">Crc16Fast</span><span class="p">(</span><span class="n">frame</span><span class="p">,</span> <span class="m">0</span><span class="p">,</span> <span class="n">frame</span><span class="p">.</span><span class="n">Length</span><span class="p">);</span>        <span class="c1">// 查表法</span>
+</span></span><span class="line"><span class="cl">    <span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;逐位法 CRC = 0x{crc:X4}&#34;</span><span class="p">);</span>          <span class="c1">// 期望：0xCDC5</span>
+</span></span><span class="line"><span class="cl">    <span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;查表法 CRC = 0x{crcF:X4}&#34;</span><span class="p">);</span>         <span class="c1">// 期望：0xCDC5</span>
+</span></span><span class="line"><span class="cl">    <span class="n">Debug</span><span class="p">.</span><span class="n">Assert</span><span class="p">(</span><span class="n">crc</span> <span class="p">==</span> <span class="m">0xCDC5</span> <span class="p">&amp;&amp;</span> <span class="n">crcF</span> <span class="p">==</span> <span class="m">0xCDC5</span><span class="p">);</span>          <span class="c1">// 两法必须一致</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="c1">// 组完整报文：地址 + 功能码 + 数据 + CRC低字节在前</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">var</span> <span class="n">full</span> <span class="p">=</span> <span class="n">frame</span><span class="p">.</span><span class="n">ToList</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">    <span class="n">full</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)</span><span class="n">crc</span><span class="p">);</span>        <span class="c1">// 0xC5（低字节）</span>
+</span></span><span class="line"><span class="cl">    <span class="n">full</span><span class="p">.</span><span class="n">Add</span><span class="p">((</span><span class="kt">byte</span><span class="p">)(</span><span class="n">crc</span> <span class="p">&gt;&gt;</span> <span class="m">8</span><span class="p">));</span> <span class="c1">// 0xCD（高字节）</span>
+</span></span><span class="line"><span class="cl">    <span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;完整报文：{BitConverter.ToString(full.ToArray())}&#34;</span><span class="p">);</span> <span class="c1">// 01-03-00-00-00-0A-C5-CD</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h3 id="45-主站轮询要点">
+<a class="header-anchor" href="#45-%e4%b8%bb%e7%ab%99%e8%bd%ae%e8%af%a2%e8%a6%81%e7%82%b9"></a>
+4.5 主站轮询要点
+</h3><ol>
+<li><strong>同一总线同一时刻只能有一个请求在途</strong>（RTU 半双工）：多线程并发写串口会乱；</li>
+<li>超时机制：发送后等待响应，超时（如 200~500ms）则记录通信错误、跳过继续轮询；</li>
+<li>响应帧校验：先核对从站地址和功能码，再校验 CRC，最后解析数据；</li>
+<li>响应数据解析注意大小端：寄存器默认<strong>大端</strong>（高字节在前），但部分设备会高低字交换，需按设备手册处理。</li>
+</ol>
+<blockquote>
+<p><strong>异常响应识别</strong>：从站返回的响应功能码 = 请求功能码 | 0x80，后跟 1 字节异常码：
+0x01 非法功能 / 0x02 非法数据地址 / 0x03 非法数据值 / 0x04 从站设备故障 / 0x05 确认 / 0x06 从站忙。
+解析后按码定位问题（地址超范围、数量超限、功能不支持），记录日志，不要盲目重试。</p>
+</blockquote>
+<h3 id="46-modbus-tcp-与-rtu-的区别高频面试题">
+<a class="header-anchor" href="#46-modbus-tcp-%e4%b8%8e-rtu-%e7%9a%84%e5%8c%ba%e5%88%ab%e9%ab%98%e9%a2%91%e9%9d%a2%e8%af%95%e9%a2%98"></a>
+4.6 Modbus TCP 与 RTU 的区别（高频面试题）
+</h3><ul>
+<li>RTU：串口传输，帧含从站地址 + CRC16 校验；地址用于区分总线上的设备。</li>
+<li>TCP：以太网传输，报文用 <strong>MBAP 头</strong>（事务处理标识 2B + 协议标识 2B + 长度 2B + 单元标识 1B）取代&quot;从站地址 + CRC&quot;；设备靠 IP 区分，单元标识一般填 1 或 0xFF；基于 TCP 可靠传输，<strong>无需 CRC</strong>。</li>
+</ul>
+<hr>
+<h2 id="5-tcp--udp-通信">
+<a class="header-anchor" href="#5-tcp--udp-%e9%80%9a%e4%bf%a1"></a>
+5. TCP / UDP 通信
+</h2><h3 id="51-基础对比">
+<a class="header-anchor" href="#51-%e5%9f%ba%e7%a1%80%e5%af%b9%e6%af%94"></a>
+5.1 基础对比
+</h3><table>
+	<thead>
+			<tr>
+					<th>维度</th>
+					<th>TCP</th>
+					<th>UDP</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>连接</td>
+					<td>面向连接（三次握手）</td>
+					<td>无连接</td>
+			</tr>
+			<tr>
+					<td>可靠性</td>
+					<td>可靠，有序，有重传</td>
+					<td>不可靠，可能丢包乱序</td>
+			</tr>
+			<tr>
+					<td>速度</td>
+					<td>较慢（有握手/确认开销）</td>
+					<td>快</td>
+			</tr>
+			<tr>
+					<td>场景</td>
+					<td>数据量大、要求可靠</td>
+					<td>广播/组播、实时性优先可容忍丢包</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="52-客户端与服务端最小模型">
+<a class="header-anchor" href="#52-%e5%ae%a2%e6%88%b7%e7%ab%af%e4%b8%8e%e6%9c%8d%e5%8a%a1%e7%ab%af%e6%9c%80%e5%b0%8f%e6%a8%a1%e5%9e%8b"></a>
+5.2 客户端与服务端最小模型
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// ========== 客户端：完整可运行（.NET 6+ 控制台） ==========</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">System.Net</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">System.Net.Sockets</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kt">string</span> <span class="n">ip</span> <span class="p">=</span> <span class="s">&#34;127.0.0.1&#34;</span><span class="p">;</span>        <span class="c1">// 设备/服务器的 IP</span>
+</span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">port</span> <span class="p">=</span> <span class="m">502</span><span class="p">;</span>                 <span class="c1">// 设备/服务器的端口</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">var</span> <span class="n">client</span> <span class="p">=</span> <span class="k">new</span> <span class="n">TcpClient</span> <span class="p">{</span> <span class="n">NoDelay</span> <span class="p">=</span> <span class="kc">true</span> <span class="p">};</span>  <span class="c1">// NoDelay 关闭 Nagle，减少小报文延迟</span>
+</span></span><span class="line"><span class="cl"><span class="k">await</span> <span class="n">client</span><span class="p">.</span><span class="n">ConnectAsync</span><span class="p">(</span><span class="n">IPAddress</span><span class="p">.</span><span class="n">Parse</span><span class="p">(</span><span class="n">ip</span><span class="p">),</span> <span class="n">port</span><span class="p">);</span> <span class="c1">// 三次握手建立连接</span>
+</span></span><span class="line"><span class="cl"><span class="n">NetworkStream</span> <span class="n">ns</span> <span class="p">=</span> <span class="n">client</span><span class="p">.</span><span class="n">GetStream</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 发送一帧 Modbus TCP 读保持寄存器请求（含 MBAP 头，共12字节）</span>
+</span></span><span class="line"><span class="cl"><span class="kt">byte</span><span class="p">[]</span> <span class="n">send</span> <span class="p">=</span> <span class="p">{</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x01</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x06</span><span class="p">,</span> <span class="m">0x01</span><span class="p">,</span> <span class="m">0x03</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x0A</span> <span class="p">};</span>
+</span></span><span class="line"><span class="cl"><span class="k">await</span> <span class="n">ns</span><span class="p">.</span><span class="n">WriteAsync</span><span class="p">(</span><span class="n">send</span><span class="p">,</span> <span class="m">0</span><span class="p">,</span> <span class="n">send</span><span class="p">.</span><span class="n">Length</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kt">byte</span><span class="p">[]</span> <span class="n">buf</span> <span class="p">=</span> <span class="k">new</span> <span class="kt">byte</span><span class="p">[</span><span class="m">4096</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">n</span> <span class="p">=</span> <span class="k">await</span> <span class="n">ns</span><span class="p">.</span><span class="n">ReadAsync</span><span class="p">(</span><span class="n">buf</span><span class="p">,</span> <span class="m">0</span><span class="p">,</span> <span class="n">buf</span><span class="p">.</span><span class="n">Length</span><span class="p">);</span>       <span class="c1">// 异步读</span>
+</span></span><span class="line"><span class="cl"><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;收到 {n} 字节&#34;</span><span class="p">);</span>                  <span class="c1">// 若连 Modbus 模拟器，应为 29 字节</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// ========== 服务端：完整最小实现（异步回显，每连接一个 Task） ==========</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">System.Net</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">System.Net.Sockets</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">listener</span> <span class="p">=</span> <span class="k">new</span> <span class="n">TcpListener</span><span class="p">(</span><span class="n">IPAddress</span><span class="p">.</span><span class="n">Any</span><span class="p">,</span> <span class="m">502</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="n">listener</span><span class="p">.</span><span class="n">Start</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl"><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&#34;服务已启动，监听 502 端口...&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">while</span> <span class="p">(</span><span class="kc">true</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="n">TcpClient</span> <span class="n">client</span> <span class="p">=</span> <span class="k">await</span> <span class="n">listener</span><span class="p">.</span><span class="n">AcceptTcpClientAsync</span><span class="p">();</span> <span class="c1">// 接受连接</span>
+</span></span><span class="line"><span class="cl">    <span class="n">_</span> <span class="p">=</span> <span class="n">HandleClientAsync</span><span class="p">(</span><span class="n">client</span><span class="p">);</span>  <span class="c1">// 不等待，每连接一个异步任务</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 处理单个客户端：循环读 → 原样回写（回显），断开时自动退出</span>
+</span></span><span class="line"><span class="cl"><span class="kd">static</span> <span class="kd">async</span> <span class="n">Task</span> <span class="n">HandleClientAsync</span><span class="p">(</span><span class="n">TcpClient</span> <span class="n">client</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="k">using</span> <span class="p">(</span><span class="n">client</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">NetworkStream</span> <span class="n">ns</span> <span class="p">=</span> <span class="n">client</span><span class="p">.</span><span class="n">GetStream</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">        <span class="kt">byte</span><span class="p">[]</span> <span class="n">buf</span> <span class="p">=</span> <span class="k">new</span> <span class="kt">byte</span><span class="p">[</span><span class="m">4096</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">        <span class="kt">int</span> <span class="n">n</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">        <span class="k">while</span> <span class="p">((</span><span class="n">n</span> <span class="p">=</span> <span class="k">await</span> <span class="n">ns</span><span class="p">.</span><span class="n">ReadAsync</span><span class="p">(</span><span class="n">buf</span><span class="p">,</span> <span class="m">0</span><span class="p">,</span> <span class="n">buf</span><span class="p">.</span><span class="n">Length</span><span class="p">))</span> <span class="p">&gt;</span> <span class="m">0</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="k">await</span> <span class="n">ns</span><span class="p">.</span><span class="n">WriteAsync</span><span class="p">(</span><span class="n">buf</span><span class="p">,</span> <span class="m">0</span><span class="p">,</span> <span class="n">n</span><span class="p">);</span>  <span class="c1">// 回显</span>
+</span></span><span class="line"><span class="cl">            <span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;收到并回写 {n} 字节&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">        <span class="p">}</span>
+</span></span><span class="line"><span class="cl">        <span class="c1">// ReadAsync 返回 0 或抛异常 → 客户端断开，using 释放连接</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 高频小报文场景建议：TcpClient.NoDelay = true（关闭 Nagle 减少延迟）、启用 KeepAlive 探测死连接、按需调整 Send/ReceiveBufferSize</span>
+</span></span></code></pre></div><h3 id="53-粘包--拆包必考">
+<a class="header-anchor" href="#53-%e7%b2%98%e5%8c%85--%e6%8b%86%e5%8c%85%e5%bf%85%e8%80%83"></a>
+5.3 粘包 / 拆包（必考）
+</h3><p><strong>原因</strong>：TCP 是字节流，没有消息边界。一次 <code>Read</code> 可能收到多个报文（粘包），也可能只收到半个报文（拆包）。</p>
+<p><strong>解决方案</strong>（按需选一种）：</p>
+<ol>
+<li>定长报文：每帧固定长度，不够就攒；</li>
+<li>分隔符：帧尾用 <code>\r\n</code>、<code>0x0A</code> 等；</li>
+<li><strong>长度前缀（最通用）</strong>：<code>包头 + 长度字段 + 数据 + 校验</code>。</li>
+</ol>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// 完整可测试：长度前缀拆包器</span>
+</span></span><span class="line"><span class="cl"><span class="c1">// 帧格式：包头 0xAA 0x55（2字节） + 长度（2字节，大端，指数据区长度） + 数据区</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">System.Diagnostics</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kd">public</span> <span class="k">class</span> <span class="nc">LengthFrameParser</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">private</span> <span class="k">readonly</span> <span class="n">List</span><span class="p">&lt;</span><span class="kt">byte</span><span class="p">&gt;</span> <span class="n">_buffer</span> <span class="p">=</span> <span class="k">new</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="cs">/// &lt;summary&gt;喂入接收到的原始字节，返回本次解析出的完整帧（可能 0~N 帧）&lt;/summary&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="kd">public</span> <span class="n">List</span><span class="p">&lt;</span><span class="kt">byte</span><span class="p">[]&gt;</span> <span class="n">Feed</span><span class="p">(</span><span class="kt">byte</span><span class="p">[]</span> <span class="n">data</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">_buffer</span><span class="p">.</span><span class="n">AddRange</span><span class="p">(</span><span class="n">data</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">        <span class="kt">var</span> <span class="n">frames</span> <span class="p">=</span> <span class="k">new</span> <span class="n">List</span><span class="p">&lt;</span><span class="kt">byte</span><span class="p">[]&gt;();</span>
+</span></span><span class="line"><span class="cl">        <span class="k">while</span> <span class="p">(</span><span class="n">_buffer</span><span class="p">.</span><span class="n">Count</span> <span class="p">&gt;=</span> <span class="m">4</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">        <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="kt">int</span> <span class="n">len</span> <span class="p">=</span> <span class="p">(</span><span class="n">_buffer</span><span class="p">[</span><span class="m">2</span><span class="p">]</span> <span class="p">&lt;&lt;</span> <span class="m">8</span><span class="p">)</span> <span class="p">|</span> <span class="n">_buffer</span><span class="p">[</span><span class="m">3</span><span class="p">];</span> <span class="c1">// 长度字段（大端手动拼）</span>
+</span></span><span class="line"><span class="cl">            <span class="k">if</span> <span class="p">(</span><span class="n">_buffer</span><span class="p">.</span><span class="n">Count</span> <span class="p">&lt;</span> <span class="m">4</span> <span class="p">+</span> <span class="n">len</span><span class="p">)</span> <span class="k">break</span><span class="p">;</span>        <span class="c1">// 数据不足，等待下一次 Feed</span>
+</span></span><span class="line"><span class="cl">            <span class="n">frames</span><span class="p">.</span><span class="n">Add</span><span class="p">(</span><span class="n">_buffer</span><span class="p">.</span><span class="n">GetRange</span><span class="p">(</span><span class="m">4</span><span class="p">,</span> <span class="n">len</span><span class="p">).</span><span class="n">ToArray</span><span class="p">());</span> <span class="c1">// 取出一帧</span>
+</span></span><span class="line"><span class="cl">            <span class="n">_buffer</span><span class="p">.</span><span class="n">RemoveRange</span><span class="p">(</span><span class="m">0</span><span class="p">,</span> <span class="m">4</span> <span class="p">+</span> <span class="n">len</span><span class="p">);</span>            <span class="c1">// 移除已处理部分</span>
+</span></span><span class="line"><span class="cl">        <span class="p">}</span>
+</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="n">frames</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 验证测试（覆盖粘包 + 拆包两个核心场景）</span>
+</span></span><span class="line"><span class="cl"><span class="kd">static</span> <span class="k">void</span> <span class="n">Main</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">var</span> <span class="n">parser</span> <span class="p">=</span> <span class="k">new</span> <span class="n">LengthFrameParser</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="c1">// 场景1：粘包 —— 一次 Feed 里含两帧（AA 55 00 02 11 22 和 AA 55 00 01 33）</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">var</span> <span class="n">frames</span> <span class="p">=</span> <span class="n">parser</span><span class="p">.</span><span class="n">Feed</span><span class="p">(</span><span class="k">new</span> <span class="kt">byte</span><span class="p">[]</span> <span class="p">{</span> <span class="m">0xAA</span><span class="p">,</span> <span class="m">0x55</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x02</span><span class="p">,</span> <span class="m">0x11</span><span class="p">,</span> <span class="m">0x22</span><span class="p">,</span> <span class="m">0xAA</span><span class="p">,</span> <span class="m">0x55</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x01</span><span class="p">,</span> <span class="m">0x33</span> <span class="p">});</span>
+</span></span><span class="line"><span class="cl">    <span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;粘包场景解析出 {frames.Count} 帧&#34;</span><span class="p">);</span>  <span class="c1">// 期望：2</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="c1">// 场景2：拆包 —— 半帧先到，等下一段补全</span>
+</span></span><span class="line"><span class="cl">    <span class="n">frames</span> <span class="p">=</span> <span class="n">parser</span><span class="p">.</span><span class="n">Feed</span><span class="p">(</span><span class="k">new</span> <span class="kt">byte</span><span class="p">[]</span> <span class="p">{</span> <span class="m">0xAA</span><span class="p">,</span> <span class="m">0x55</span> <span class="p">});</span>          <span class="c1">// 只来 2 字节包头</span>
+</span></span><span class="line"><span class="cl">    <span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;半帧时解析出 {frames.Count} 帧&#34;</span><span class="p">);</span>      <span class="c1">// 期望：0（等待）</span>
+</span></span><span class="line"><span class="cl">    <span class="n">frames</span> <span class="p">=</span> <span class="n">parser</span><span class="p">.</span><span class="n">Feed</span><span class="p">(</span><span class="k">new</span> <span class="kt">byte</span><span class="p">[]</span> <span class="p">{</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x02</span><span class="p">,</span> <span class="m">0x44</span><span class="p">,</span> <span class="m">0x55</span> <span class="p">});</span> <span class="c1">// 补上长度 + 数据</span>
+</span></span><span class="line"><span class="cl">    <span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;补全后解析出 {frames.Count} 帧&#34;</span><span class="p">);</span>      <span class="c1">// 期望：1</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="n">Debug</span><span class="p">.</span><span class="n">Assert</span><span class="p">(</span><span class="n">frames</span><span class="p">.</span><span class="n">Count</span> <span class="p">==</span> <span class="m">1</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h3 id="54-心跳与断线重连">
+<a class="header-anchor" href="#54-%e5%bf%83%e8%b7%b3%e4%b8%8e%e6%96%ad%e7%ba%bf%e9%87%8d%e8%bf%9e"></a>
+5.4 心跳与断线重连
+</h3><ul>
+<li><strong>心跳</strong>：定时发送心跳帧，连续 N 次无响应判定&quot;掉线&quot;；</li>
+<li><strong>重连</strong>：捕获 <code>SocketException</code> / 读写异常 → 指数退避重连（1s → 2s → 4s → 上限）；</li>
+<li><strong>超时</strong>：读写设置超时时间，避免阻塞卡死；</li>
+<li>服务端要处理<strong>客户端异常断开</strong>（ReadAsync 返回 0 / 抛异常即断开，释放连接）。</li>
+</ul>
+<hr>
+<h2 id="6-多线程与异步">
+<a class="header-anchor" href="#6-%e5%a4%9a%e7%ba%bf%e7%a8%8b%e4%b8%8e%e5%bc%82%e6%ad%a5"></a>
+6. 多线程与异步
+</h2><h3 id="61-核心概念">
+<a class="header-anchor" href="#61-%e6%a0%b8%e5%bf%83%e6%a6%82%e5%bf%b5"></a>
+6.1 核心概念
+</h3><ul>
+<li><strong>进程</strong>：操作系统资源分配单位；<strong>线程</strong>：CPU 调度执行单位（进程内共享内存）；</li>
+<li><strong>Task</strong>：比 Thread 更轻量的异步单元，基于线程池调度，适合 IO 密集；</li>
+<li><strong>线程安全</strong>：多个线程同时访问共享数据需要用锁或并发集合保护。</li>
+</ul>
+<h3 id="62-线程同步手段">
+<a class="header-anchor" href="#62-%e7%ba%bf%e7%a8%8b%e5%90%8c%e6%ad%a5%e6%89%8b%e6%ae%b5"></a>
+6.2 线程同步手段
+</h3><table>
+	<thead>
+			<tr>
+					<th>手段</th>
+					<th>适用</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>lock</code> / <code>Monitor</code></td>
+					<td>临界区互斥（最常用）</td>
+			</tr>
+			<tr>
+					<td><code>Interlocked</code></td>
+					<td>原子增减/比较交换，无锁</td>
+			</tr>
+			<tr>
+					<td><code>volatile</code></td>
+					<td>保证可见性，不保证原子性</td>
+			</tr>
+			<tr>
+					<td><code>ConcurrentQueue</code> / <code>ConcurrentDictionary</code></td>
+					<td>并发集合，免手写锁</td>
+			</tr>
+			<tr>
+					<td><code>BlockingCollection</code></td>
+					<td>生产者-消费者队列</td>
+			</tr>
+			<tr>
+					<td><code>SemaphoreSlim</code> / <code>ManualResetEventSlim</code></td>
+					<td>信号量、事件通知</td>
+			</tr>
+			<tr>
+					<td><code>TaskCompletionSource</code></td>
+					<td>异步信号</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="63-生产者-消费者模式工控采集核心">
+<a class="header-anchor" href="#63-%e7%94%9f%e4%ba%a7%e8%80%85-%e6%b6%88%e8%b4%b9%e8%80%85%e6%a8%a1%e5%bc%8f%e5%b7%a5%e6%8e%a7%e9%87%87%e9%9b%86%e6%a0%b8%e5%bf%83"></a>
+6.3 生产者-消费者模式（工控采集核心）
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// 完整可运行示例（控制台项目直接运行）</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">System.Collections.Concurrent</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">queue</span> <span class="p">=</span> <span class="k">new</span> <span class="n">BlockingCollection</span><span class="p">&lt;</span><span class="kt">byte</span><span class="p">[]&gt;(</span><span class="m">1000</span><span class="p">);</span> <span class="c1">// 有界队列：防止生产过快导致内存暴涨</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 消费者：独立后台线程，持续从队列取帧处理</span>
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">consumer</span> <span class="p">=</span> <span class="n">Task</span><span class="p">.</span><span class="n">Run</span><span class="p">(()</span> <span class="p">=&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="k">foreach</span> <span class="p">(</span><span class="kt">var</span> <span class="n">frame</span> <span class="k">in</span> <span class="n">queue</span><span class="p">.</span><span class="n">GetConsumingEnumerable</span><span class="p">())</span> <span class="c1">// 队列空时阻塞等待</span>
+</span></span><span class="line"><span class="cl">    <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;消费者处理帧，长度 {frame.Length}&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">        <span class="c1">// 实际项目：这里做解析、落库、通知 UI（见 7.1 分层架构）</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">});</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 生产者：模拟&#34;串口/网络接收线程&#34;不断产生数据帧（只收不处理，保持快速）</span>
+</span></span><span class="line"><span class="cl"><span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">i</span> <span class="p">=</span> <span class="m">0</span><span class="p">;</span> <span class="n">i</span> <span class="p">&lt;</span> <span class="m">10</span><span class="p">;</span> <span class="n">i</span><span class="p">++)</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="n">queue</span><span class="p">.</span><span class="n">Add</span><span class="p">(</span><span class="k">new</span> <span class="kt">byte</span><span class="p">[]</span> <span class="p">{</span> <span class="m">0x01</span><span class="p">,</span> <span class="m">0x03</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="m">0x00</span><span class="p">,</span> <span class="p">(</span><span class="kt">byte</span><span class="p">)</span><span class="n">i</span> <span class="p">});</span>
+</span></span><span class="line"><span class="cl">    <span class="n">Thread</span><span class="p">.</span><span class="n">Sleep</span><span class="p">(</span><span class="m">10</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 优雅退出：通知消费者&#34;不会再生产了&#34;，处理完剩余帧后结束</span>
+</span></span><span class="line"><span class="cl"><span class="n">queue</span><span class="p">.</span><span class="n">CompleteAdding</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl"><span class="n">consumer</span><span class="p">.</span><span class="n">Wait</span><span class="p">();</span>   <span class="c1">// 等待消费者把队列清空</span>
+</span></span><span class="line"><span class="cl"><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">&#34;全部处理完毕&#34;</span><span class="p">);</span>
+</span></span></code></pre></div><p>好处：<strong>接收线程只做接收（快）</strong>，解析/落库在独立线程（慢），互不阻塞，界面不卡。</p>
+<h3 id="64-子线程更新-ui">
+<a class="header-anchor" href="#64-%e5%ad%90%e7%ba%bf%e7%a8%8b%e6%9b%b4%e6%96%b0-ui"></a>
+6.4 子线程更新 UI
+</h3><p>为什么必须这样做：控件由 UI 线程创建，跨线程直接操作会抛 <code>InvalidOperationException</code> 或产生不可预期行为。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// WinForms</span>
+</span></span><span class="line"><span class="cl"><span class="k">if</span> <span class="p">(</span><span class="k">this</span><span class="p">.</span><span class="n">InvokeRequired</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">    <span class="k">this</span><span class="p">.</span><span class="n">BeginInvoke</span><span class="p">(</span><span class="k">new</span> <span class="n">Action</span><span class="p">(()</span> <span class="p">=&gt;</span> <span class="n">label1</span><span class="p">.</span><span class="n">Text</span> <span class="p">=</span> <span class="k">value</span><span class="p">));</span>
+</span></span><span class="line"><span class="cl"><span class="k">else</span>
+</span></span><span class="line"><span class="cl">    <span class="n">label1</span><span class="p">.</span><span class="n">Text</span> <span class="p">=</span> <span class="k">value</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// WPF</span>
+</span></span><span class="line"><span class="cl"><span class="n">Dispatcher</span><span class="p">.</span><span class="n">BeginInvoke</span><span class="p">(()</span> <span class="p">=&gt;</span> <span class="n">label1</span><span class="p">.</span><span class="n">Text</span> <span class="p">=</span> <span class="k">value</span><span class="p">);</span> <span class="c1">// 或 MVVM 中直接改绑定属性（自动回 UI 线程）</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// async/await 场景</span>
+</span></span><span class="line"><span class="cl"><span class="kd">async</span> <span class="k">void</span> <span class="n">OnDataAsync</span><span class="p">()</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="kt">var</span> <span class="k">value</span> <span class="p">=</span> <span class="k">await</span> <span class="n">Task</span><span class="p">.</span><span class="n">Run</span><span class="p">(()</span> <span class="p">=&gt;</span> <span class="n">FetchValue</span><span class="p">());</span> <span class="c1">// await 后自动回到 UI 线程（SynchronizationContext）</span>
+</span></span><span class="line"><span class="cl">    <span class="n">label1</span><span class="p">.</span><span class="n">Text</span> <span class="p">=</span> <span class="k">value</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h3 id="65-asyncawait-原理高频追问">
+<a class="header-anchor" href="#65-asyncawait-%e5%8e%9f%e7%90%86%e9%ab%98%e9%a2%91%e8%bf%bd%e9%97%ae"></a>
+6.5 async/await 原理（高频追问）
+</h3><ul>
+<li>编译器把 <code>async</code> 方法编译成<strong>状态机</strong>；</li>
+<li>遇到 <code>await</code> 时若任务未完成，方法&quot;挂起&quot;并返回；完成后再继续执行后续代码；</li>
+<li><strong>继续执行的上下文</strong>由 <code>SynchronizationContext</code> 决定：UI 线程上下文会把后续代码调度回 UI 线程，所以 await 后可以直接更新控件；</li>
+<li><code>ConfigureAwait(false)</code>：不回到原上下文，适合类库/后台处理，避免死锁。</li>
+</ul>
+<h3 id="66-timer-三兄弟必考">
+<a class="header-anchor" href="#66-timer-%e4%b8%89%e5%85%84%e5%bc%9f%e5%bf%85%e8%80%83"></a>
+6.6 Timer 三兄弟（必考）
+</h3><table>
+	<thead>
+			<tr>
+					<th>类型</th>
+					<th>所在线程</th>
+					<th>适用</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>System.Windows.Forms.Timer</code></td>
+					<td>UI 线程</td>
+					<td>WinForms 界面定时刷新（轻量）</td>
+			</tr>
+			<tr>
+					<td><code>System.Threading.Timer</code></td>
+					<td>线程池回调</td>
+					<td>后台轮询、定时任务</td>
+			</tr>
+			<tr>
+					<td><code>DispatcherTimer</code></td>
+					<td>WPF UI 线程</td>
+					<td>WPF 界面定时</td>
+			</tr>
+	</tbody>
+</table>
+<blockquote>
+<p>坑：UI Timer 的 Tick 里不能做耗时操作，否则卡界面；后台轮询别用 <code>Thread.Sleep</code> 无限循环，用 <code>Timer</code> 或带 <code>CancellationToken</code> 的循环更可控。</p>
+</blockquote>
+<hr>
+<h2 id="7-数据采集与解析架构">
+<a class="header-anchor" href="#7-%e6%95%b0%e6%8d%ae%e9%87%87%e9%9b%86%e4%b8%8e%e8%a7%a3%e6%9e%90%e6%9e%b6%e6%9e%84"></a>
+7. 数据采集与解析架构
+</h2><h3 id="71-推荐分层">
+<a class="header-anchor" href="#71-%e6%8e%a8%e8%8d%90%e5%88%86%e5%b1%82"></a>
+7.1 推荐分层
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">┌─────────────────────────────────────────────┐
+</span></span><span class="line"><span class="cl">│ 展示层：实时值、曲线、报警、组态画面、报表        │
+</span></span><span class="line"><span class="cl">├─────────────────────────────────────────────┤
+</span></span><span class="line"><span class="cl">│ 业务层：点位管理、报警判断、历史存储、控制逻辑     │
+</span></span><span class="line"><span class="cl">├─────────────────────────────────────────────┤
+</span></span><span class="line"><span class="cl">│ 协议层：Modbus/私有协议（组帧、解析、点位映射）    │
+</span></span><span class="line"><span class="cl">├─────────────────────────────────────────────┤
+</span></span><span class="line"><span class="cl">│ 帧协议层：拼帧、拆帧、校验、超时判定              │
+</span></span><span class="line"><span class="cl">├─────────────────────────────────────────────┤
+</span></span><span class="line"><span class="cl">│ 通信层：串口/Socket 封装（收发字节，线程安全）     │
+</span></span><span class="line"><span class="cl">└─────────────────────────────────────────────┘
+</span></span></code></pre></div><h3 id="72-点位tag--point概念">
+<a class="header-anchor" href="#72-%e7%82%b9%e4%bd%8dtag--point%e6%a6%82%e5%bf%b5"></a>
+7.2 点位（Tag / Point）概念
+</h3><ul>
+<li><strong>点位</strong>是上位机的核心抽象：<code>设备 → 寄存器区/地址 → 数据类型 → 值</code>。</li>
+<li>例：<code>1号温控器 / 保持寄存器 40001 / Int16 / 温度</code>。</li>
+<li>设计上：点位配置可放在 XML / JSON / 数据库，程序启动时加载成配置对象，避免写死。</li>
+</ul>
+<h3 id="73-数据帧解析要点">
+<a class="header-anchor" href="#73-%e6%95%b0%e6%8d%ae%e5%b8%a7%e8%a7%a3%e6%9e%90%e8%a6%81%e7%82%b9"></a>
+7.3 数据帧解析要点
+</h3><ol>
+<li><strong>帧头帧尾</strong>：识别起始（如 <code>0xAA 0x55</code>）与结束；</li>
+<li><strong>长度字段</strong>：解析数据长度，防止粘包错位；</li>
+<li><strong>校验</strong>：CRC16 / LRC / 异或校验，防止脏数据；</li>
+<li><strong>超时</strong>：半帧超时未齐则丢弃，防止死等；</li>
+<li><strong>字节序</strong>：大端（高字节在前）是主流，也有小端设备，需按手册；</li>
+<li><strong>数据类型</strong>：Int16/UInt16/Int32/Float（IEEE754，4 字节）/BCD/位域。</li>
+</ol>
+<h3 id="74-大小端转换示例">
+<a class="header-anchor" href="#74-%e5%a4%a7%e5%b0%8f%e7%ab%af%e8%bd%ac%e6%8d%a2%e7%a4%ba%e4%be%8b"></a>
+7.4 大小端转换示例
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// 完整上下文：解析设备返回的寄存器字节（大端），可直接复制验证</span>
+</span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="nn">System.Diagnostics</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 假设设备返回大端值 0x1234，报文里先到高字节 0x12，后到低字节 0x34</span>
+</span></span><span class="line"><span class="cl"><span class="kt">byte</span> <span class="n">bHi</span> <span class="p">=</span> <span class="m">0x12</span><span class="p">,</span> <span class="n">bLo</span> <span class="p">=</span> <span class="m">0x34</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 方法一：手动拼接（推荐，显式大端语义，任何平台都正确）</span>
+</span></span><span class="line"><span class="cl"><span class="kt">short</span> <span class="n">v</span> <span class="p">=</span> <span class="p">(</span><span class="kt">short</span><span class="p">)((</span><span class="n">bHi</span> <span class="p">&lt;&lt;</span> <span class="m">8</span><span class="p">)</span> <span class="p">|</span> <span class="n">bLo</span><span class="p">);</span>                             <span class="c1">// = 0x1234</span>
+</span></span><span class="line"><span class="cl"><span class="c1">// 方法二：BitConverter（注意小端平台数组[0]当低字节，大端数据需反排）</span>
+</span></span><span class="line"><span class="cl"><span class="kt">short</span> <span class="n">v2</span> <span class="p">=</span> <span class="n">BitConverter</span><span class="p">.</span><span class="n">ToInt16</span><span class="p">(</span><span class="k">new</span> <span class="kt">byte</span><span class="p">[]</span> <span class="p">{</span> <span class="n">bLo</span><span class="p">,</span> <span class="n">bHi</span> <span class="p">},</span> <span class="m">0</span><span class="p">);</span>     <span class="c1">// = 0x1234</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// Int32（4 字节大端，b0 为最高字节，手动拼接）</span>
+</span></span><span class="line"><span class="cl"><span class="kt">byte</span> <span class="n">b0</span> <span class="p">=</span> <span class="m">0x12</span><span class="p">,</span> <span class="n">b1</span> <span class="p">=</span> <span class="m">0x34</span><span class="p">,</span> <span class="n">b2</span> <span class="p">=</span> <span class="m">0x56</span><span class="p">,</span> <span class="n">b3</span> <span class="p">=</span> <span class="m">0x78</span><span class="p">;</span>                 <span class="c1">// 代表 0x12345678</span>
+</span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="n">v3</span> <span class="p">=</span> <span class="p">(</span><span class="n">b0</span> <span class="p">&lt;&lt;</span> <span class="m">24</span><span class="p">)</span> <span class="p">|</span> <span class="p">(</span><span class="n">b1</span> <span class="p">&lt;&lt;</span> <span class="m">16</span><span class="p">)</span> <span class="p">|</span> <span class="p">(</span><span class="n">b2</span> <span class="p">&lt;&lt;</span> <span class="m">8</span><span class="p">)</span> <span class="p">|</span> <span class="n">b3</span><span class="p">;</span>               <span class="c1">// = 0x12345678</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// Float（IEEE754，4 字节大端：3F 80 00 00 即 1.0f）</span>
+</span></span><span class="line"><span class="cl"><span class="kt">byte</span> <span class="n">f0</span> <span class="p">=</span> <span class="m">0x3F</span><span class="p">,</span> <span class="n">f1</span> <span class="p">=</span> <span class="m">0x80</span><span class="p">,</span> <span class="n">f2</span> <span class="p">=</span> <span class="m">0x00</span><span class="p">,</span> <span class="n">f3</span> <span class="p">=</span> <span class="m">0x00</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kt">float</span> <span class="n">f</span> <span class="p">=</span> <span class="n">BitConverter</span><span class="p">.</span><span class="n">ToSingle</span><span class="p">(</span><span class="k">new</span> <span class="kt">byte</span><span class="p">[]</span> <span class="p">{</span> <span class="n">f3</span><span class="p">,</span> <span class="n">f2</span><span class="p">,</span> <span class="n">f1</span><span class="p">,</span> <span class="n">f0</span> <span class="p">},</span> <span class="m">0</span><span class="p">);</span> <span class="c1">// = 1.0f</span>
+</span></span><span class="line"><span class="cl"><span class="c1">// 部分设备高低字还会交换（先发低 16 位），最终顺序以设备手册为准</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 验证测试</span>
+</span></span><span class="line"><span class="cl"><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;0x{v:X4}&#34;</span><span class="p">);</span>        <span class="c1">// 期望：0x1234</span>
+</span></span><span class="line"><span class="cl"><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;0x{v2:X4}&#34;</span><span class="p">);</span>      <span class="c1">// 期望：0x1234</span>
+</span></span><span class="line"><span class="cl"><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="s">$&#34;0x{v3:X8}&#34;</span><span class="p">);</span>      <span class="c1">// 期望：0x12345678</span>
+</span></span><span class="line"><span class="cl"><span class="n">Console</span><span class="p">.</span><span class="n">WriteLine</span><span class="p">(</span><span class="n">f</span><span class="p">);</span>                 <span class="c1">// 期望：1</span>
+</span></span><span class="line"><span class="cl"><span class="n">Debug</span><span class="p">.</span><span class="n">Assert</span><span class="p">(</span><span class="n">v</span> <span class="p">==</span> <span class="m">0x1234</span> <span class="p">&amp;&amp;</span> <span class="n">v2</span> <span class="p">==</span> <span class="m">0x1234</span> <span class="p">&amp;&amp;</span> <span class="n">v3</span> <span class="p">==</span> <span class="m">0x12345678</span> <span class="p">&amp;&amp;</span> <span class="n">f</span> <span class="p">==</span> <span class="m">1.0f</span><span class="p">);</span>
+</span></span></code></pre></div><hr>
+<h2 id="8-数据存储">
+<a class="header-anchor" href="#8-%e6%95%b0%e6%8d%ae%e5%ad%98%e5%82%a8"></a>
+8. 数据存储
+</h2><h3 id="81-存储选型">
+<a class="header-anchor" href="#81-%e5%ad%98%e5%82%a8%e9%80%89%e5%9e%8b"></a>
+8.1 存储选型
+</h3><table>
+	<thead>
+			<tr>
+					<th>场景</th>
+					<th>方案</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>单机本地、零配置</td>
+					<td>SQLite</td>
+			</tr>
+			<tr>
+					<td>集中管理、多人</td>
+					<td>SQL Server / MySQL</td>
+			</tr>
+			<tr>
+					<td>海量时序数据</td>
+					<td>InfluxDB / TDengine</td>
+			</tr>
+			<tr>
+					<td>配置文件</td>
+					<td>appsettings.json / XML</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="82-高频采集存储建议">
+<a class="header-anchor" href="#82-%e9%ab%98%e9%a2%91%e9%87%87%e9%9b%86%e5%ad%98%e5%82%a8%e5%bb%ba%e8%ae%ae"></a>
+8.2 高频采集存储建议
+</h3><ol>
+<li><strong>内存缓存 + 批量写入</strong>：攒 N 条或定时（如 1s/5s）一次性 <code>INSERT</code>，避免每条都开事务；</li>
+<li><strong>实时值用内存字典</strong>，不落库；历史数据才写库；</li>
+<li><strong>参数化查询</strong>防 SQL 注入；</li>
+<li>数据库连接默认走连接池，<strong>不要频繁 Open/Close</strong>；</li>
+<li>采集量极大时，可考虑分表/时序库压缩。</li>
+</ol>
+<hr>
+<h2 id="9-日志与异常处理">
+<a class="header-anchor" href="#9-%e6%97%a5%e5%bf%97%e4%b8%8e%e5%bc%82%e5%b8%b8%e5%a4%84%e7%90%86"></a>
+9. 日志与异常处理
+</h2><h3 id="91-日志框架nlog-示例">
+<a class="header-anchor" href="#91-%e6%97%a5%e5%bf%97%e6%a1%86%e6%9e%b6nlog-%e7%a4%ba%e4%be%8b"></a>
+9.1 日志框架（NLog 示例）
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// NLog.config 关键配置：按天滚动、保留 30 天</span>
+</span></span><span class="line"><span class="cl"><span class="c1">// &lt;target name=&#34;file&#34; xsi:type=&#34;File&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="c1">//   fileName=&#34;${basedir}/logs/app-${shortdate}.log&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="c1">//   archiveEvery=&#34;Day&#34; maxArchiveFiles=&#34;30&#34; /&gt;</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="kd">private</span> <span class="kd">static</span> <span class="k">readonly</span> <span class="n">ILogger</span> <span class="n">_log</span> <span class="p">=</span> <span class="n">LogManager</span><span class="p">.</span><span class="n">GetCurrentClassLogger</span><span class="p">();</span>
+</span></span><span class="line"><span class="cl"><span class="n">_log</span><span class="p">.</span><span class="n">Info</span><span class="p">(</span><span class="s">&#34;打开串口 COM3 成功&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="n">_log</span><span class="p">.</span><span class="n">Error</span><span class="p">(</span><span class="n">ex</span><span class="p">,</span> <span class="s">&#34;读取 PLC 数据失败，设备: {0}&#34;</span><span class="p">,</span> <span class="n">deviceName</span><span class="p">);</span>
+</span></span></code></pre></div><p><strong>日志该记什么（上位机特有）</strong>：</p>
+<ul>
+<li>通信报文 HEX（发送/接收原始字节），排查协议问题最有效；</li>
+<li>设备上下线、重连事件；</li>
+<li>异常堆栈 + 上下文（设备号、点位、线程）。</li>
+</ul>
+<h3 id="92-全局异常捕获">
+<a class="header-anchor" href="#92-%e5%85%a8%e5%b1%80%e5%bc%82%e5%b8%b8%e6%8d%95%e8%8e%b7"></a>
+9.2 全局异常捕获
+</h3><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">// WinForms：UI 线程异常</span>
+</span></span><span class="line"><span class="cl"><span class="n">Application</span><span class="p">.</span><span class="n">ThreadException</span> <span class="p">+=</span> <span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span> <span class="p">=&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="n">_log</span><span class="p">.</span><span class="n">Fatal</span><span class="p">(</span><span class="n">e</span><span class="p">.</span><span class="n">Exception</span><span class="p">,</span> <span class="s">&#34;UI线程未处理异常&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// 所有线程：非 UI 线程异常</span>
+</span></span><span class="line"><span class="cl"><span class="n">AppDomain</span><span class="p">.</span><span class="n">CurrentDomain</span><span class="p">.</span><span class="n">UnhandledException</span> <span class="p">+=</span> <span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span> <span class="p">=&gt;</span>
+</span></span><span class="line"><span class="cl">    <span class="n">_log</span><span class="p">.</span><span class="n">Fatal</span><span class="p">((</span><span class="n">Exception</span><span class="p">)</span><span class="n">e</span><span class="p">.</span><span class="n">ExceptionObject</span><span class="p">,</span> <span class="s">&#34;未处理异常&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// WPF：Dispatcher 线程异常</span>
+</span></span><span class="line"><span class="cl"><span class="n">Application</span><span class="p">.</span><span class="n">Current</span><span class="p">.</span><span class="n">DispatcherUnhandledException</span> <span class="p">+=</span> <span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="n">e</span><span class="p">)</span> <span class="p">=&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="n">_log</span><span class="p">.</span><span class="n">Fatal</span><span class="p">(</span><span class="n">e</span><span class="p">.</span><span class="n">Exception</span><span class="p">,</span> <span class="s">&#34;WPF UI异常&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">    <span class="n">e</span><span class="p">.</span><span class="n">Handled</span> <span class="p">=</span> <span class="kc">true</span><span class="p">;</span> <span class="c1">// 防止程序直接崩溃（慎用）</span>
+</span></span><span class="line"><span class="cl"><span class="p">};</span>
+</span></span></code></pre></div><hr>
+<h2 id="10-常见坑点清单">
+<a class="header-anchor" href="#10-%e5%b8%b8%e8%a7%81%e5%9d%91%e7%82%b9%e6%b8%85%e5%8d%95"></a>
+10. 常见坑点清单
+</h2><table>
+	<thead>
+			<tr>
+					<th>#</th>
+					<th>坑点</th>
+					<th>后果</th>
+					<th>对策</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>1</td>
+					<td>DataReceived 里做耗时解析</td>
+					<td>接收堆积、丢帧</td>
+					<td>只收数据进队列，独立线程处理</td>
+			</tr>
+			<tr>
+					<td>2</td>
+					<td>高频全量刷新 UI（&lt;50ms）</td>
+					<td>界面卡死</td>
+					<td>采样刷新、批量绑定、虚拟化</td>
+			</tr>
+			<tr>
+					<td>3</td>
+					<td>粘包/拆包未处理</td>
+					<td>解析错乱</td>
+					<td>长度前缀/帧尾+累积缓冲</td>
+			</tr>
+			<tr>
+					<td>4</td>
+					<td>忘记 CRC/校验</td>
+					<td>偶发脏数据</td>
+					<td>收发都校验</td>
+			</tr>
+			<tr>
+					<td>5</td>
+					<td>大小端搞反</td>
+					<td>数值异常难排查</td>
+					<td>按手册统一转换，加自测</td>
+			</tr>
+			<tr>
+					<td>6</td>
+					<td>后台线程未优雅退出</td>
+					<td>进程不退出、句柄泄漏</td>
+					<td>CancellationToken + 统一停止入口</td>
+			</tr>
+			<tr>
+					<td>7</td>
+					<td>串口被占用未处理</td>
+					<td>启动直接抛异常</td>
+					<td>检查端口列表 + 异常提示重试</td>
+			</tr>
+			<tr>
+					<td>8</td>
+					<td>数据库频繁开闭连接</td>
+					<td>性能差、连接耗尽</td>
+					<td>连接池 + 批量写入</td>
+			</tr>
+			<tr>
+					<td>9</td>
+					<td>共享 List 多线程读写</td>
+					<td>崩溃/脏数据</td>
+					<td>ConcurrentQueue 或 lock</td>
+			</tr>
+			<tr>
+					<td>10</td>
+					<td>中文乱码</td>
+					<td>显示乱码</td>
+					<td>GB2312/GBK 用 <code>Encoding.GetEncoding(&quot;GB2312&quot;)</code>，.NET Core 需先注册 <code>CodePagesEncodingProvider</code></td>
+			</tr>
+			<tr>
+					<td>11</td>
+					<td>Modbus 半双工并发写总线</td>
+					<td>报文冲突</td>
+					<td>请求加锁串行化</td>
+			</tr>
+			<tr>
+					<td>12</td>
+					<td>浮点解析按错字节序</td>
+					<td>数值离谱</td>
+					<td>4 字节 IEEE754，注意高低字交换</td>
+			</tr>
+			<tr>
+					<td>13</td>
+					<td>未识别 Modbus 异常响应（功能码|0x80）</td>
+					<td>把&quot;从站报错&quot;当正常数据，排查困难</td>
+					<td>解析异常码记日志，按码定位</td>
+			</tr>
+	</tbody>
+</table>
+<hr>
+<h2 id="11-转行学习路线">
+<a class="header-anchor" href="#11-%e8%bd%ac%e8%a1%8c%e5%ad%a6%e4%b9%a0%e8%b7%af%e7%ba%bf"></a>
+11. 转行学习路线
+</h2><blockquote>
+<p>你有 5 年 WinForms/WPF 经验，<strong>界面、多线程、异步、绑定这些你已经很强</strong>，真正的短板只有两处：<strong>通信协议</strong> 和 <strong>工控业务常识</strong>。学习重点如下：</p>
+</blockquote>
+<table>
+	<thead>
+			<tr>
+					<th>阶段</th>
+					<th>内容</th>
+					<th>时间</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>1</td>
+					<td>串口 + Modbus RTU/TCP 完整走一遍（用模拟器）</td>
+					<td>1~2 周</td>
+			</tr>
+			<tr>
+					<td>2</td>
+					<td>TCP Socket 编程 + 粘包拆包 + 断线重连</td>
+					<td>1 周</td>
+			</tr>
+			<tr>
+					<td>3</td>
+					<td>搭建完整 demo：读模拟设备 → 解析点位 → 曲线展示 → SQLite 存储</td>
+					<td>1~2 周</td>
+			</tr>
+			<tr>
+					<td>4</td>
+					<td>工程化：日志、全局异常、断线重连、点位配置化、优雅退出</td>
+					<td>1 周</td>
+			</tr>
+			<tr>
+					<td>5</td>
+					<td>背八股 + 复盘项目（把 5 年 WPF 经验包装成&quot;数据密集界面优化&quot;能力）</td>
+					<td>持续</td>
+			</tr>
+	</tbody>
+</table>
+<p><strong>推荐工具</strong>：Modbus Slave / Modbus Poll（模拟从站/主站）、VSPD/com0com（虚拟串口）、NetAssist（网络调试助手）、Wireshark（抓包）。</p>
+<hr>
+</div>
+    <footer class="article-footer"><ul class="article-category-list"><li class="article-tag-list-item" data-aos="zoom-in">
+    <a
+      class="article-category-link"
+      href="/categories/%e4%b8%8a%e4%bd%8d%e6%9c%ba"
+      data-aos="zoom-in"
+      >上位机</a
+    >
+    </li></ul>
+<ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item" data-aos="zoom-in">
+      <a
+        class="article-tag-list-link"
+        href="/tags/%e4%b8%8a%e4%bd%8d%e6%9c%ba"
+        rel="tag"
+        >上位机</a
+      >
+    </li></ul>
+</footer>
+  </div><nav
+    id="article-nav"
+    aria-label="Article navigation"
+    data-aos="fade-up"
+  ><div class="article-nav-link-wrap left"><img
+              data-src="/images/cover5.webp"
+              data-sizes="auto"
+              alt="入职前必问"
+              class="lazyload"
+            /><a
+          href="/post/%E5%85%A5%E8%81%8C%E5%89%8D%E5%BF%85%E9%97%AE/"
+          aria-label="前一篇:入职前必问"
+          title="前一篇:入职前必问"
+        ></a>
+        <div class="article-nav-caption">前一篇</div>
+        <h3 class="article-nav-title">入职前必问</h3>
+      </div><div class="article-nav-link-wrap right"><img
+              data-src="/images/cover2.webp"
+              data-sizes="auto"
+              alt="上位机面试八股文"
+              class="lazyload"
+            /><a
+          href="/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E9%9D%A2%E8%AF%95%E5%85%AB%E8%82%A1%E6%96%87/"
+          aria-label="后一篇:上位机面试八股文"
+          title="后一篇:上位机面试八股文"
+        ></a>
+        <div class="article-nav-caption">后一篇</div>
+        <h3 class="article-nav-title">上位机面试八股文</h3>
+      </div></nav></article></section>
+        </div><footer id="footer" aria-label="Site footer">
+  <div style="width: 100%; overflow: hidden">
+    <div class="footer-line"></div>
+  </div>
+  <div id="footer-info"><div>
+      <span class="icon-copyright"></span>2020-2026<span class="footer-info-sep rotate"></span>Alone4869
+    </div><div>
+        基于&nbsp;<a
+          href="https://gohugo.io/"
+          target="_blank"
+          rel="noopener nofollow noreferrer"
+          >Hugo</a
+        >&nbsp;Theme.<a
+          href="https://github.com/D-Sketon/hugo-theme-reimu"
+          target="_blank"
+          rel="noopener nofollow noreferrer"
+          >Reimu</a
+        >
+      </div><div>
+        <span class="icon-brush"
+          >&nbsp;213.2k</span
+        >
+        &nbsp;|&nbsp;
+        <span class="icon-coffee">&nbsp;07:22</span>
+      </div><div>
+        <span class="icon-eye"></span>
+        <span id="busuanzi_container_site_pv"
+          >总访问量&nbsp;<span
+            id="busuanzi_value_site_pv"
+          ></span
+        ></span>
+        &nbsp;|&nbsp;
+        <span class="icon-user"></span>
+        <span id="busuanzi_container_site_uv"
+          >总访客量&nbsp;<span
+            id="busuanzi_value_site_uv"
+          ></span
+        ></span>
+      </div></div>
+</footer>
+<div class="sidebar-top">
+            <div class="sidebar-top-taichi rotate"></div>
+            <div class="arrow-up"></div>
+          </div><div id="mask" class="hide"></div>
+      </div><nav id="mobile-nav" aria-label="Mobile navigation">
+  <div class="sidebar-wrap"><div class="sidebar-toc-sidebar"><h3 class="toc-title">文章目录</h3>
+<div class="sidebar-toc-wrapper toc-div-class">
+  <nav id="TableOfContents">
+  <ul>
+    <li><a href="#目录">目录</a></li>
+    <li><a href="#1-什么是上位机">1. 什么是上位机</a>
+      <ul>
+        <li><a href="#11-概念">1.1 概念</a></li>
+        <li><a href="#12-典型系统链路">1.2 典型系统链路</a></li>
+        <li><a href="#13-上位机软件的核心职责">1.3 上位机软件的核心职责</a></li>
+        <li><a href="#14-为什么工控上位机常用-c">1.4 为什么工控上位机常用 C#</a></li>
+      </ul>
+    </li>
+    <li><a href="#2-技术栈与框架选择">2. 技术栈与框架选择</a>
+      <ul>
+        <li><a href="#21-运行平台选择">2.1 运行平台选择</a></li>
+        <li><a href="#22-winforms-vs-wpf">2.2 WinForms vs WPF</a></li>
+        <li><a href="#23-常用类库清单">2.3 常用类库清单</a></li>
+      </ul>
+    </li>
+    <li><a href="#3-串口通信">3. 串口通信</a>
+      <ul>
+        <li><a href="#31-物理层rs-232--rs-422--rs-485">3.1 物理层：RS-232 / RS-422 / RS-485</a></li>
+        <li><a href="#32-串口参数必须与设备一致">3.2 串口参数（必须与设备一致）</a></li>
+        <li><a href="#33-serialport-编程要点">3.3 SerialPort 编程要点</a></li>
+        <li><a href="#34-串口开发注意事项">3.4 串口开发注意事项</a></li>
+      </ul>
+    </li>
+    <li><a href="#4-modbus-协议">4. Modbus 协议</a>
+      <ul>
+        <li><a href="#41-数据模型4-类对象">4.1 数据模型（4 类对象）</a></li>
+        <li><a href="#42-常用功能码">4.2 常用功能码</a></li>
+        <li><a href="#43-rtu-报文帧结构">4.3 RTU 报文帧结构</a></li>
+        <li><a href="#44-crc16modbus实现">4.4 CRC16（Modbus）实现</a></li>
+        <li><a href="#45-主站轮询要点">4.5 主站轮询要点</a></li>
+        <li><a href="#46-modbus-tcp-与-rtu-的区别高频面试题">4.6 Modbus TCP 与 RTU 的区别（高频面试题）</a></li>
+      </ul>
+    </li>
+    <li><a href="#5-tcp--udp-通信">5. TCP / UDP 通信</a>
+      <ul>
+        <li><a href="#51-基础对比">5.1 基础对比</a></li>
+        <li><a href="#52-客户端与服务端最小模型">5.2 客户端与服务端最小模型</a></li>
+        <li><a href="#53-粘包--拆包必考">5.3 粘包 / 拆包（必考）</a></li>
+        <li><a href="#54-心跳与断线重连">5.4 心跳与断线重连</a></li>
+      </ul>
+    </li>
+    <li><a href="#6-多线程与异步">6. 多线程与异步</a>
+      <ul>
+        <li><a href="#61-核心概念">6.1 核心概念</a></li>
+        <li><a href="#62-线程同步手段">6.2 线程同步手段</a></li>
+        <li><a href="#63-生产者-消费者模式工控采集核心">6.3 生产者-消费者模式（工控采集核心）</a></li>
+        <li><a href="#64-子线程更新-ui">6.4 子线程更新 UI</a></li>
+        <li><a href="#65-asyncawait-原理高频追问">6.5 async/await 原理（高频追问）</a></li>
+        <li><a href="#66-timer-三兄弟必考">6.6 Timer 三兄弟（必考）</a></li>
+      </ul>
+    </li>
+    <li><a href="#7-数据采集与解析架构">7. 数据采集与解析架构</a>
+      <ul>
+        <li><a href="#71-推荐分层">7.1 推荐分层</a></li>
+        <li><a href="#72-点位tag--point概念">7.2 点位（Tag / Point）概念</a></li>
+        <li><a href="#73-数据帧解析要点">7.3 数据帧解析要点</a></li>
+        <li><a href="#74-大小端转换示例">7.4 大小端转换示例</a></li>
+      </ul>
+    </li>
+    <li><a href="#8-数据存储">8. 数据存储</a>
+      <ul>
+        <li><a href="#81-存储选型">8.1 存储选型</a></li>
+        <li><a href="#82-高频采集存储建议">8.2 高频采集存储建议</a></li>
+      </ul>
+    </li>
+    <li><a href="#9-日志与异常处理">9. 日志与异常处理</a>
+      <ul>
+        <li><a href="#91-日志框架nlog-示例">9.1 日志框架（NLog 示例）</a></li>
+        <li><a href="#92-全局异常捕获">9.2 全局异常捕获</a></li>
+      </ul>
+    </li>
+    <li><a href="#10-常见坑点清单">10. 常见坑点清单</a></li>
+    <li><a href="#11-转行学习路线">11. 转行学习路线</a></li>
+  </ul>
+</nav>
+</div></div>
+        <div class="sidebar-common-sidebar hidden"><div class="sidebar-author">
+  <img
+    data-src="/avatar/avatar2.webp"
+    data-sizes="auto"
+    alt="Alone4869"
+    class="lazyload"
+  />
+  <div class="sidebar-author-name">Alone4869</div>
+  <div class="sidebar-description">无量天尊</div>
+</div>
+<div class="sidebar-state">
+  <div class="sidebar-state-article">
+    <div>文章</div><div class="sidebar-state-number">33</div>
+  </div>
+  <a class="sidebar-state-category" href="/categories/" aria-label="sidebar-state-category-link">
+    <div>分类</div>
+    <div class="sidebar-state-number">
+      12
+    </div>
+  </a>
+  <a class="sidebar-state-tag" href="/tags/" aria-label="sidebar-state-tag-link">
+    <div>标签</div>
+    <div class="sidebar-state-number">19</div>
+  </a>
+</div>
+<div class="sidebar-social" ></div><div class="sidebar-menu"><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/"
+        aria-label="首页"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">首页</div>
+    </div><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/archives"
+        aria-label="归档"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">归档</div>
+    </div><div class="sidebar-menu-link-wrap">
+      <a
+        class="sidebar-menu-link-dummy"
+        href="/about"
+        aria-label="关于"
+      ></a><div class='sidebar-menu-icon icon rotate'>&#xe62b;</div><div class="sidebar-menu-link">关于</div>
+    </div></div></div></div><div class="sidebar-btn-wrapper">
+        <div class="sidebar-toc-btn current"></div>
+        <div class="sidebar-common-btn"></div>
+      </div></nav>
+</div><script
+    src="https://npm.webcache.cn/lazysizes@5.3.2/lazysizes.min.js"
+    
+    
+    
+    
+    integrity="sha384-3gT/vsepWkfz/ff7PpWNUeMzeWoH3cDhm/A8jM7ouoAK0/fP/9bcHHR5kHq2nf&#43;e" crossorigin="anonymous"></script><script
+    src="https://npm.webcache.cn/clipboard@2.0.11/dist/clipboard.min.js"
+    
+    
+    
+    
+    integrity="sha384-J08i8An/QeARD9ExYpvphB8BsyOj3Gh2TSh1aLINKO3L0cMSH2dN3E22zFoXEi0Q" crossorigin="anonymous"></script><script src="/js/main.js" integrity="" crossorigin="anonymous"  ></script><script src="/js/aos.js" integrity="" crossorigin="anonymous"  ></script><script>
+    var aosInit = () => {
+      AOS.init({
+        duration: 1000,
+        easing: "ease",
+        once: true,
+        offset: 50,
+      });
+    };
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", aosInit);
+    } else {
+      aosInit();
+    }
+  </script><script src="/js/pjax_main.js" integrity="" crossorigin="anonymous" data-pjax ></script><script>
+  var setupFirework = () => {
+    if (! false  || !window.matchMedia('(max-width: 768px)').matches) {
+      if (window.firework) {
+        const options = JSON.parse("{\"excludeelements\":[\"a\",\"button\"],\"particles\":[{\"colors\":[\"var(--red-1)\",\"var(--red-2)\",\"var(--red-3)\",\"var(--red-4)\"],\"duration\":[1200,1800],\"easing\":\"easeOutExpo\",\"move\":[\"emit\"],\"number\":20,\"shape\":\"circle\",\"shapeOptions\":{\"alpha\":[0.3,0.5],\"radius\":[16,32]}},{\"colors\":[\"var(--red-0)\"],\"duration\":[1200,1800],\"easing\":\"easeOutExpo\",\"move\":[\"diffuse\"],\"number\":1,\"shape\":\"circle\",\"shapeOptions\":{\"alpha\":[0.2,0.5],\"lineWidth\":6,\"radius\":20}}]}");
+        options.excludeElements = options.excludeelements;
+        delete options.excludeelements;
+        window.firework(options);
+      }
+    }
+  }
+</script><script
+    src="https://npm.webcache.cn/mouse-firework@0.2.0/dist/index.umd.js"
+    defer
+    
+    
+    onload="setupFirework()"
+    integrity="sha384-qi9WggRt19tv8Vc7pCHW3ulMNLwrn515zaLEWZjl1px07vz8&#43;pUoWX8n1rgq282T" crossorigin="anonymous"></script><script
+    src="https://npm.webcache.cn/live2d-widgets@0.9.0/autoload.js"
+    defer
+    
+    
+    
+    integrity="sha384-poTN7wN/SqNhQqo3jdFeX20ikddWeFGkUkDEzsKjgH/ez8aQLn81oI0Cw6q5xNyB" crossorigin="anonymous"></script>
+
+<div id="lazy-script">
+  <div><script data-pjax>
+        window.REIMU_POST = {
+          author: "Alone4869",
+          title: "上位机基础",
+          url: "https:\/\/alone4869.github.io\/post\/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80\/",
+          description: " C# 上位机开发基础知识 适用对象：有 5 年左右 WinForms \/ WPF 经验、想转入工控上位机开发的开发者 学习主线：通信 → 多线程 → 协议解析 → 界面展示 → 数据存储 → 工程化 建议配合《C# 上位机面试八股文（题\u002b参考答案）》一起学习\n",
+          cover: "https:\/\/alone4869.github.io\/images\/banner.webp",
+        };
+      </script><script src="/js/insert_highlight.js" integrity="" crossorigin="anonymous" data-pjax ></script><script src="/js/tabs.js" integrity="" crossorigin="anonymous" data-pjax defer></script><script type="module" data-pjax>const PhotoSwipeLightbox = (await safeImport("https:\/\/npm.webcache.cn\/photoswipe@5.4.4\/dist\/photoswipe-lightbox.esm.min.js", "sha384-DiL6M\/gG\u002bwmTxmCRZyD1zee6lIhawn5TGvED0FOh7fXcN9B0aZ9dexSF\/N6lrZi\/")).default;const initPswp = (gallery, children) => {
+          if (_$$(`${gallery} ${children}`).length > 0) {
+            new PhotoSwipeLightbox({
+              gallery,
+              children,pswpModule: () => safeImport("https:\/\/npm.webcache.cn\/photoswipe@5.4.4\/dist\/photoswipe.esm.min.js", "sha384-WkkO3GCmgkC3VQWpaV8DqhKJqpzpF9JoByxDmnV8\u002boTJ7m3DfYEWX1fu1scuS4\u002bs")}).init();
+          }
+        }
+        const pswp = () => {
+          initPswp('.article-entry', 'a.article-gallery-item');
+          initPswp('.article-gallery', 'a.article-gallery-item');
+        }
+        pswp()
+      </script></div>
+</div><script
+    src="https://npm.webcache.cn/busuanzi@2.3.0/bsz.pure.mini.js"
+    
+    async
+    
+    
+    integrity="sha384-0M75wtSkhjIInv4coYlaJU83&#43;OypaRCIq2SukQVQX04eGTCBXJDuWAbJet56id&#43;S" crossorigin="anonymous"></script><script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then((registrations) => {
+        for (let registration of registrations) {
+          registration.unregister();
+        }
+      });
+    }
+  </script><script>
+  const reimuCopyright = String.raw`
+   ______     ______     __     __    __     __  __    
+  /\  == \   /\  ___\   /\ \   /\ "-./  \   /\ \/\ \   
+  \ \  __<   \ \  __\   \ \ \  \ \ \-./\ \  \ \ \_\ \  
+   \ \_\ \_\  \ \_____\  \ \_\  \ \_\ \ \_\  \ \_____\ 
+    \/_/ /_/   \/_____/   \/_/   \/_/  \/_/   \/_____/ 
+                                                    
+  `;
+  console.log(String.raw`%c ${reimuCopyright}`, "color: #ff5252;");
+  console.log(
+    "%c Theme.Reimu" + " %c https://github.com/D-Sketon/hugo-theme-reimu ",
+    "color: white; background: #ff5252; padding:5px 0;",
+    "padding:4px;border:1px solid #ff5252;",
+  );
+</script></body>
+</html>
