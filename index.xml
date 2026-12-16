@@ -76,78 +76,6 @@ C# 上位机开发基础知识
     
 
     <item>
-      <title>入职前必问</title>
-      <link>https://alone4869.github.io/post/%E5%85%A5%E8%81%8C%E5%89%8D%E5%BF%85%E9%97%AE/</link>
-      <pubDate>Sun, 11 Oct 2026 14:33:25 &#43;0800</pubDate>
-      <author>alone4869@protonmail.com (Alone4869)</author>
-      <guid>https://alone4869.github.io/post/%E5%85%A5%E8%81%8C%E5%89%8D%E5%BF%85%E9%97%AE/</guid>
-      <description>
-        <![CDATA[<h1>入职前必问</h1><p>作者：Alone4869（alone4869@protonmail.com）</p>
-        
-          <h1 id="入职前必问六大问题">
-<a class="header-anchor" href="#%e5%85%a5%e8%81%8c%e5%89%8d%e5%bf%85%e9%97%ae%e5%85%ad%e5%a4%a7%e9%97%ae%e9%a2%98"></a>
-入职前必问六大问题
-</h1><h2 id="1薪资情况">
-<a class="header-anchor" href="#1%e8%96%aa%e8%b5%84%e6%83%85%e5%86%b5"></a>
-1、薪资情况
-</h2><ul>
-<li>薪资构成：底薪+绩效/提成/奖金</li>
-<li>绩效要求、提成点</li>
-<li>有责/无责底薪</li>
-<li>工资发放日期、有无年终奖</li>
-</ul>
-<h2 id="2试用期情况">
-<a class="header-anchor" href="#2%e8%af%95%e7%94%a8%e6%9c%9f%e6%83%85%e5%86%b5"></a>
-2、试用期情况
-</h2><ul>
-<li>时长（最长不超6个月）</li>
-<li>试用期薪资、转正薪资</li>
-<li>转正考核要求</li>
-<li>试用期期间是否有提成</li>
-</ul>
-<h2 id="3五险一金">
-<a class="header-anchor" href="#3%e4%ba%94%e9%99%a9%e4%b8%80%e9%87%91"></a>
-3、五险一金
-</h2><ul>
-<li>什么时候开始缴纳</li>
-<li>社保档位</li>
-<li>公积金缴纳比例</li>
-<li>其他福利</li>
-</ul>
-<blockquote>
-<p>Ps.年假、体检、班车</p>
-</blockquote>
-        
-        <hr><p>本文2026-10-11首发于<a href='https://alone4869.github.io/'>知否</a>，最后修改于2026-10-11</p>]]>
-      </description>
-      
-        <category>面试</category>
-      
-    </item>
-    
-    
-
-    <item>
-      <title>面试问题模板（非技术）</title>
-      <link>https://alone4869.github.io/post/%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98%E6%A8%A1%E6%9D%BF%E9%9D%9E%E6%8A%80%E6%9C%AF/</link>
-      <pubDate>Sun, 11 Oct 2026 14:07:34 &#43;0800</pubDate>
-      <author>alone4869@protonmail.com (Alone4869)</author>
-      <guid>https://alone4869.github.io/post/%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98%E6%A8%A1%E6%9D%BF%E9%9D%9E%E6%8A%80%E6%9C%AF/</guid>
-      <description>
-        <![CDATA[<h1>面试问题模板（非技术）</h1><p>作者：Alone4869（alone4869@protonmail.com）</p>
-        
-          面试高频问题（回答模板）
-        
-        <hr><p>本文2026-10-11首发于<a href='https://alone4869.github.io/'>知否</a>，最后修改于2026-10-11</p>]]>
-      </description>
-      
-        <category>面试</category>
-      
-    </item>
-    
-    
-
-    <item>
       <title>WPF面试题参考（基础篇）</title>
       <link>https://alone4869.github.io/post/wpf%E9%9D%A2%E8%AF%95%E9%A2%98%E5%8F%82%E8%80%83%E5%9F%BA%E7%A1%80%E7%AF%87/</link>
       <pubDate>Sun, 11 Oct 2026 01:07:48 &#43;0800</pubDate>
@@ -347,6 +275,124 @@ WinForms 基于 GDI/GDI + 光栅绘图，现代 UI 能力薄弱。WPF 引入模�
         
         <hr><p>本文2026-10-10首发于<a href='https://alone4869.github.io/'>知否</a>，最后修改于2026-10-10</p>]]>
       </description>
+      
+    </item>
+    
+    
+
+    <item>
+      <title>C#基础（八）</title>
+      <link>https://alone4869.github.io/post/c%23%E5%9F%BA%E7%A1%80%E5%85%AB/</link>
+      <pubDate>Sat, 10 Oct 2026 18:29:21 &#43;0800</pubDate>
+      <author>alone4869@protonmail.com (Alone4869)</author>
+      <guid>https://alone4869.github.io/post/c%23%E5%9F%BA%E7%A1%80%E5%85%AB/</guid>
+      <description>
+        <![CDATA[<h1>C#基础（八）</h1><p>作者：Alone4869（alone4869@protonmail.com）</p>
+        
+          <h2 id="一虚方法和抽象方法的区别是什么">
+<a class="header-anchor" href="#%e4%b8%80%e8%99%9a%e6%96%b9%e6%b3%95%e5%92%8c%e6%8a%bd%e8%b1%a1%e6%96%b9%e6%b3%95%e7%9a%84%e5%8c%ba%e5%88%ab%e6%98%af%e4%bb%80%e4%b9%88"></a>
+一、虚方法和抽象方法的区别是什么
+</h2><h3 id="面试简答考场口述答案">
+<a class="header-anchor" href="#%e9%9d%a2%e8%af%95%e7%ae%80%e7%ad%94%e8%80%83%e5%9c%ba%e5%8f%a3%e8%bf%b0%e7%ad%94%e6%a1%88"></a>
+✅面试简答（考场口述答案）
+</h3><p><strong>虚方法（Virtual Method）<strong>和</strong>抽象方法（Abstract Method）<strong>都支持多态，但核心区别在于</strong>是否有默认实现</strong>以及<strong>对子类的强制力</strong>：</p>
+        
+        <hr><p>本文2026-10-10首发于<a href='https://alone4869.github.io/'>知否</a>，最后修改于2026-10-10</p>]]>
+      </description>
+      
+        <category>C#</category>
+      
+    </item>
+    
+    
+
+    <item>
+      <title>C#基础（七）</title>
+      <link>https://alone4869.github.io/post/c%23%E5%9F%BA%E7%A1%80%E4%B8%83/</link>
+      <pubDate>Sat, 10 Oct 2026 17:18:56 &#43;0800</pubDate>
+      <author>alone4869@protonmail.com (Alone4869)</author>
+      <guid>https://alone4869.github.io/post/c%23%E5%9F%BA%E7%A1%80%E4%B8%83/</guid>
+      <description>
+        <![CDATA[<h1>C#基础（七）</h1><p>作者：Alone4869（alone4869@protonmail.com）</p>
+        
+          <h2 id="一等值运算符-和-equals方法有什么区别">
+<a class="header-anchor" href="#%e4%b8%80%e7%ad%89%e5%80%bc%e8%bf%90%e7%ae%97%e7%ac%a6-%e5%92%8c-equals%e6%96%b9%e6%b3%95%e6%9c%89%e4%bb%80%e4%b9%88%e5%8c%ba%e5%88%ab"></a>
+一、等值运算符(==) 和 Equals方法有什么区别
+</h2><h3 id="面试简答考场口述答案">
+<a class="header-anchor" href="#%e9%9d%a2%e8%af%95%e7%ae%80%e7%ad%94%e8%80%83%e5%9c%ba%e5%8f%a3%e8%bf%b0%e7%ad%94%e6%a1%88"></a>
+✅面试简答（考场口述答案）
+</h3><p><code>==</code> 和 <code>Equals()</code> 的核心区别在于<strong>比较的机制</strong>和<strong>多态性</strong>：</p>
+<ol>
+<li><strong><code>==</code> (运算符)</strong>：
+<ul>
+<li>默认情况下，对于<strong>引用类型</strong>比较的是<strong>内存地址</strong>（引用是否相同）；对于<strong>值类型</strong>比较的是<strong>内容</strong>（逐位比较）。</li>
+<li>它是<strong>静态绑定</strong>的，编译时根据变量的声明类型决定调用哪个重载，不具备运行时多态性。</li>
+</ul>
+</li>
+<li><strong><code>Equals()</code> (方法)</strong>：
+<ul>
+<li>是 <code>System.Object</code> 的虚方法，默认行为与 <code>==</code> 类似（引用类型比地址，值类型比内容）。</li>
+<li>它是<strong>动态绑定</strong>的，支持<strong>运行时多态</strong>。子类可以重写 <code>Equals</code> 来定义“逻辑相等”（即内容相同即为相等，即使不是同一个对象）。</li>
+</ul>
+</li>
+<li><strong>特例</strong>：<code>string</code> 类型重写了 <code>==</code> 和 <code>Equals</code>，因此两者都用于比较字符串的<strong>内容</strong>。</li>
+</ol>
+<h3 id="深入解析">
+<a class="header-anchor" href="#%e6%b7%b1%e5%85%a5%e8%a7%a3%e6%9e%90"></a>
+📚深入解析
+</h3><h4 id="1-行为对比表">
+<a class="header-anchor" href="#1-%e8%a1%8c%e4%b8%ba%e5%af%b9%e6%af%94%e8%a1%a8"></a>
+1. 行为对比表
+</h4><table>
+	<thead>
+			<tr>
+					<th style="text-align: left">特性</th>
+					<th style="text-align: left"><code>==</code> 运算符</th>
+					<th style="text-align: left"><code>Equals()</code> 方法</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><strong>绑定方式</strong></td>
+					<td style="text-align: left">静态绑定 (编译时确定)</td>
+					<td style="text-align: left">动态绑定 (运行时确定，虚方法)</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>引用类型默认</strong></td>
+					<td style="text-align: left">比较引用地址 (Reference Equality)</td>
+					<td style="text-align: left">比较引用地址 (除非被重写)</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>值类型默认</strong></td>
+					<td style="text-align: left">比较内容 (Value Equality)</td>
+					<td style="text-align: left">比较内容 (通过反射或逐位比较)</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>可重载/重写</strong></td>
+					<td style="text-align: left">可以重载 (<code>operator ==</code>)</td>
+					<td style="text-align: left">可以重写 (<code>override</code>)</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>Null 处理</strong></td>
+					<td style="text-align: left"><code>null == null</code> 返回 <code>true</code></td>
+					<td style="text-align: left"><code>obj.Equals(null)</code> 抛出异常 (需先判空)</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><strong>String 类型</strong></td>
+					<td style="text-align: left">比较内容</td>
+					<td style="text-align: left">比较内容</td>
+			</tr>
+	</tbody>
+</table>
+<h4 id="2-引用类型的陷阱静态绑定-vs-动态绑定">
+<a class="header-anchor" href="#2-%e5%bc%95%e7%94%a8%e7%b1%bb%e5%9e%8b%e7%9a%84%e9%99%b7%e9%98%b1%e9%9d%99%e6%80%81%e7%bb%91%e5%ae%9a-vs-%e5%8a%a8%e6%80%81%e7%bb%91%e5%ae%9a"></a>
+2. 引用类型的陷阱：静态绑定 vs 动态绑定
+</h4><p>这是面试官最喜欢考的代码题。</p>
+        
+        <hr><p>本文2026-10-10首发于<a href='https://alone4869.github.io/'>知否</a>，最后修改于2026-10-10</p>]]>
+      </description>
+      
+        <category>C#</category>
       
     </item>
     

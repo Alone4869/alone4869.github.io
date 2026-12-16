@@ -14,11 +14,6 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-tw"
-                href="https://alone4869.github.io/zh-tw/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="en"
                 href="https://alone4869.github.io/en/categories/"
                 />
@@ -26,6 +21,11 @@
                 rel="alternate"
                 hreflang="ja"
                 href="https://alone4869.github.io/ja/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-tw"
+                href="https://alone4869.github.io/zh-tw/categories/"
                 />
   </url><url>
     <loc>https://alone4869.github.io/tags/</loc>
@@ -37,11 +37,6 @@
                 />
     <xhtml:link
                 rel="alternate"
-                hreflang="zh-tw"
-                href="https://alone4869.github.io/zh-tw/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="en"
                 href="https://alone4869.github.io/en/tags/"
                 />
@@ -49,6 +44,11 @@
                 rel="alternate"
                 hreflang="ja"
                 href="https://alone4869.github.io/ja/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-tw"
+                href="https://alone4869.github.io/zh-tw/tags/"
                 />
   </url><url>
     <loc>https://alone4869.github.io/categories/%E4%B8%8A%E4%BD%8D%E6%9C%BA/</loc>
@@ -69,6 +69,11 @@
                 />
     <xhtml:link
                 rel="alternate"
+                hreflang="zh-tw"
+                href="https://alone4869.github.io/zh-tw/"
+                />
+    <xhtml:link
+                rel="alternate"
                 hreflang="en"
                 href="https://alone4869.github.io/en/"
                 />
@@ -77,26 +82,9 @@
                 hreflang="ja"
                 href="https://alone4869.github.io/ja/"
                 />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-tw"
-                href="https://alone4869.github.io/zh-tw/"
-                />
   </url><url>
     <loc>https://alone4869.github.io/post/%E4%B8%8A%E4%BD%8D%E6%9C%BA%E5%9F%BA%E7%A1%80/</loc>
     <lastmod>2026-10-27T21:50:59+08:00</lastmod>
-  </url><url>
-    <loc>https://alone4869.github.io/categories/%E9%9D%A2%E8%AF%95/</loc>
-    <lastmod>2026-10-11T14:33:25+08:00</lastmod>
-  </url><url>
-    <loc>https://alone4869.github.io/tags/%E9%9D%A2%E8%AF%95/</loc>
-    <lastmod>2026-10-11T14:33:25+08:00</lastmod>
-  </url><url>
-    <loc>https://alone4869.github.io/post/%E5%85%A5%E8%81%8C%E5%89%8D%E5%BF%85%E9%97%AE/</loc>
-    <lastmod>2026-10-11T14:33:25+08:00</lastmod>
-  </url><url>
-    <loc>https://alone4869.github.io/post/%E9%9D%A2%E8%AF%95%E9%97%AE%E9%A2%98%E6%A8%A1%E6%9D%BF%E9%9D%9E%E6%8A%80%E6%9C%AF/</loc>
-    <lastmod>2026-10-11T14:07:34+08:00</lastmod>
   </url><url>
     <loc>https://alone4869.github.io/categories/wpf/</loc>
     <lastmod>2026-10-11T01:07:48+08:00</lastmod>
